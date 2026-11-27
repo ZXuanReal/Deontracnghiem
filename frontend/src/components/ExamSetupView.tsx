@@ -19,12 +19,16 @@ import {
   CustomQuota,
   ExamAttempt,
   GenerateExamResponse,
+  Subject,
 } from '../types/quiz';
 import { QUESTION_LEVEL_CONFIG } from '../utils/formatters';
 import { generateExam, GenerateExamPayload } from '../services/api';
-import { KittyBowSvg } from './KittyDecorations';
+import { HappyBadgeIcon } from './KittyDecorations';
 
 interface ExamSetupViewProps {
+  subjects?: Subject[];
+  currentSubject?: Subject | null;
+  onSelectSubject?: (sub: Subject) => void;
   chapters: Chapter[];
   loadingChapters: boolean;
   chapterError: string | null;
@@ -41,11 +45,15 @@ const QUESTION_COUNT_PRESETS: Array<{ value: number | 'all'; label: string }> = 
   { value: 10, label: '10 câu' },
   { value: 20, label: '20 câu' },
   { value: 30, label: '30 câu' },
-  { value: 40, label: '40 câu (Mặc định)' },
+  { value: 40, label: '40 câu' },
+  { value: 50, label: '50 câu' },
   { value: 'all', label: 'Tất cả câu phù hợp' },
 ];
 
 export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
+  subjects = [],
+  currentSubject,
+  onSelectSubject,
   chapters,
   loadingChapters,
   chapterError,
@@ -59,6 +67,8 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
 }) => {
   // Mode: 'chapter' (Luyện tập theo chương) | 'comprehensive' (Làm đề tổng hợp)
   const [examMode, setExamMode] = useState<'chapter' | 'comprehensive'>(initialMode);
+  const defaultQuestionCount =
+    currentSubject?.code === 'thuoc' && examMode === 'chapter' ? 50 : 40;
 
   // Selected chapter for Chapter Mode
   const [selectedChapterId, setSelectedChapterId] = useState<number | null>(
@@ -79,17 +89,23 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
   const [selectedCompChapterIds, setSelectedCompChapterIds] = useState<number[]>([]);
 
   // Level filter settings
-  // Mặc định tắt chế độ lọc để đề mặc định đủ 40 câu của chương, người dùng có thể bật công tắc lọc Nhận biết / Thông hiểu bất kỳ lúc nào
+  // Mặc định tắt chế độ lọc để đề lấy đủ câu của chương.
   const [filterEnabled, setFilterEnabled] = useState<boolean>(false);
   const [selectedTypes, setSelectedTypes] = useState<string[]>([
     'recognition',
     'understanding',
   ]);
 
-  // Question count (Mặc định 40 câu theo yêu cầu 4.4)
-  const [questionCount, setQuestionCount] = useState<number | 'all'>(40);
-  const [customCountInput, setCustomCountInput] = useState<string>('40');
+  // Keep the 40-question default for existing subjects; Thuốc has 50 questions per chapter.
+  const [questionCount, setQuestionCount] = useState<number | 'all'>(defaultQuestionCount);
+  const [customCountInput, setCustomCountInput] = useState<string>(String(defaultQuestionCount));
   const [isCustomCount, setIsCustomCount] = useState<boolean>(false);
+
+  React.useEffect(() => {
+    setQuestionCount(defaultQuestionCount);
+    setCustomCountInput(String(defaultQuestionCount));
+    setIsCustomCount(false);
+  }, [defaultQuestionCount]);
 
   // Shuffle questions (Mặc định bật theo yêu cầu 4.4 & 5.1)
   const [shuffle, setShuffle] = useState<boolean>(true);
@@ -111,15 +127,41 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
     pendingPayload: GenerateExamPayload;
   } | null>(null);
 
-  // Sync selectedChapterId when chapters load
+  // Sync selectedChapterId and selectedCompChapterIds when chapters or subject changes
   React.useEffect(() => {
-    if (chapters.length > 0 && selectedChapterId === null) {
-      setSelectedChapterId(chapters[0].id);
+    if (chapters.length > 0) {
+      if (selectedChapterId === null || !chapters.some((c) => c.id === selectedChapterId)) {
+        setSelectedChapterId(chapters[0].id);
+      }
+      const validCompIds = selectedCompChapterIds.filter((id) =>
+        chapters.some((c) => c.id === id)
+      );
+      if (validCompIds.length === 0) {
+        setSelectedCompChapterIds(chapters.map((c) => c.id));
+      } else if (validCompIds.length !== selectedCompChapterIds.length) {
+        setSelectedCompChapterIds(validCompIds);
+      }
     }
-    if (chapters.length > 0 && selectedCompChapterIds.length === 0) {
-      setSelectedCompChapterIds(chapters.map((c) => c.id));
+  }, [chapters, selectedChapterId, selectedCompChapterIds]);
+
+  // Auto-set default customQuota according to subject structure (10-10-10-10 for Châm cứu 1, 15-10-10-5 for Dược lý)
+  React.useEffect(() => {
+    if (currentSubject?.code === 'cham-cuu1') {
+      setCustomQuota({
+        recognition: 10,
+        understanding: 10,
+        application: 10,
+        advanced_application: 10,
+      });
+    } else {
+      setCustomQuota({
+        recognition: 15,
+        understanding: 10,
+        application: 10,
+        advanced_application: 5,
+      });
     }
-  }, [chapters, selectedChapterId, selectedCompChapterIds.length]);
+  }, [currentSubject?.code]);
 
   const activeChapter = useMemo(
     () => chapters.find((c) => c.id === selectedChapterId) || chapters[0] || null,
@@ -217,6 +259,7 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
     }
 
     const payload: GenerateExamPayload = {
+      subject_id: currentSubject?.id,
       exam_mode: examMode,
       chapter_id: examMode === 'chapter' ? Number(targetChapterId) : undefined,
       chapter_ids:
@@ -260,7 +303,7 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-8">
       {/* Welcome Hero Banner */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#FFF0F6] via-[#FCE4EC] to-[#F8BBD0]/60 border border-[#F8BBD0] p-6 sm:p-8 shadow-kitty">
+      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#FFF8DC] via-[#FEF3C7] to-[#FDE08B]/60 border border-[#FDE08B] p-6 sm:p-8 shadow-happy">
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div className="space-y-2 max-w-2xl">
             <div className="flex flex-wrap items-center gap-2">
@@ -268,40 +311,59 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                 <button
                   type="button"
                   onClick={onGoHome}
-                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white hover:bg-[#FFF5F8] border border-[#EC6A9A] text-xs font-bold text-[#EC6A9A] shadow-sm transition-all"
+                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white hover:bg-[#FFFDF4] border border-[#F59E0B] text-xs font-bold text-[#F59E0B] shadow-sm transition-all"
                 >
                   <Home className="w-3.5 h-3.5" />
                   <span>Về Trang chủ</span>
                 </button>
               )}
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/85 border border-[#F8BBD0] text-xs font-semibold text-[#EC6A9A]">
-                <span>🎀 Khu vực Đề kiểm tra</span>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/85 border border-[#FDE08B] text-xs font-semibold text-[#F59E0B]">
+                <span>🐣 Môn: {currentSubject?.name || 'Dược lý'} {currentSubject?.icon || '💊'}</span>
                 <span>•</span>
                 <span>Ngân hàng câu hỏi chuẩn hóa</span>
               </div>
             </div>
-            <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#43313A] leading-tight">
-              Thiết lập đề kiểm tra theo ý muốn của bạn! 🌸
+            <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#4A3519] leading-tight">
+              Luyện thi môn {currentSubject?.name || 'Dược lý'}! 🐣
             </h1>
-            <p className="text-sm sm:text-base text-[#7E6570] leading-relaxed">
-              Chọn <strong className="text-[#43313A]">Luyện tập theo chương</strong> để nắm chắc từng chuyên đề hoặc thử sức với{' '}
-              <strong className="text-[#43313A]">Đề kiểm tra tổng hợp 40 câu</strong> từ toàn bộ ngân hàng câu hỏi.
+            <p className="text-sm sm:text-base text-[#7C623B] leading-relaxed">
+              Chọn <strong className="text-[#4A3519]">Luyện tập theo chương</strong> để nắm chắc từng bài học hoặc thử sức với{' '}
+              <strong className="text-[#4A3519]">Đề kiểm tra tổng hợp 40 câu</strong> từ ngân hàng câu hỏi môn {currentSubject?.name || 'Dược lý'}.
             </p>
+            {subjects.length > 1 && onSelectSubject && (
+              <div className="flex items-center gap-2 pt-1 flex-wrap">
+                <span className="text-xs font-bold text-[#7C623B]">Chuyển môn khác:</span>
+                {subjects.map((sub) => (
+                  <button
+                    key={sub.id}
+                    type="button"
+                    onClick={() => onSelectSubject(sub)}
+                    className={`px-3 py-1 rounded-xl text-xs font-bold transition-all ${
+                      currentSubject?.id === sub.id
+                        ? 'bg-[#F59E0B] text-white'
+                        : 'bg-white hover:bg-[#FFFDF4] text-[#4A3519] border border-[#FDE08B]'
+                    }`}
+                  >
+                    {sub.icon} {sub.name}
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
 
           {hasInProgressExam && (
-            <div className="bg-white/95 backdrop-blur rounded-2xl p-4 border-2 border-[#EC6A9A] shadow-sm flex flex-col gap-2.5 shrink-0">
-              <div className="flex items-center gap-2 text-xs font-bold text-[#EC6A9A]">
+            <div className="bg-white/95 backdrop-blur rounded-2xl p-4 border-2 border-[#F59E0B] shadow-sm flex flex-col gap-2.5 shrink-0">
+              <div className="flex items-center gap-2 text-xs font-bold text-[#F59E0B]">
                 <Sparkles className="w-4 h-4" />
                 <span>BẠN ĐANG CÓ LƯỢT THI CHƯA NỘP</span>
               </div>
-              <p className="text-xs text-[#7E6570]">
+              <p className="text-xs text-[#7C623B]">
                 Các câu trả lời của bạn đã được tự động lưu an toàn.
               </p>
               <button
                 type="button"
                 onClick={onResumeExam}
-                className="w-full py-2 px-4 rounded-xl bg-[#EC6A9A] hover:bg-[#D84B7F] text-white font-semibold text-xs transition-all flex items-center justify-center gap-1.5 shadow-sm"
+                className="w-full py-2 px-4 rounded-xl bg-[#F59E0B] hover:bg-[#D97706] text-white font-semibold text-xs transition-all flex items-center justify-center gap-1.5 shadow-sm"
               >
                 <Play className="w-3.5 h-3.5 fill-current" />
                 <span>Tiếp tục làm bài ngay</span>
@@ -323,8 +385,8 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
             }}
             className={`group relative text-left p-5 sm:p-6 rounded-3xl border-2 transition-all ${
               examMode === 'chapter'
-                ? 'bg-white border-[#EC6A9A] shadow-kitty ring-4 ring-[#F8BBD0]/40'
-                : 'bg-white/80 border-[#F5D0DF] hover:border-[#F8BBD0] hover:bg-white'
+                ? 'bg-white border-[#F59E0B] shadow-happy ring-4 ring-[#FDE08B]/40'
+                : 'bg-white/80 border-[#F7E3A3] hover:border-[#FDE08B] hover:bg-white'
             }`}
           >
             <div className="flex items-start justify-between gap-4">
@@ -332,34 +394,34 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                 <div
                   className={`w-12 h-12 rounded-2xl flex items-center justify-center transition-colors ${
                     examMode === 'chapter'
-                      ? 'bg-[#EC6A9A] text-white'
-                      : 'bg-[#FFF5F8] text-[#EC6A9A] border border-[#F8BBD0]'
+                      ? 'bg-[#F59E0B] text-white'
+                      : 'bg-[#FFFDF4] text-[#F59E0B] border border-[#FDE08B]'
                   }`}
                 >
                   <BookOpen className="w-6 h-6" />
                 </div>
                 <div>
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-bold uppercase tracking-wider text-[#EC6A9A]">
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#F59E0B]">
                       Chế độ A
                     </span>
                     {examMode === 'chapter' && (
-                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-[#FFF0F6] text-[#EC6A9A] border border-[#F8BBD0]">
+                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-[#FFF8DC] text-[#F59E0B] border border-[#FDE08B]">
                         <Check className="w-3 h-3" /> Đang chọn
                       </span>
                     )}
                   </div>
-                  <h2 className="font-display text-lg sm:text-xl font-bold text-[#43313A] mt-0.5">
+                  <h2 className="font-display text-lg sm:text-xl font-bold text-[#4A3519] mt-0.5">
                     Luyện tập theo chương 📖
                   </h2>
                 </div>
               </div>
-              <KittyBowSvg className="w-7 h-7 shrink-0 opacity-90 group-hover:scale-110 transition-transform" />
+              <HappyBadgeIcon className="w-7 h-7 shrink-0 opacity-90 group-hover:scale-110 transition-transform" />
             </div>
-            <p className="mt-3 text-xs sm:text-sm text-[#7E6570] leading-relaxed">
+            <p className="mt-3 text-xs sm:text-sm text-[#7C623B] leading-relaxed">
               Ôn tập chuyên sâu từng chương bài học, tùy ý bật/tắt bộ lọc câu hỏi{' '}
-              <strong className="text-[#43313A]">Nhận biết</strong> &{' '}
-              <strong className="text-[#43313A]">Thông hiểu</strong> hoặc luyện toàn bộ 40 câu của chương.
+              <strong className="text-[#4A3519]">Nhận biết</strong> &{' '}
+              <strong className="text-[#4A3519]">Thông hiểu</strong> hoặc luyện toàn bộ {defaultQuestionCount} câu của chương.
             </p>
           </button>
 
@@ -372,8 +434,8 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
             }}
             className={`group relative text-left p-5 sm:p-6 rounded-3xl border-2 transition-all ${
               examMode === 'comprehensive'
-                ? 'bg-white border-[#EC6A9A] shadow-kitty ring-4 ring-[#F8BBD0]/40'
-                : 'bg-white/80 border-[#F5D0DF] hover:border-[#F8BBD0] hover:bg-white'
+                ? 'bg-white border-[#F59E0B] shadow-happy ring-4 ring-[#FDE08B]/40'
+                : 'bg-white/80 border-[#F7E3A3] hover:border-[#FDE08B] hover:bg-white'
             }`}
           >
             <div className="flex items-start justify-between gap-4">
@@ -381,31 +443,31 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                 <div
                   className={`w-12 h-12 rounded-2xl flex items-center justify-center transition-colors ${
                     examMode === 'comprehensive'
-                      ? 'bg-[#EC6A9A] text-white'
-                      : 'bg-[#FFF5F8] text-[#EC6A9A] border border-[#F8BBD0]'
+                      ? 'bg-[#F59E0B] text-white'
+                      : 'bg-[#FFFDF4] text-[#F59E0B] border border-[#FDE08B]'
                   }`}
                 >
                   <Layers className="w-6 h-6" />
                 </div>
                 <div>
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-bold uppercase tracking-wider text-[#EC6A9A]">
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#F59E0B]">
                       Chế độ B
                     </span>
                     {examMode === 'comprehensive' && (
-                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-[#FFF0F6] text-[#EC6A9A] border border-[#F8BBD0]">
+                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-[#FFF8DC] text-[#F59E0B] border border-[#FDE08B]">
                         <Check className="w-3 h-3" /> Đang chọn
                       </span>
                     )}
                   </div>
-                  <h2 className="font-display text-lg sm:text-xl font-bold text-[#43313A] mt-0.5">
+                  <h2 className="font-display text-lg sm:text-xl font-bold text-[#4A3519] mt-0.5">
                     Làm đề tổng hợp ✨
                   </h2>
                 </div>
               </div>
-              <KittyBowSvg className="w-7 h-7 shrink-0 opacity-90 group-hover:scale-110 transition-transform" />
+              <HappyBadgeIcon className="w-7 h-7 shrink-0 opacity-90 group-hover:scale-110 transition-transform" />
             </div>
-            <p className="mt-3 text-xs sm:text-sm text-[#7E6570] leading-relaxed">
+            <p className="mt-3 text-xs sm:text-sm text-[#7C623B] leading-relaxed">
               Tạo đề thi ngẫu nhiên cân bằng từ nhiều chương bài học, hỗ trợ cấu hình cơ cấu phân bổ mức độ (15 Nhận biết, 10 Thông hiểu, 10 Vận dụng, 5 Vận dụng cao).
             </p>
           </button>
@@ -441,14 +503,14 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
             <>
               <div className="flex items-center justify-between">
                 <div>
-                  <h3 className="font-display text-lg sm:text-xl font-bold text-[#43313A] flex items-center gap-2">
-                    <span>Danh sách chương bài học</span>
-                    <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-[#F8BBD0]/50 text-[#43313A]">
-                      {chapters.length} chương
+                  <h3 className="font-display text-lg sm:text-xl font-bold text-[#4A3519] flex items-center gap-2">
+                    <span>Danh sách Đề kiểm tra theo Chương</span>
+                    <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-[#FDE08B]/50 text-[#4A3519]">
+                      {chapters.length} chương • {chapters.length} đề
                     </span>
                   </h3>
-                  <p className="text-xs text-[#7E6570] mt-0.5">
-                    Chọn một chương bên dưới và nhấn &ldquo;Bắt đầu luyện tập&rdquo;
+                  <p className="text-xs text-[#7C623B] mt-0.5">
+                    Mỗi chương tương ứng 1 đề chuẩn {defaultQuestionCount} câu • <strong>Thời gian làm bài: 30 phút</strong>. Chọn chương bất kỳ và nhấn &ldquo;Làm đề ngay&rdquo;
                   </p>
                 </div>
               </div>
@@ -458,22 +520,22 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                   {[1, 2, 3].map((n) => (
                     <div
                       key={n}
-                      className="h-36 rounded-3xl bg-white/70 border border-[#F5D0DF] animate-pulse p-6"
+                      className="h-36 rounded-3xl bg-white/70 border border-[#F7E3A3] animate-pulse p-6"
                     />
                   ))}
                 </div>
               ) : chapters.length === 0 ? (
-                <div className="rounded-3xl bg-white border border-[#F5D0DF] p-8 text-center space-y-3">
-                  <p className="text-base font-bold text-[#43313A]">
+                <div className="rounded-3xl bg-white border border-[#F7E3A3] p-8 text-center space-y-3">
+                  <p className="text-base font-bold text-[#4A3519]">
                     Ngân hàng câu hỏi hiện chưa có dữ liệu chương bài học
                   </p>
-                  <p className="text-xs text-[#7E6570] max-w-md mx-auto">
-                    Vui lòng chạy lệnh <code className="px-1.5 py-0.5 bg-pink-50 rounded">npm run seed</code> trong thư mục backend để nạp câu hỏi từ file <code className="px-1.5 py-0.5 bg-pink-50 rounded">nganhangcauhoi.txt</code>.
+                  <p className="text-xs text-[#7C623B] max-w-md mx-auto">
+                    Vui lòng chạy lệnh <code className="px-1.5 py-0.5 bg-amber-50 rounded">npm run seed</code> trong thư mục backend để nạp câu hỏi từ file <code className="px-1.5 py-0.5 bg-amber-50 rounded">nganhangcauhoi.txt</code>.
                   </p>
                 </div>
               ) : (
                 <div className="space-y-4">
-                  {chapters.map((chapter) => {
+                  {chapters.map((chapter, idx) => {
                     const isSelected = activeChapter?.id === chapter.id;
                     return (
                       <div
@@ -484,27 +546,27 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                         }}
                         className={`cursor-pointer rounded-3xl p-5 sm:p-6 border-2 transition-all ${
                           isSelected
-                            ? 'bg-white border-[#EC6A9A] shadow-kitty'
-                            : 'bg-white/90 border-[#F5D0DF] hover:border-[#F8BBD0] hover:bg-white'
+                            ? 'bg-white border-[#F59E0B] shadow-happy'
+                            : 'bg-white/90 border-[#F7E3A3] hover:border-[#FDE08B] hover:bg-white'
                         }`}
                       >
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                           <div className="space-y-1.5">
                             <div className="flex items-center gap-2 flex-wrap">
-                              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#FFF0F6] text-[#EC6A9A] border border-[#F8BBD0]">
-                                {chapter.total_questions} câu hỏi
+                              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#FFF8DC] text-[#F59E0B] border border-[#FDE08B]">
+                                Đề số {idx + 1} • {chapter.total_questions} câu • ⏱️ 30 phút
                               </span>
                               {isSelected && (
-                                <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#EC6A9A]">
+                                <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#F59E0B]">
                                   <CheckCircle2 className="w-3.5 h-3.5" /> Đang chọn
                                 </span>
                               )}
                             </div>
-                            <h4 className="font-display text-base sm:text-lg font-bold text-[#43313A]">
+                            <h4 className="font-display text-base sm:text-lg font-bold text-[#4A3519]">
                               {chapter.name}
                             </h4>
                             {chapter.description && (
-                              <p className="text-xs text-[#7E6570] line-clamp-2">
+                              <p className="text-xs text-[#7C623B] line-clamp-2">
                                 {chapter.description}
                               </p>
                             )}
@@ -518,15 +580,15 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                               setSelectedChapterId(chapter.id);
                               handleStartExam(chapter.id, false);
                             }}
-                            className="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl bg-[#EC6A9A] hover:bg-[#D84B7F] text-white font-semibold text-xs sm:text-sm shadow-sm transition-all disabled:opacity-60"
+                            className="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl bg-[#F59E0B] hover:bg-[#D97706] text-white font-semibold text-xs sm:text-sm shadow-sm transition-all disabled:opacity-60"
                           >
                             <Play className="w-4 h-4 fill-current" />
-                            <span>Bắt đầu luyện tập</span>
+                            <span>Làm Đề {idx + 1} ngay</span>
                           </button>
                         </div>
 
                         {/* Level breakdown badges */}
-                        <div className="mt-4 pt-3 border-t border-[#FFF0F6] flex flex-wrap items-center gap-2">
+                        <div className="mt-4 pt-3 border-t border-[#FFF8DC] flex flex-wrap items-center gap-2">
                           {(
                             [
                               'recognition',
@@ -540,11 +602,11 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                             return (
                               <span
                                 key={lvl}
-                                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-[11px] font-medium bg-[#FFF5F8] text-[#7E6570] border border-[#F5D0DF]"
+                                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-[11px] font-medium bg-[#FFFDF4] text-[#7C623B] border border-[#F7E3A3]"
                               >
                                 <span>{cfg.iconEmoji}</span>
                                 <span>{cfg.label}:</span>
-                                <strong className="text-[#43313A]">{count}</strong>
+                                <strong className="text-[#4A3519]">{count}</strong>
                               </span>
                             );
                           })}
@@ -557,14 +619,14 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
             </>
           ) : (
             /* Comprehensive Mode: Select Source Chapters & Quota Overview */
-            <div className="bg-white rounded-3xl border-2 border-[#F5D0DF] p-5 sm:p-6 shadow-kitty-sm space-y-5">
+            <div className="bg-white rounded-3xl border-2 border-[#F7E3A3] p-5 sm:p-6 shadow-happy-sm space-y-5">
               <div className="flex items-center justify-between gap-2 flex-wrap">
                 <div>
-                  <h3 className="font-display text-lg font-bold text-[#43313A] flex items-center gap-2">
-                    <Layers className="w-5 h-5 text-[#EC6A9A]" />
+                  <h3 className="font-display text-lg font-bold text-[#4A3519] flex items-center gap-2">
+                    <Layers className="w-5 h-5 text-[#F59E0B]" />
                     <span>Nguồn câu hỏi đề tổng hợp</span>
                   </h3>
-                  <p className="text-xs text-[#7E6570] mt-0.5">
+                  <p className="text-xs text-[#7C623B] mt-0.5">
                     Mặc định lấy ngẫu nhiên cân bằng từ tất cả các chương đang hoạt động
                   </p>
                 </div>
@@ -573,7 +635,7 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                   <button
                     type="button"
                     onClick={() => setSelectedCompChapterIds(chapters.map((c) => c.id))}
-                    className="text-xs font-semibold text-[#EC6A9A] hover:underline px-2 py-1"
+                    className="text-xs font-semibold text-[#F59E0B] hover:underline px-2 py-1"
                   >
                     Chọn tất cả
                   </button>
@@ -588,8 +650,8 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                       key={ch.id}
                       className={`flex items-center justify-between p-3.5 rounded-2xl border cursor-pointer transition-all ${
                         checked
-                          ? 'bg-[#FFF5F8] border-[#EC6A9A]'
-                          : 'bg-white border-[#F5D0DF] opacity-70 hover:opacity-100'
+                          ? 'bg-[#FFFDF4] border-[#F59E0B]'
+                          : 'bg-white border-[#F7E3A3] opacity-70 hover:opacity-100'
                       }`}
                     >
                       <div className="flex items-center gap-3">
@@ -597,11 +659,11 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                           type="checkbox"
                           checked={checked}
                           onChange={() => toggleCompChapter(ch.id)}
-                          className="w-4 h-4 accent-[#EC6A9A] rounded"
+                          className="w-4 h-4 accent-[#F59E0B] rounded"
                         />
                         <div>
-                          <p className="text-sm font-semibold text-[#43313A]">{ch.name}</p>
-                          <p className="text-[11px] text-[#7E6570]">
+                          <p className="text-sm font-semibold text-[#4A3519]">{ch.name}</p>
+                          <p className="text-[11px] text-[#7C623B]">
                             Nhận biết: {ch.counts_by_type.recognition} • Thông hiểu:{' '}
                             {ch.counts_by_type.understanding} • Vận dụng:{' '}
                             {ch.counts_by_type.application} • Vận dụng cao:{' '}
@@ -609,7 +671,7 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                           </p>
                         </div>
                       </div>
-                      <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-white border border-[#F8BBD0] text-[#EC6A9A]">
+                      <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-white border border-[#FDE08B] text-[#F59E0B]">
                         {ch.total_questions} câu
                       </span>
                     </label>
@@ -618,14 +680,14 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
               </div>
 
               {/* Optional Custom Quota Configuration (Section 5.2) */}
-              <div className="pt-4 border-t border-[#F5D0DF] space-y-4">
+              <div className="pt-4 border-t border-[#F7E3A3] space-y-4">
                 <div className="flex items-center justify-between gap-3">
                   <div>
-                    <p className="text-sm font-bold text-[#43313A] flex items-center gap-1.5">
-                      <SlidersHorizontal className="w-4 h-4 text-[#EC6A9A]" />
+                    <p className="text-sm font-bold text-[#4A3519] flex items-center gap-1.5">
+                      <SlidersHorizontal className="w-4 h-4 text-[#F59E0B]" />
                       <span>Thiết lập cơ cấu mức độ câu hỏi</span>
                     </p>
-                    <p className="text-xs text-[#7E6570]">
+                    <p className="text-xs text-[#7C623B]">
                       Ví dụ chuẩn: 15 Nhận biết • 10 Thông hiểu • 10 Vận dụng • 5 Vận dụng cao (40 câu)
                     </p>
                   </div>
@@ -635,7 +697,7 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                     aria-checked={useCustomQuota}
                     onClick={() => setUseCustomQuota((prev) => !prev)}
                     className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors ${
-                      useCustomQuota ? 'bg-[#EC6A9A]' : 'bg-gray-300'
+                      useCustomQuota ? 'bg-[#F59E0B]' : 'bg-gray-300'
                     }`}
                   >
                     <span
@@ -647,7 +709,7 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                 </div>
 
                 {useCustomQuota && (
-                  <div className="p-4 rounded-2xl bg-[#FFF5F8] border border-[#F8BBD0] space-y-3">
+                  <div className="p-4 rounded-2xl bg-[#FFFDF4] border border-[#FDE08B] space-y-3">
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                       {(
                         [
@@ -662,9 +724,9 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                         return (
                           <div
                             key={lvl}
-                            className="bg-white p-3 rounded-xl border border-[#F5D0DF] space-y-1"
+                            className="bg-white p-3 rounded-xl border border-[#F7E3A3] space-y-1"
                           >
-                            <label className="block text-xs font-bold text-[#43313A]">
+                            <label className="block text-xs font-bold text-[#4A3519]">
                               {cfg.iconEmoji} {cfg.label}
                             </label>
                             <input
@@ -676,34 +738,51 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                                 const val = Math.max(0, parseInt(e.target.value || '0', 10));
                                 setCustomQuota((prev) => ({ ...prev, [lvl]: val }));
                               }}
-                              className="w-full px-2.5 py-1.5 rounded-lg border border-[#F8BBD0] text-sm font-bold text-[#43313A] focus:outline-none focus:border-[#EC6A9A]"
+                              className="w-full px-2.5 py-1.5 rounded-lg border border-[#FDE08B] text-sm font-bold text-[#4A3519] focus:outline-none focus:border-[#F59E0B]"
                             />
-                            <p className="text-[11px] text-[#7E6570]">
+                            <p className="text-[11px] text-[#7C623B]">
                               Kho có: <strong>{maxAvail}</strong> câu
                             </p>
                           </div>
                         );
                       })}
                     </div>
-                    <div className="flex items-center justify-between text-xs text-[#43313A] pt-1">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#4A3519] pt-1">
                       <span>
                         Tổng số câu theo cơ cấu:{' '}
-                        <strong className="text-[#EC6A9A] text-sm">{totalCustomQuota} câu</strong>
+                        <strong className="text-[#F59E0B] text-sm">{totalCustomQuota} câu</strong>
                       </span>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          setCustomQuota({
-                            recognition: 15,
-                            understanding: 10,
-                            application: 10,
-                            advanced_application: 5,
-                          })
-                        }
-                        className="text-[#EC6A9A] font-semibold hover:underline"
-                      >
-                        Đặt lại mẫu 40 câu (15-10-10-5)
-                      </button>
+                      <div className="flex items-center gap-3">
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setCustomQuota({
+                              recognition: 10,
+                              understanding: 10,
+                              application: 10,
+                              advanced_application: 10,
+                            })
+                          }
+                          className="text-[#F59E0B] font-semibold hover:underline"
+                        >
+                          Mẫu 40 câu (10-10-10-10)
+                        </button>
+                        <span>•</span>
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setCustomQuota({
+                              recognition: 15,
+                              understanding: 10,
+                              application: 10,
+                              advanced_application: 5,
+                            })
+                          }
+                          className="text-[#F59E0B] font-semibold hover:underline"
+                        >
+                          Mẫu 40 câu (15-10-10-5)
+                        </button>
+                      </div>
                     </div>
                   </div>
                 )}
@@ -713,17 +792,17 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
         </div>
 
         {/* Right Column (5 cols): Exam Configuration Panel (Level Filter, Count, Shuffle, Start Button) */}
-        <div className="lg:col-span-5 bg-white rounded-3xl border-2 border-[#F8BBD0] p-5 sm:p-6 shadow-kitty space-y-6 lg:sticky lg:top-24">
-          <div className="flex items-center justify-between border-b border-[#FFF0F6] pb-4">
+        <div className="lg:col-span-5 bg-white rounded-3xl border-2 border-[#FDE08B] p-5 sm:p-6 shadow-happy space-y-6 lg:sticky lg:top-24">
+          <div className="flex items-center justify-between border-b border-[#FFF8DC] pb-4">
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-[#FFF0F6] text-[#EC6A9A] flex items-center justify-center">
+              <div className="w-9 h-9 rounded-xl bg-[#FFF8DC] text-[#F59E0B] flex items-center justify-center">
                 <Filter className="w-5 h-5" />
               </div>
               <div>
-                <h3 className="font-display font-bold text-base sm:text-lg text-[#43313A]">
+                <h3 className="font-display font-bold text-base sm:text-lg text-[#4A3519]">
                   Cấu hình đề luyện tập
                 </h3>
-                <p className="text-xs text-[#7E6570]">
+                <p className="text-xs text-[#7C623B]">
                   {examMode === 'chapter'
                     ? activeChapter?.name || 'Chọn chương để luyện tập'
                     : `Đề tổng hợp (${availabilityStats.sourceChapterCount} chương)`}
@@ -731,7 +810,7 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
               </div>
             </div>
             <span className="text-xl" aria-hidden="true">
-              🎀
+              🐣
             </span>
           </div>
 
@@ -739,10 +818,10 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
           <div className="space-y-3">
             <div className="flex items-center justify-between gap-2">
               <div>
-                <label className="text-sm font-bold text-[#43313A] flex items-center gap-1.5">
+                <label className="text-sm font-bold text-[#4A3519] flex items-center gap-1.5">
                   <span>Chế độ lọc mức độ câu hỏi</span>
                 </label>
-                <p className="text-xs text-[#7E6570]">
+                <p className="text-xs text-[#7C623B]">
                   {filterEnabled
                     ? 'Đang BẬT: Chỉ lấy câu hỏi thuộc mức độ được tích chọn'
                     : 'Đang TẮT: Lấy tất cả câu hỏi hợp lệ ở mọi mức độ'}
@@ -759,7 +838,7 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                   setErrorMsg(null);
                 }}
                 className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors ${
-                  filterEnabled ? 'bg-[#EC6A9A]' : 'bg-gray-300'
+                  filterEnabled ? 'bg-[#F59E0B]' : 'bg-gray-300'
                 }`}
               >
                 <span
@@ -771,16 +850,16 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
             </div>
 
             {filterEnabled ? (
-              <div className="p-3.5 rounded-2xl bg-[#FFF5F8] border border-[#F8BBD0] space-y-3">
+              <div className="p-3.5 rounded-2xl bg-[#FFFDF4] border border-[#FDE08B] space-y-3">
                 <div className="flex items-center justify-between text-xs">
-                  <span className="font-semibold text-[#43313A]">
+                  <span className="font-semibold text-[#4A3519]">
                     Chọn mức độ muốn luyện:
                   </span>
                   <div className="flex items-center gap-2">
                     <button
                       type="button"
                       onClick={() => setSelectedTypes(['recognition', 'understanding'])}
-                      className="text-[#EC6A9A] font-semibold hover:underline"
+                      className="text-[#F59E0B] font-semibold hover:underline"
                     >
                       Nhận biết & Thông hiểu
                     </button>
@@ -795,7 +874,7 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                           'advanced_application',
                         ])
                       }
-                      className="text-[#7E6570] hover:text-[#43313A] hover:underline"
+                      className="text-[#7C623B] hover:text-[#4A3519] hover:underline"
                     >
                       Tất cả
                     </button>
@@ -813,26 +892,26 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                         key={lvl}
                         className={`flex items-start gap-2.5 p-3 rounded-xl border cursor-pointer transition-all ${
                           checked
-                            ? 'bg-white border-[#EC6A9A] shadow-sm'
-                            : 'bg-white/60 border-[#F5D0DF] opacity-75'
+                            ? 'bg-white border-[#F59E0B] shadow-sm'
+                            : 'bg-white/60 border-[#F7E3A3] opacity-75'
                         }`}
                       >
                         <input
                           type="checkbox"
                           checked={checked}
                           onChange={() => toggleLevelType(lvl)}
-                          className="mt-0.5 w-4 h-4 accent-[#EC6A9A] rounded"
+                          className="mt-0.5 w-4 h-4 accent-[#F59E0B] rounded"
                         />
                         <div className="flex-1 min-w-0">
                           <div className="flex items-center justify-between gap-1">
-                            <span className="text-xs font-bold text-[#43313A]">
+                            <span className="text-xs font-bold text-[#4A3519]">
                               {cfg.iconEmoji} {cfg.label}
                             </span>
-                            <span className="text-[11px] font-bold text-[#EC6A9A]">
+                            <span className="text-[11px] font-bold text-[#F59E0B]">
                               {count} câu
                             </span>
                           </div>
-                          <p className="text-[11px] text-[#7E6570] leading-tight mt-0.5">
+                          <p className="text-[11px] text-[#7C623B] leading-tight mt-0.5">
                             {cfg.shortDesc}
                           </p>
                         </div>
@@ -852,22 +931,22 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                         key={lvl}
                         className={`flex items-start gap-2.5 p-2.5 rounded-xl border cursor-pointer transition-all ${
                           checked
-                            ? 'bg-white border-[#EC6A9A] shadow-sm'
-                            : 'bg-white/60 border-[#F5D0DF] opacity-75'
+                            ? 'bg-white border-[#F59E0B] shadow-sm'
+                            : 'bg-white/60 border-[#F7E3A3] opacity-75'
                         }`}
                       >
                         <input
                           type="checkbox"
                           checked={checked}
                           onChange={() => toggleLevelType(lvl)}
-                          className="mt-0.5 w-4 h-4 accent-[#EC6A9A] rounded"
+                          className="mt-0.5 w-4 h-4 accent-[#F59E0B] rounded"
                         />
                         <div className="flex-1 min-w-0">
                           <div className="flex items-center justify-between gap-1">
-                            <span className="text-xs font-semibold text-[#43313A]">
+                            <span className="text-xs font-semibold text-[#4A3519]">
                               {cfg.iconEmoji} {cfg.label}
                             </span>
-                            <span className="text-[11px] font-bold text-[#EC6A9A]">
+                            <span className="text-[11px] font-bold text-[#F59E0B]">
                               {count} câu
                             </span>
                           </div>
@@ -887,26 +966,26 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                 )}
               </div>
             ) : (
-              <div className="p-3 rounded-2xl bg-[#FFF5F8] border border-[#F5D0DF] flex items-center gap-2.5 text-xs text-[#7E6570]">
-                <Info className="w-4 h-4 text-[#EC6A9A] shrink-0" />
+              <div className="p-3 rounded-2xl bg-[#FFFDF4] border border-[#F7E3A3] flex items-center gap-2.5 text-xs text-[#7C623B]">
+                <Info className="w-4 h-4 text-[#F59E0B] shrink-0" />
                 <span>
-                  Bộ lọc mức độ đang <strong className="text-[#43313A]">TẮT</strong>: Hệ thống lấy tất cả{' '}
-                  <strong className="text-[#EC6A9A]">{availabilityStats.totalAll} câu hỏi</strong> hợp lệ của nguồn đang chọn.
+                  Bộ lọc mức độ đang <strong className="text-[#4A3519]">TẮT</strong>: Hệ thống lấy tất cả{' '}
+                  <strong className="text-[#F59E0B]">{availabilityStats.totalAll} câu hỏi</strong> hợp lệ của nguồn đang chọn.
                 </span>
               </div>
             )}
           </div>
 
-          {/* 2. Question Count Selection (Section 4.3 & 4.4: Mặc định 40 câu) */}
+          {/* 2. Question Count Selection */}
           {!(examMode === 'comprehensive' && useCustomQuota) && (
             <div className="space-y-2.5">
               <div className="flex items-center justify-between">
-                <label className="text-sm font-bold text-[#43313A]">
+                <label className="text-sm font-bold text-[#4A3519]">
                   Số lượng câu hỏi muốn làm
                 </label>
-                <span className="text-xs text-[#7E6570]">
+                <span className="text-xs text-[#7C623B]">
                   Phù hợp hiện có:{' '}
-                  <strong className="text-[#EC6A9A]">
+                  <strong className="text-[#F59E0B]">
                     {availabilityStats.matchingCount} câu
                   </strong>
                 </span>
@@ -915,6 +994,10 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
                 {QUESTION_COUNT_PRESETS.map((preset) => {
                   const active = !isCustomCount && questionCount === preset.value;
+                  const presetLabel =
+                    preset.value === defaultQuestionCount
+                      ? `${preset.value} câu (Mặc định)`
+                      : preset.label;
                   return (
                     <button
                       key={String(preset.value)}
@@ -926,11 +1009,11 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                       }}
                       className={`py-2 px-3 rounded-xl text-xs font-semibold border transition-all ${
                         active
-                          ? 'bg-[#EC6A9A] text-white border-[#EC6A9A] shadow-sm'
-                          : 'bg-[#FFF5F8] text-[#43313A] border-[#F5D0DF] hover:border-[#F8BBD0]'
+                          ? 'bg-[#F59E0B] text-white border-[#F59E0B] shadow-sm'
+                          : 'bg-[#FFFDF4] text-[#4A3519] border-[#F7E3A3] hover:border-[#FDE08B]'
                       }`}
                     >
-                      {preset.label}
+                      {presetLabel}
                     </button>
                   );
                 })}
@@ -941,8 +1024,8 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                     onClick={() => setIsCustomCount(true)}
                     className={`py-2 px-3 rounded-xl text-xs font-semibold border transition-all ${
                       isCustomCount
-                        ? 'bg-[#EC6A9A] text-white border-[#EC6A9A] shadow-sm'
-                        : 'bg-[#FFF5F8] text-[#43313A] border-[#F5D0DF] hover:border-[#F8BBD0]'
+                        ? 'bg-[#F59E0B] text-white border-[#F59E0B] shadow-sm'
+                        : 'bg-[#FFFDF4] text-[#4A3519] border-[#F7E3A3] hover:border-[#FDE08B]'
                     }`}
                   >
                     Tùy chỉnh...
@@ -959,23 +1042,23 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                     value={customCountInput}
                     onChange={(e) => setCustomCountInput(e.target.value)}
                     placeholder="Nhập số câu..."
-                    className="w-32 px-3 py-1.5 rounded-xl border border-[#F8BBD0] text-sm font-bold text-[#43313A] focus:outline-none focus:border-[#EC6A9A]"
+                    className="w-32 px-3 py-1.5 rounded-xl border border-[#FDE08B] text-sm font-bold text-[#4A3519] focus:outline-none focus:border-[#F59E0B]"
                   />
-                  <span className="text-xs text-[#7E6570]">câu hỏi</span>
+                  <span className="text-xs text-[#7C623B]">câu hỏi</span>
                 </div>
               )}
             </div>
           )}
 
           {/* 3. Shuffle Toggle (Section 4.4) */}
-          <div className="flex items-center justify-between p-3.5 rounded-2xl bg-[#FFF5F8] border border-[#F5D0DF]">
+          <div className="flex items-center justify-between p-3.5 rounded-2xl bg-[#FFFDF4] border border-[#F7E3A3]">
             <div className="flex items-center gap-2.5">
-              <Shuffle className="w-4 h-4 text-[#EC6A9A]" />
+              <Shuffle className="w-4 h-4 text-[#F59E0B]" />
               <div>
-                <p className="text-xs sm:text-sm font-bold text-[#43313A]">
+                <p className="text-xs sm:text-sm font-bold text-[#4A3519]">
                   Xáo trộn thứ tự câu hỏi
                 </p>
-                <p className="text-[11px] text-[#7E6570]">
+                <p className="text-[11px] text-[#7C623B]">
                   {shuffle
                     ? 'Đang bật: Mỗi lượt làm bài có thứ tự câu hỏi ngẫu nhiên mới'
                     : 'Đang tắt: Hiển thị theo thứ tự gốc trong ngân hàng'}
@@ -990,7 +1073,7 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
               aria-label="Xáo trộn thứ tự câu hỏi"
               onClick={() => setShuffle((prev) => !prev)}
               className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors ${
-                shuffle ? 'bg-[#EC6A9A]' : 'bg-gray-300'
+                shuffle ? 'bg-[#F59E0B]' : 'bg-gray-300'
               }`}
             >
               <span
@@ -999,6 +1082,24 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                 }`}
               />
             </button>
+          </div>
+
+          {/* 4. Time Limit Badge (30 phút cho mỗi đề 40 hoặc 50 câu) */}
+          <div className="flex items-center justify-between p-3.5 rounded-2xl bg-[#FFF8DC]/80 border border-[#FDE08B]">
+            <div className="flex items-center gap-2.5">
+              <span className="text-base">⏱️</span>
+              <div>
+                <p className="text-xs sm:text-sm font-bold text-[#4A3519]">
+                  Thời gian làm bài: <span className="text-[#D97706]">30 phút (30:00)</span>
+                </p>
+                <p className="text-[11px] text-[#7C623B]">
+                  Áp dụng thống nhất cho mỗi đề 40 câu hoặc 50 câu (đồng hồ đếm ngược, tự động nộp khi hết giờ)
+                </p>
+              </div>
+            </div>
+            <span className="px-2.5 py-1 rounded-xl bg-white border border-[#FDE08B] text-xs font-extrabold text-[#B45309] shrink-0">
+              30 phút
+            </span>
           </div>
 
           {/* Validation / Error Message */}
@@ -1014,15 +1115,15 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
             type="button"
             disabled={submitting || chapters.length === 0}
             onClick={() => handleStartExam(undefined, false)}
-            className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-[#EC6A9A] to-[#D84B7F] hover:from-[#D84B7F] hover:to-[#C23B6E] text-white font-display font-bold text-base shadow-kitty transition-all flex items-center justify-center gap-2 disabled:opacity-60"
+            className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-[#F59E0B] to-[#D97706] hover:from-[#D97706] hover:to-[#B45309] text-white font-display font-bold text-base shadow-happy transition-all flex items-center justify-center gap-2 disabled:opacity-60"
           >
             <Play className="w-5 h-5 fill-current" />
             <span>
               {submitting
                 ? 'Đang khởi tạo đề thi...'
                 : examMode === 'chapter'
-                ? 'Bắt đầu làm bài theo chương 🎀'
-                : 'Tạo đề kiểm tra tổng hợp 🎀'}
+                ? 'Bắt đầu làm bài theo chương 🐣'
+                : 'Tạo đề kiểm tra tổng hợp 🐣'}
             </span>
           </button>
         </div>
@@ -1031,38 +1132,38 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
       {/* Shortage Confirmation Modal (Sections 4.3, 5.2, 5.3) */}
       {shortageModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm p-4">
-          <div className="bg-white rounded-3xl border-2 border-[#F8BBD0] max-w-md w-full p-6 shadow-kitty-lg space-y-4 animate-in fade-in zoom-in-95 duration-200">
+          <div className="bg-white rounded-3xl border-2 border-[#FDE08B] max-w-md w-full p-6 shadow-happy-lg space-y-4 animate-in fade-in zoom-in-95 duration-200">
             <div className="flex items-center gap-3">
               <div className="w-11 h-11 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
                 <AlertTriangle className="w-6 h-6" />
               </div>
               <div>
-                <h3 className="font-display font-bold text-lg text-[#43313A]">
+                <h3 className="font-display font-bold text-lg text-[#4A3519]">
                   Thông báo số lượng câu hỏi hiện có
                 </h3>
-                <p className="text-xs text-[#7E6570]">
+                <p className="text-xs text-[#7C623B]">
                   Không tự tạo câu giả hoặc lấy câu ngoài phạm vi
                 </p>
               </div>
             </div>
 
-            <p className="text-sm text-[#43313A] leading-relaxed">
+            <p className="text-sm text-[#4A3519] leading-relaxed">
               {shortageModal.response.message}
             </p>
 
             {shortageModal.response.shortages &&
               shortageModal.response.shortages.length > 0 && (
-                <div className="p-3.5 rounded-2xl bg-[#FFF5F8] border border-[#F8BBD0] space-y-2">
-                  <p className="text-xs font-bold text-[#43313A]">
+                <div className="p-3.5 rounded-2xl bg-[#FFFDF4] border border-[#FDE08B] space-y-2">
+                  <p className="text-xs font-bold text-[#4A3519]">
                     Chi tiết mức độ bị thiếu so với yêu cầu:
                   </p>
-                  <ul className="space-y-1 text-xs text-[#7E6570]">
+                  <ul className="space-y-1 text-xs text-[#7C623B]">
                     {shortageModal.response.shortages.map((s) => (
                       <li key={s.type} className="flex items-center justify-between">
                         <span>• Mức độ {s.label}:</span>
                         <span>
                           Yêu cầu <strong>{s.requested}</strong> / Hiện có{' '}
-                          <strong className="text-[#EC6A9A]">{s.available} câu</strong>
+                          <strong className="text-[#F59E0B]">{s.available} câu</strong>
                         </span>
                       </li>
                     ))}
@@ -1070,9 +1171,9 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                 </div>
               )}
 
-            <div className="p-3 rounded-2xl bg-pink-50/80 border border-pink-200 text-xs text-[#43313A]">
+            <div className="p-3 rounded-2xl bg-amber-50/90 border border-amber-200 text-xs text-[#4A3519]">
               Số câu thực tế hợp lệ có thể làm ngay:{' '}
-              <strong className="text-[#EC6A9A] text-sm">
+              <strong className="text-[#F59E0B] text-sm">
                 {shortageModal.response.available_total} câu hỏi
               </strong>
             </div>
@@ -1081,7 +1182,7 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
               <button
                 type="button"
                 onClick={() => setShortageModal(null)}
-                className="flex-1 py-2.5 px-4 rounded-xl border border-[#F8BBD0] text-xs font-bold text-[#43313A] hover:bg-[#FFF5F8]"
+                className="flex-1 py-2.5 px-4 rounded-xl border border-[#FDE08B] text-xs font-bold text-[#4A3519] hover:bg-[#FFFDF4]"
               >
                 Điều chỉnh lại cấu hình
               </button>
@@ -1094,7 +1195,7 @@ export const ExamSetupView: React.FC<ExamSetupViewProps> = ({
                     true
                   )
                 }
-                className="flex-1 py-2.5 px-4 rounded-xl bg-[#EC6A9A] hover:bg-[#D84B7F] text-white text-xs font-bold shadow-sm"
+                className="flex-1 py-2.5 px-4 rounded-xl bg-[#F59E0B] hover:bg-[#D97706] text-white text-xs font-bold shadow-sm"
               >
                 Tiếp tục với {shortageModal.response.available_total} câu hiện có
               </button>

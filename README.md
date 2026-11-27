@@ -35,7 +35,7 @@ Website hỗ trợ thi trắc nghiệm ẩn danh: người học không cần đ
    - Hiển thị Điểm số (thang 10), Tỷ lệ chính xác (%), Tổng số câu, Số câu đúng, Số câu sai, Số câu chưa trả lời và Thời gian làm bài.
    - Xem lại chi tiết từng câu kèm **Giải thích chi tiết** và **Nguồn tài liệu**.
    - Cơ chế **Snapshot** lưu giữ nguyên trạng câu hỏi và đáp án tại thời điểm thi.
-
+sss
 ---
 
 ## 📁 Cấu trúc thư mục

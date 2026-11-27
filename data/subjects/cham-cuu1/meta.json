@@ -1,0 +1,8 @@
+{
+  "code": "cham-cuu1",
+  "name": "Châm cứu 1",
+  "icon": "🪡",
+  "description": "Ngân hàng câu hỏi Châm cứu 1: Xác định huyệt (Thốn B & Thốn F), Kinh Bàng quang, Hệ thống kinh Tâm bào - Tam tiêu, Hệ thống kinh Tâm - Tiểu trường.",
+  "sort_order": 2,
+  "dataFile": "nganhangcauhoi.txt"
+}

@@ -31,11 +31,73 @@ export interface ParseReport {
   errors: string[];
 }
 
+export interface SubjectMeta {
+  code: string;
+  name: string;
+  description?: string;
+  icon?: string;
+  sort_order?: number;
+}
+
+export interface SupplementalQuestionInput {
+  chapter_name: string;
+  content: string;
+  question_type?: string;
+  explanation?: string;
+  source_ref?: string;
+  options: string[];
+  correct_label: ParsedOption['label'];
+}
+
+export function loadSupplementalQuestions(report: ParseReport, filePath: string): void {
+  if (!fs.existsSync(filePath)) return;
+
+  const supplemental = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as SupplementalQuestionInput[];
+  if (!Array.isArray(supplemental)) {
+    throw new Error(`Tệp câu hỏi bổ sung phải là một mảng JSON: ${filePath}`);
+  }
+
+  for (const [index, item] of supplemental.entries()) {
+    const chapter = report.chapters.find((candidate) => candidate.name === item.chapter_name);
+    if (!chapter) {
+      throw new Error(`Không tìm thấy chương "${item.chapter_name}" trong ngân hàng câu hỏi bổ sung.`);
+    }
+
+    if (!item.content?.trim() || !Array.isArray(item.options) || item.options.length !== 4) {
+      throw new Error(`Câu hỏi bổ sung thứ ${index + 1} phải có nội dung và đúng 4 lựa chọn.`);
+    }
+
+    if (
+      item.options.some((option) => typeof option !== 'string' || !option.trim()) ||
+      !['A', 'B', 'C', 'D'].includes(item.correct_label)
+    ) {
+      throw new Error(`Câu hỏi bổ sung thứ ${index + 1} phải có đủ lựa chọn A-D và một đáp án hợp lệ.`);
+    }
+
+    const questionNumber = Math.max(0, ...chapter.questions.map((question) => question.questionNumber)) + 1;
+    chapter.questions.push({
+      questionNumber,
+      content: item.content.trim(),
+      question_type: item.question_type || 'application',
+      explanation: item.explanation || '',
+      source_ref: item.source_ref || 'Bổ sung từ phần giải thích lâm sàng của ngân hàng gốc',
+      options: item.options.map((content, optionIndex) => ({
+        label: (['A', 'B', 'C', 'D'] as const)[optionIndex],
+        content: content.trim(),
+        is_correct: (['A', 'B', 'C', 'D'] as const)[optionIndex] === item.correct_label,
+      })),
+      correctLabel: item.correct_label,
+      sort_order: questionNumber,
+    });
+    report.totalQuestions++;
+  }
+}
+
 function cleanChapterTitle(rawSource: string, index: number): { name: string; description: string } {
-  // e.g. "[BUỔI 1] bài. Dược lý học đại cương .pdf"
+  // e.g. "[BUỔI 1] bài. Dược lý học đại cương .pdf" or "[BUỔI 2] Bài 2.3 - Xác định huyệt.pdf"
   const cleaned = rawSource
-    .replace(/\.pdf$/i, '')
-    .replace(/^\[BUỔI\s*(\d+)\]\s*(bài\.?)?\s*/i, (_, num) => `Chương ${num}: `)
+    .replace(/\.(pdf|pptx|docx)$/i, '')
+    .replace(/^\[BUỔI\s*\d+\]\.?\s*(?:bài\.\s*|bài\s+(?!\d))?/i, '')
     .replace(/\s+/g, ' ')
     .trim();
 
@@ -65,7 +127,7 @@ export function parseNganHangCauHoiTxt(rawText: string): ParseReport {
 
     // Split block into Questions Part and Answer Key Part ("ĐÁP ÁN VÀ GIẢI THÍCH CHI TIẾT")
     const answerSplitIndex = lines.findIndex((l) =>
-      /^ĐÁP ÁN VÀ GIẢI THÍCH CHI TIẾT/i.test(l)
+      /^(?:PHẦN\s+(?:[IVX]+\s*\.\s*)?)?(?:[IVX]+\.\s*)?(?:BẢNG\s+)?ĐÁP ÁN\b/i.test(l)
     );
 
     const questionLines = answerSplitIndex !== -1 ? lines.slice(1, answerSplitIndex) : lines.slice(1);
@@ -74,24 +136,51 @@ export function parseNganHangCauHoiTxt(rawText: string): ParseReport {
     // 1. Parse Answer Key & Explanations first
     const answerMap = new Map<number, { correctLabel: 'A' | 'B' | 'C' | 'D'; explanation: string; source_ref?: string }>();
     let currentAnsNum: number | null = null;
+    const recordAnswer = (qNum: number, label: 'A' | 'B' | 'C' | 'D') => {
+      const existing = answerMap.get(qNum);
+      if (existing) {
+        existing.correctLabel = label;
+      } else {
+        answerMap.set(qNum, { correctLabel: label, explanation: '' });
+      }
+    };
 
     for (const line of answerLines) {
-      if (!line) continue;
+      if (!line || /^[=\-]{3,}$/.test(line)) continue;
       if (/^BẢNG ĐÁP ÁN TỔNG HỢP/i.test(line)) {
         currentAnsNum = null;
         continue;
       }
 
-      const ansMatch = line.match(/^Câu\s*(\d+)\s*:\s*([A-D])/i);
-      if (ansMatch) {
-        const qNum = parseInt(ansMatch[1], 10);
-        const label = ansMatch[2].toUpperCase() as 'A' | 'B' | 'C' | 'D';
-        currentAnsNum = qNum;
-        if (!answerMap.has(qNum)) {
-          answerMap.set(qNum, { correctLabel: label, explanation: '' });
-        } else {
-          const existing = answerMap.get(qNum)!;
-          existing.correctLabel = label;
+      const answerMatches = [...line.matchAll(/Câu\s*(\d+)\s*:\s*\[?([A-D])\]?(?=\s|$|\||[.,])/gi)];
+      if (answerMatches.length > 0) {
+        for (const ansMatch of answerMatches) {
+          const qNum = parseInt(ansMatch[1], 10);
+          const label = ansMatch[2].toUpperCase() as 'A' | 'B' | 'C' | 'D';
+          currentAnsNum = qNum;
+          recordAnswer(qNum, label);
+          if (answerMatches.length === 1) {
+            const inlineExplanation = line.slice(ansMatch.index! + ansMatch[0].length)
+              .replace(/^[\].|]\s*/, '')
+              .trim();
+            if (inlineExplanation) {
+              answerMap.get(qNum)!.explanation = inlineExplanation;
+            }
+          }
+        }
+        continue;
+      }
+
+      // Hỗ trợ định dạng đáp án rút gọn trên 1 dòng (ví dụ: "Câu 1-10: 1B, 2C, 3B...")
+      const compactMatches = [...line.matchAll(/\b(\d{1,2})\s*([A-D])\b/g)];
+      if (compactMatches.length >= 2 && (/^Câu\s*\d+/i.test(line) || /^Phần\s+/i.test(line))) {
+        currentAnsNum = null;
+        for (const m of compactMatches) {
+          const qNum = parseInt(m[1], 10);
+          const label = m[2].toUpperCase() as 'A' | 'B' | 'C' | 'D';
+          if (!answerMap.has(qNum)) {
+            answerMap.set(qNum, { correctLabel: label, explanation: '' });
+          }
         }
         continue;
       }
@@ -121,6 +210,7 @@ export function parseNganHangCauHoiTxt(rawText: string): ParseReport {
 
     let currentQ: TempQuestion | null = null;
     let currentOptLabel: 'A' | 'B' | 'C' | 'D' | null = null;
+    currentAnsNum = null;
 
     const flushQuestion = () => {
       if (!currentQ) return;
@@ -158,33 +248,63 @@ export function parseNganHangCauHoiTxt(rawText: string): ParseReport {
     };
 
     for (const line of questionLines) {
-      if (!line) continue;
+      if (!line || /^[=\-]{3,}$/.test(line)) continue;
       if (/^Tổng số câu:/i.test(line) || /^Hình thức:/i.test(line)) continue;
 
-      if (/^PHẦN\s+I\b/i.test(line) || /NHẬN BIẾT/i.test(line)) {
+      if (/^PHẦN\s+(I|1)\b/i.test(line) || (/^PHẦN\b/i.test(line) && /NHẬN BIẾT/i.test(line))) {
         flushQuestion();
         currentType = 'recognition';
         continue;
       }
-      if (/^PHẦN\s+II\b/i.test(line) || /THÔNG HIỂU/i.test(line)) {
+      if (/^PHẦN\s+(II|2)\b/i.test(line) || (/^PHẦN\b/i.test(line) && /THÔNG HIỂU/i.test(line))) {
         flushQuestion();
         currentType = 'understanding';
         continue;
       }
-      if (/^PHẦN\s+IV\b/i.test(line) || /VẬN DỤNG CAO/i.test(line)) {
+      if (/^PHẦN\s+(IV|4)\b/i.test(line) || (/^PHẦN\b/i.test(line) && /VẬN DỤNG CAO/i.test(line))) {
         flushQuestion();
         currentType = 'advanced_application';
         continue;
       }
-      if (/^PHẦN\s+III\b/i.test(line) || /VẬN DỤNG/i.test(line)) {
+      if (/^PHẦN\s+V\b/i.test(line)) {
         flushQuestion();
         currentType = 'application';
+        continue;
+      }
+      if (/^PHẦN\s+(III|3)\b/i.test(line) || (/^PHẦN\b/i.test(line) && /VẬN DỤNG/i.test(line))) {
+        flushQuestion();
+        currentType = 'application';
+        continue;
+      }
+
+      const inlineAnswerMatch = line.match(/^Câu\s*(\d+)\s*:\s*\[?([A-D])\]?(?:\s*[.|]\s*(.*))?$/i);
+      if (inlineAnswerMatch) {
+        flushQuestion();
+        const qNum = parseInt(inlineAnswerMatch[1], 10);
+        currentAnsNum = qNum;
+        recordAnswer(qNum, inlineAnswerMatch[2].toUpperCase() as 'A' | 'B' | 'C' | 'D');
+        if (inlineAnswerMatch[3]) {
+          answerMap.get(qNum)!.explanation = inlineAnswerMatch[3].trim();
+        }
+        continue;
+      }
+
+      if (currentAnsNum !== null && /^Giải thích\s*:/i.test(line)) {
+        const entry = answerMap.get(currentAnsNum)!;
+        const expText = line.replace(/^Giải thích\s*:\s*/i, '').trim();
+        entry.explanation = entry.explanation ? `${entry.explanation} ${expText}` : expText;
+        continue;
+      }
+
+      if (currentAnsNum !== null && /^Nguồn\s*:/i.test(line)) {
+        answerMap.get(currentAnsNum)!.source_ref = line.replace(/^Nguồn\s*:\s*/i, '').trim();
         continue;
       }
 
       const qMatch = line.match(/^Câu\s*(\d+)\s*[.:]\s*(.+)$/i);
       if (qMatch) {
         flushQuestion();
+        currentAnsNum = null;
         currentQ = {
           qNum: parseInt(qMatch[1], 10),
           contentLines: [qMatch[2].trim()],
@@ -242,12 +362,29 @@ export function parseNganHangCauHoiTxt(rawText: string): ParseReport {
   };
 }
 
-export function findQuestionBankFilePath(): string | null {
+export function findQuestionBankFilePath(subjectCode: string = 'duoc-ly'): string | null {
   const candidates = [
+    path.resolve(process.cwd(), `../data/subjects/${subjectCode}/nganhangcauhoi.txt`),
+    path.resolve(process.cwd(), `data/subjects/${subjectCode}/nganhangcauhoi.txt`),
     path.resolve(process.cwd(), '../nganhangcauhoi.txt'),
     path.resolve(process.cwd(), 'nganhangcauhoi.txt'),
+    'D:\\embe\\ÔN THI CÙNG PNGAN\\data\\subjects\\duoc-ly\\nganhangcauhoi.txt',
     'D:\\embe\\ÔN THI CÙNG PNGAN\\nganhangcauhoi.txt',
     'D:\\embe\\nganhangcauhoi.txt',
+  ];
+  for (const candidate of candidates) {
+    if (fs.existsSync(candidate)) {
+      return candidate;
+    }
+  }
+  return null;
+}
+
+export function getSubjectsDataDir(): string | null {
+  const candidates = [
+    path.resolve(process.cwd(), '../data/subjects'),
+    path.resolve(process.cwd(), 'data/subjects'),
+    'D:\\embe\\ÔN THI CÙNG PNGAN\\data\\subjects',
   ];
   for (const candidate of candidates) {
     if (fs.existsSync(candidate)) {

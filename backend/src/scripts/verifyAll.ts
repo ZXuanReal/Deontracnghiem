@@ -1,5 +1,6 @@
 import assert from 'assert';
 import { prisma } from '../prisma';
+import subjectsRouter from '../routes/subjects';
 import chaptersRouter from '../routes/chapters';
 import examsRouter from '../routes/exams';
 import historyRouter from '../routes/history';
@@ -46,17 +47,66 @@ async function runVerification() {
   const testSessionId = 'test_session_verify_' + Date.now();
 
   try {
+    // 0. Kiểm tra đóng gói môn Dược lý và môn Châm cứu 1
+    const subjectRes = await invokeRouter(subjectsRouter, 'GET', '/');
+    assert(subjectRes.status === 200, 'GET /api/subjects phải trả về 200');
+    assert(subjectRes.data.subjects.length >= 2, 'Phải có ít nhất 2 môn học (Dược lý & Châm cứu 1)');
+    const duocLySub = subjectRes.data.subjects.find((s: any) => s.code === 'duoc-ly');
+    assert(duocLySub, 'Phải có môn học Dược lý với code "duoc-ly"');
+    assert(duocLySub.name === 'Dược lý', 'Tên môn học phải là "Dược lý"');
+    assert(duocLySub.total_questions === 370, 'Môn Dược lý phải có đủ 370 câu hỏi');
+    assert(duocLySub.total_chapters === 9, 'Môn Dược lý phải có đủ 9 chương');
+
+    const chamCuuSub = subjectRes.data.subjects.find((s: any) => s.code === 'cham-cuu1');
+    assert(chamCuuSub, 'Phải có môn học Châm cứu 1 với code "cham-cuu1"');
+    assert(chamCuuSub.name === 'Châm cứu 1', 'Tên môn học phải là "Châm cứu 1"');
+    assert(chamCuuSub.total_questions === 360, 'Môn Châm cứu 1 phải có đủ 360 câu hỏi');
+    assert(chamCuuSub.total_chapters === 9, 'Môn Châm cứu 1 phải có đủ 9 chương');
+
+    const chamCuuChRes = await invokeRouter(chaptersRouter, 'GET', '/', {
+      query: { subject_id: chamCuuSub.id },
+    });
+    assert(chamCuuChRes.data.chapters.length === 9, 'Châm cứu 1 phải có 9 chương');
+    assert(chamCuuChRes.data.chapters[0].total_questions === 40, 'Mỗi chương Châm cứu 1 có 40 câu');
+
+    const genChamCuuComp = await invokeRouter(examsRouter, 'POST', '/generate', {
+      body: {
+        anonymous_session_id: testSessionId,
+        subject_id: chamCuuSub.id,
+        exam_mode: 'comprehensive',
+        filter_enabled: false,
+        question_count: 40,
+        shuffle: true,
+        use_custom_quota: true,
+        custom_quota: {
+          recognition: 10,
+          understanding: 10,
+          application: 10,
+          advanced_application: 10,
+        },
+      },
+    });
+    assert(genChamCuuComp.data.status === 'created', 'Tạo đề tổng hợp Châm cứu 1 (10-10-10-10) phải thành công');
+    assert(genChamCuuComp.data.attempt.questions.length === 40, 'Đề tổng hợp Châm cứu 1 phải đủ 40 câu');
+    await prisma.examAttempt.delete({ where: { id: genChamCuuComp.data.attempt.id } });
+
+    console.log(
+      '✅ [Multi-Subject] Kiểm tra thành công 2 môn: "Dược lý" (9 chương, 370 câu) & "Châm cứu 1" (9 chương, 360 câu).'
+    );
+
     // 1 & 2. Danh sách chương được lấy từ database
-    const chRes = await invokeRouter(chaptersRouter, 'GET', '/');
+    const chRes = await invokeRouter(chaptersRouter, 'GET', '/', {
+      query: { subject_id: duocLySub.id },
+    });
     assert(chRes.status === 200, 'GET /api/chapters phải trả về 200');
     assert(
-      chRes.data.chapters.length === 4,
-      `Phải có 4 chương từ nganhangcauhoi.txt (hiện có ${chRes.data.chapters.length})`
+      chRes.data.chapters.length === 9,
+      `Phải có 9 chương từ nganhangcauhoi.txt (hiện có ${chRes.data.chapters.length})`
     );
     const ch1 = chRes.data.chapters[0];
-    assert(ch1.total_questions === 40, 'Mỗi chương có 40 câu hỏi');
+    assert(ch1.total_questions === 40, 'Chương 1 có 40 câu hỏi');
     console.log(
-      '✅ [Tiêu chí 1, 2] Khởi động API và lấy danh sách 4 chương (160 câu) từ database thành công.'
+      '✅ [Tiêu chí 1, 2] Khởi động API và lấy danh sách 9 chương (370 câu) từ database thành công.'
     );
 
     // 3 & 6. Chọn 1 chương, tắt bộ lọc mức độ -> lấy đủ 40 câu của mọi mức độ

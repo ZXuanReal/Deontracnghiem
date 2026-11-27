@@ -1,0 +1,632 @@
+[
+  {
+    "chapter_name": "Chương 2: Thuốc Tiêu thực, hóa đàm chỉ khái bình suyễn",
+    "content": "Trong tình huống học tập, người ăn nhiều thịt và thức ăn nhiều dầu mỡ bị đầy trướng. Vị thuốc nào được nêu là phù hợp với thực tích do thịt mỡ?",
+    "options": ["Kê nội kim", "Mạch nha", "Sơn tra", "Thần khúc"],
+    "correct_label": "C",
+    "explanation": "Sơn tra có tác dụng tiêu thực hóa tích, đặc biệt với thức ăn giàu đạm và chất béo."
+  },
+  {
+    "chapter_name": "Chương 2: Thuốc Tiêu thực, hóa đàm chỉ khái bình suyễn",
+    "content": "Theo phần lâm sàng, vị thuốc nào thường được dùng để tiêu sữa khi cai sữa?",
+    "options": ["Thần khúc", "Kê nội kim", "Sơn tra", "Mạch nha sao"],
+    "correct_label": "D",
+    "explanation": "Mạch nha sao được nêu là vị thuốc điển hình để tiêu sữa khi cai sữa."
+  },
+  {
+    "chapter_name": "Chương 2: Thuốc Tiêu thực, hóa đàm chỉ khái bình suyễn",
+    "content": "Trong tình huống học tập về trẻ sốt cao co giật, vị thuốc nào được nêu với công năng thanh tâm, trấn kinh và hóa đàm?",
+    "options": ["Thiên trúc hoàng", "Trúc lịch", "Bối mẫu", "Tang bạch bì"],
+    "correct_label": "A",
+    "explanation": "Thiên trúc hoàng được nêu có công năng thanh tâm, trấn kinh, khử đàm."
+  },
+  {
+    "chapter_name": "Chương 2: Thuốc Tiêu thực, hóa đàm chỉ khái bình suyễn",
+    "content": "Trong tình huống học tập về nôn do lạnh ở thai phụ, dạng Bán hạ nào được giải thích là đã chế với gừng?",
+    "options": ["Bán hạ sống", "Khương bán hạ", "Bán hạ chế phèn", "Bán hạ khúc"],
+    "correct_label": "B",
+    "explanation": "Khương bán hạ là Bán hạ chế gừng; phần giải thích nhấn mạnh không dùng Bán hạ sống trong tình huống này."
+  },
+  {
+    "chapter_name": "Chương 2: Thuốc Tiêu thực, hóa đàm chỉ khái bình suyễn",
+    "content": "Theo giải thích lâm sàng, vị thuốc nào có tính lạnh và cần tránh trong tình huống ho hen do Phế hàn?",
+    "options": ["Tang bạch bì", "Bán hạ chế gừng", "Kê nội kim", "Sơn tra"],
+    "correct_label": "A",
+    "explanation": "Tang bạch bì có tính lạnh, thanh Phế nhiệt; phần giải thích lưu ý không phù hợp với biểu hiện Phế hàn."
+  },
+  {
+    "chapter_name": "Chương 2: Thuốc Tiêu thực, hóa đàm chỉ khái bình suyễn",
+    "content": "Vị thuốc nào được nêu vừa giúp tiêu thực thức ăn nguồn gốc thực vật, vừa có tác dụng sáp niệu?",
+    "options": ["Mạch nha", "Thần khúc", "Sơn tra", "Kê nội kim"],
+    "correct_label": "D",
+    "explanation": "Kê nội kim được nêu có tác dụng tiêu thực hóa tích và cố thận, sáp niệu."
+  },
+  {
+    "chapter_name": "Chương 2: Thuốc Tiêu thực, hóa đàm chỉ khái bình suyễn",
+    "content": "Theo giải thích trong ngân hàng, cặp vị thuốc nào chứa dầu béo, có thể nhuận tràng và làm tiêu chảy nặng hơn?",
+    "options": ["Sơn tra và Thần khúc", "Bán hạ và Trúc lịch", "Qua lâu nhân và Khổ hạnh nhân", "Kê nội kim và Mạch nha"],
+    "correct_label": "C",
+    "explanation": "Qua lâu nhân và Khổ hạnh nhân đều chứa dầu béo, có đặc tính nhuận tràng."
+  },
+  {
+    "chapter_name": "Chương 2: Thuốc Tiêu thực, hóa đàm chỉ khái bình suyễn",
+    "content": "Vị thuốc nào được nêu có công năng hóa đàm, đồng thời tán kết và được phối hợp trong chứng khối kết tụ?",
+    "options": ["Tang bạch bì", "Bối mẫu", "Kê nội kim", "Mạch nha"],
+    "correct_label": "B",
+    "explanation": "Bối mẫu được nêu có công năng hóa đàm và tán kết."
+  },
+  {
+    "chapter_name": "Chương 2: Thuốc Tiêu thực, hóa đàm chỉ khái bình suyễn",
+    "content": "Theo giải thích lâm sàng, vị thuốc nào có thể gây kích ứng mạnh khi đắp ngoài da và cần thận trọng về thời gian đắp?",
+    "options": ["Bạch giới tử", "Sơn tra", "Thiên trúc hoàng", "Kê nội kim"],
+    "correct_label": "A",
+    "explanation": "Bạch giới tử dùng ngoài da có thể gây kích ứng, phồng rộp nếu đắp quá lâu."
+  },
+  {
+    "chapter_name": "Chương 2: Thuốc Tiêu thực, hóa đàm chỉ khái bình suyễn",
+    "content": "Vị thuốc nào được nêu vừa hỗ trợ tiêu thực, kiện vị, vừa có công năng sáp niệu và được dùng trong nội dung về sỏi?",
+    "options": ["Kê nội kim", "Sơn tra", "Thần khúc", "Tang bạch bì"],
+    "correct_label": "A",
+    "explanation": "Kê nội kim được nêu có tác dụng tiêu thực hóa tích và sáp niệu; ngân hàng gốc nhấn mạnh tác dụng kép này."
+  },
+  {
+    "chapter_name": "Chương 3: Thuốc Lý khí",
+    "content": "Trong tình huống học tập về Can khí uất kết gây cáu gắt, đau mạn sườn và thống kinh, vị thuốc nào được chọn?",
+    "options": ["Chỉ thực", "Thanh bì", "Hương phụ", "Hậu phác"],
+    "correct_label": "C",
+    "explanation": "Hương phụ được nêu có tác dụng sơ Can giải uất và điều kinh."
+  },
+  {
+    "chapter_name": "Chương 3: Thuốc Lý khí",
+    "content": "Theo phần lâm sàng, vị thuốc nào được nêu vừa hành khí chỉ ẩu vừa có tác dụng an thai?",
+    "options": ["Mộc hương", "Sa nhân", "Chỉ thực", "Thanh bì"],
+    "correct_label": "B",
+    "explanation": "Sa nhân được nêu có tác dụng hành khí, chỉ ẩu và an thai."
+  },
+  {
+    "chapter_name": "Chương 3: Thuốc Lý khí",
+    "content": "Trong tình huống thực tích táo kết với bụng đau chói, ấn cứng, vị thuốc nào được nêu có lực phá khí tiêu tích mạnh?",
+    "options": ["Hậu phác", "Đại phúc bì", "Mộc hương", "Chỉ thực"],
+    "correct_label": "D",
+    "explanation": "Chỉ thực có tác dụng phá khí tiêu tích mạnh, phù hợp nội dung về chứng Bĩ."
+  },
+  {
+    "chapter_name": "Chương 3: Thuốc Lý khí",
+    "content": "Vị thuốc nào được nêu có tác dụng hạ khí tán mãn trong tình huống đầy trướng lan tỏa, ấn mềm?",
+    "options": ["Chỉ thực", "Hậu phác", "Ô dược", "Trầm hương"],
+    "correct_label": "B",
+    "explanation": "Hậu phác có tác dụng hạ khí tán mãn và táo thấp."
+  },
+  {
+    "chapter_name": "Chương 3: Thuốc Lý khí",
+    "content": "Vị thuốc nào được nêu là thuốc đặc trị giáng khí, chỉ ẩu trong tình huống nấc cụt liên tục?",
+    "options": ["Thị đế", "Sa nhân", "Hương phụ", "Mộc hương"],
+    "correct_label": "A",
+    "explanation": "Thị đế được nêu là vị thuốc đặc trị giáng khí, chỉ ẩu và chữa nấc."
+  },
+  {
+    "chapter_name": "Chương 3: Thuốc Lý khí",
+    "content": "Theo phần lâm sàng, vị thuốc nào có công năng ôn thận, sáp niệu trong tình huống đái dầm do thận dương hư?",
+    "options": ["Thanh bì", "Chỉ thực", "Ô dược", "Hậu phác"],
+    "correct_label": "C",
+    "explanation": "Ô dược được nêu có công năng ôn thận sáp niệu."
+  },
+  {
+    "chapter_name": "Chương 3: Thuốc Lý khí",
+    "content": "Vị thuốc nào được nêu có tác dụng phá khí, tán kết trong tình huống vú sưng đau do Can khí uất trệ?",
+    "options": ["Trầm hương", "Hương phụ", "Đại phúc bì", "Thanh bì"],
+    "correct_label": "D",
+    "explanation": "Thanh bì được nêu có tác dụng phá khí tán kết và quy kinh Can Đởm."
+  },
+  {
+    "chapter_name": "Chương 3: Thuốc Lý khí",
+    "content": "Trong nội dung về phù thũng kèm khí trệ đầy bụng, vị thuốc nào được nêu có tác dụng giáng khí và lợi niệu?",
+    "options": ["Hậu phác", "Đại phúc bì", "Chỉ thực", "Mộc hương"],
+    "correct_label": "B",
+    "explanation": "Đại phúc bì có tác dụng giáng khí khoan hung và lợi niệu."
+  },
+  {
+    "chapter_name": "Chương 3: Thuốc Lý khí",
+    "content": "Vị thuốc nào được nêu có công năng giáng khí bình suyễn, ôn thận nạp khí?",
+    "options": ["Trầm hương", "Hậu phác", "Ô dược", "Sa nhân"],
+    "correct_label": "A",
+    "explanation": "Trầm hương được nêu trong tình huống hen suyễn do thận hư không nạp Phế khí."
+  },
+  {
+    "chapter_name": "Chương 3: Thuốc Lý khí",
+    "content": "Trong tình huống nôn mửa liên quan đến ngộ độc rượu, vị thuốc nào được nêu có tác dụng ôn trung chỉ ẩu?",
+    "options": ["Sa nhân", "Thị đế", "Bạch đậu khấu", "Chỉ thực"],
+    "correct_label": "C",
+    "explanation": "Bạch đậu khấu được nêu có tác dụng ôn trung chỉ ẩu và dùng trong nội dung về ngộ độc rượu."
+  },
+  {
+    "chapter_name": "Chương 4: Thuốc Lý khí",
+    "content": "Trong tình huống học tập về Can khí uất kết gây cáu gắt, đau mạn sườn và thống kinh, vị thuốc nào được chọn?",
+    "options": ["Chỉ thực", "Thanh bì", "Hương phụ", "Hậu phác"],
+    "correct_label": "C",
+    "explanation": "Hương phụ được nêu có tác dụng sơ Can giải uất và điều kinh."
+  },
+  {
+    "chapter_name": "Chương 4: Thuốc Lý khí",
+    "content": "Theo phần lâm sàng, vị thuốc nào được nêu vừa hành khí chỉ ẩu vừa có tác dụng an thai?",
+    "options": ["Mộc hương", "Sa nhân", "Chỉ thực", "Thanh bì"],
+    "correct_label": "B",
+    "explanation": "Sa nhân được nêu có tác dụng hành khí, chỉ ẩu và an thai."
+  },
+  {
+    "chapter_name": "Chương 4: Thuốc Lý khí",
+    "content": "Trong tình huống thực tích táo kết với bụng đau chói, ấn cứng, vị thuốc nào được nêu có lực phá khí tiêu tích mạnh?",
+    "options": ["Hậu phác", "Đại phúc bì", "Mộc hương", "Chỉ thực"],
+    "correct_label": "D",
+    "explanation": "Chỉ thực có tác dụng phá khí tiêu tích mạnh, phù hợp nội dung về chứng Bĩ."
+  },
+  {
+    "chapter_name": "Chương 4: Thuốc Lý khí",
+    "content": "Vị thuốc nào được nêu có tác dụng hạ khí tán mãn trong tình huống đầy trướng lan tỏa, ấn mềm?",
+    "options": ["Chỉ thực", "Hậu phác", "Ô dược", "Trầm hương"],
+    "correct_label": "B",
+    "explanation": "Hậu phác có tác dụng hạ khí tán mãn và táo thấp."
+  },
+  {
+    "chapter_name": "Chương 4: Thuốc Lý khí",
+    "content": "Vị thuốc nào được nêu là thuốc đặc trị giáng khí, chỉ ẩu trong tình huống nấc cụt liên tục?",
+    "options": ["Thị đế", "Sa nhân", "Hương phụ", "Mộc hương"],
+    "correct_label": "A",
+    "explanation": "Thị đế được nêu là vị thuốc đặc trị giáng khí, chỉ ẩu và chữa nấc."
+  },
+  {
+    "chapter_name": "Chương 4: Thuốc Lý khí",
+    "content": "Theo phần lâm sàng, vị thuốc nào có công năng ôn thận, sáp niệu trong tình huống đái dầm do thận dương hư?",
+    "options": ["Thanh bì", "Chỉ thực", "Ô dược", "Hậu phác"],
+    "correct_label": "C",
+    "explanation": "Ô dược được nêu có công năng ôn thận sáp niệu."
+  },
+  {
+    "chapter_name": "Chương 4: Thuốc Lý khí",
+    "content": "Vị thuốc nào được nêu có tác dụng phá khí, tán kết trong tình huống vú sưng đau do Can khí uất trệ?",
+    "options": ["Trầm hương", "Hương phụ", "Đại phúc bì", "Thanh bì"],
+    "correct_label": "D",
+    "explanation": "Thanh bì được nêu có tác dụng phá khí tán kết và quy kinh Can Đởm."
+  },
+  {
+    "chapter_name": "Chương 4: Thuốc Lý khí",
+    "content": "Trong nội dung về phù thũng kèm khí trệ đầy bụng, vị thuốc nào được nêu có tác dụng giáng khí và lợi niệu?",
+    "options": ["Hậu phác", "Đại phúc bì", "Chỉ thực", "Mộc hương"],
+    "correct_label": "B",
+    "explanation": "Đại phúc bì có tác dụng giáng khí khoan hung và lợi niệu."
+  },
+  {
+    "chapter_name": "Chương 4: Thuốc Lý khí",
+    "content": "Vị thuốc nào được nêu có công năng giáng khí bình suyễn, ôn thận nạp khí?",
+    "options": ["Trầm hương", "Hậu phác", "Ô dược", "Sa nhân"],
+    "correct_label": "A",
+    "explanation": "Trầm hương được nêu trong tình huống hen suyễn do thận hư không nạp Phế khí."
+  },
+  {
+    "chapter_name": "Chương 4: Thuốc Lý khí",
+    "content": "Trong tình huống nôn mửa liên quan đến ngộ độc rượu, vị thuốc nào được nêu có tác dụng ôn trung chỉ ẩu?",
+    "options": ["Sa nhân", "Thị đế", "Bạch đậu khấu", "Chỉ thực"],
+    "correct_label": "C",
+    "explanation": "Bạch đậu khấu được nêu có tác dụng ôn trung chỉ ẩu và dùng trong nội dung về ngộ độc rượu."
+  },
+  {
+    "chapter_name": "Chương 5: THUỐC TẢ HẠ_",
+    "content": "Trong tình huống học tập về Dương minh phủ thực với bĩ, mãn, táo, thực, bài thuốc nào được nêu là phép tuấn hạ?",
+    "options": ["Ma tử nhân hoàn", "Đại thừa khí thang", "Thập táo thang", "Ngũ nhân hoàn"],
+    "correct_label": "B",
+    "explanation": "Đại thừa khí thang được nêu là bài thuốc công hạ nhiệt kết trong chứng Dương minh phủ thực."
+  },
+  {
+    "chapter_name": "Chương 5: THUỐC TẢ HẠ_",
+    "content": "Trong nội dung về táo bón do Can Thận âm/tinh huyết khuy hư, vị thuốc nào được nêu vừa bổ Can Thận vừa nhuận trường?",
+    "options": ["Hỏa ma nhân", "Hắc chi ma", "Đại hoàng", "Mang tiêu"],
+    "correct_label": "B",
+    "explanation": "Hắc chi ma được nêu có tác dụng bổ Can Thận, ích tinh huyết và nhuận trường."
+  },
+  {
+    "chapter_name": "Chương 5: THUỐC TẢ HẠ_",
+    "content": "Theo tài liệu, vị thuốc nào có sở trường trị tràng nhạc/đàm hạch và mụn nhọt?",
+    "options": ["Cam toại", "Nguyên hoa", "Lô hội", "Đại kích"],
+    "correct_label": "D",
+    "explanation": "Đại kích được nêu có sở trường trị mụn nhọt và tràng nhạc."
+  },
+  {
+    "chapter_name": "Chương 5: THUỐC TẢ HẠ_",
+    "content": "Trong nhóm thuốc trục thủy được nêu, vị thuốc nào không dùng chung với Cam thảo?",
+    "options": ["Cam toại", "Hỏa ma nhân", "Mè đen", "Mật ong"],
+    "correct_label": "A",
+    "explanation": "Cam toại nằm trong nhóm tương phản với Cam thảo theo nội dung Thập bát phản."
+  },
+  {
+    "chapter_name": "Chương 5: THUỐC TẢ HẠ_",
+    "content": "Vị thuốc nào được nêu có tác dụng tuấn hạ lãnh tích trong tình huống hàn tích cấp?",
+    "options": ["Ba đậu sương", "Đại hoàng", "Mang tiêu", "Thương lục"],
+    "correct_label": "A",
+    "explanation": "Ba đậu sương được nêu có công năng tuấn hạ lãnh tích."
+  },
+  {
+    "chapter_name": "Chương 5: THUỐC TẢ HẠ_",
+    "content": "Trong nội dung về phủ thực, vị thuốc nào được nêu phối hợp với Đại hoàng trong Đại thừa khí thang để tả hạ, nhuyễn kiên?",
+    "options": ["Mang tiêu", "Ba đậu sương", "Hỏa ma nhân", "Thương lục"],
+    "correct_label": "A",
+    "explanation": "Mang tiêu được nêu phối hợp với Đại hoàng trong Đại thừa khí thang."
+  },
+  {
+    "chapter_name": "Chương 5: THUỐC TẢ HẠ_",
+    "content": "Theo phần lâm sàng, vị thuốc nào cần thận trọng/kiêng kỵ ở phụ nữ có thai và người tỳ vị hư nhược?",
+    "options": ["Hỏa ma nhân", "Mè đen", "Lô hội", "Mật ong"],
+    "correct_label": "C",
+    "explanation": "Lô hội có tính hàn hạ; phần giải thích nêu thận trọng ở thai phụ và người tỳ vị hư nhược."
+  },
+  {
+    "chapter_name": "Chương 5: THUỐC TẢ HẠ_",
+    "content": "Để giữ tác dụng tả hạ của Đại hoàng, cách sắc nào được nêu là phù hợp?",
+    "options": ["Sắc thật lâu cùng các vị khác", "Ngâm qua đêm", "Dùng sống, không sắc lâu và cho vào sau", "Sao cháy rồi sắc"],
+    "correct_label": "C",
+    "explanation": "Ngân hàng gốc lưu ý dùng Đại hoàng sống và không sắc lâu, thường cho vào sau."
+  },
+  {
+    "chapter_name": "Chương 5: THUỐC TẢ HẠ_",
+    "content": "Trong tình huống ngộ độc thuốc trục thủy gây nôn và tiêu chảy nhiều, biện pháp hỗ trợ nào được nhấn mạnh?",
+    "options": ["Dùng thêm thuốc công hạ", "Bù nước và điện giải", "Hạn chế hoàn toàn dịch", "Tăng liều thuốc trục thủy"],
+    "correct_label": "C",
+    "explanation": "Phần giải thích nhấn mạnh bù nước và điện giải để xử trí nguy cơ mất dịch."
+  },
+  {
+    "chapter_name": "Chương 5: THUỐC TẢ HẠ_",
+    "content": "Trong tình huống táo bón nhẹ kèm biểu hiện Can hỏa vượng, vị thuốc nào được nêu vừa tả hạ vừa thanh Can tả hỏa?",
+    "options": ["Đại hoàng", "Lô hội", "Mang tiêu", "Thương lục"],
+    "correct_label": "B",
+    "explanation": "Lô hội được nêu có tác dụng tả hạ thông tiện và thanh Can tả hỏa."
+  },
+  {
+    "chapter_name": "Chương 6: THUỐC TẢ HẠ_",
+    "content": "Trong tình huống học tập về Dương minh phủ thực, bài thuốc nào được nêu là lựa chọn công hạ?",
+    "options": ["Ngũ nhân hoàn", "Thập táo thang", "Đại thừa khí thang", "Tiểu kiến trung thang"],
+    "correct_label": "C",
+    "explanation": "Đại thừa khí thang được nêu cho chứng Dương minh phủ thực."
+  },
+  {
+    "chapter_name": "Chương 6: THUỐC TẢ HẠ_",
+    "content": "Trong táo bón sau sinh do tân dịch khô và huyết hư, nhóm phép trị nào được nêu là phù hợp hơn công hạ?",
+    "options": ["Trục thủy", "Nhuận hạ", "Tuấn hạ lãnh tích", "Thanh Can tả hỏa"],
+    "correct_label": "B",
+    "explanation": "Phần giải thích nêu dùng phép nhuận hạ, tránh công hạ làm tổn thương thêm tân dịch và chính khí."
+  },
+  {
+    "chapter_name": "Chương 6: THUỐC TẢ HẠ_",
+    "content": "Theo nguyên tắc tương kỵ được nhắc trong phần lâm sàng, cặp nào không nên phối hợp?",
+    "options": ["Đại hoàng và Mang tiêu", "Hỏa ma nhân và Mè đen", "Mật ong và Hỏa ma nhân", "Cam thảo và Cam toại"],
+    "correct_label": "D",
+    "explanation": "Cam thảo và Cam toại thuộc cặp tương phản theo Thập bát phản."
+  },
+  {
+    "chapter_name": "Chương 6: THUỐC TẢ HẠ_",
+    "content": "Theo phần lâm sàng, vị thuốc nào được nêu có thể phối hợp Sử quân tử trong nội dung trị cam tích, trùng tích ở trẻ?",
+    "options": ["Lô hội", "Mang tiêu", "Mè đen", "Ba đậu sương"],
+    "correct_label": "B",
+    "explanation": "Lô hội được nêu có tác dụng tả hạ, thanh Can tả hỏa, sát trùng liệu cam."
+  },
+  {
+    "chapter_name": "Chương 6: THUỐC TẢ HẠ_",
+    "content": "Trong nội dung về viêm tụy cấp thể phủ thực, vị thuốc nào được nêu phối hợp Đại hoàng để nhuyễn kiên, thanh hỏa tiêu thũng?",
+    "options": ["Mang tiêu", "Hỏa ma nhân", "Mật ong", "Thương lục"],
+    "correct_label": "A",
+    "explanation": "Mang tiêu được nêu phối hợp với Đại hoàng trong nội dung về phủ thực."
+  },
+  {
+    "chapter_name": "Chương 6: THUỐC TẢ HẠ_",
+    "content": "Vị thuốc nào được nêu có công năng tuấn hạ lãnh tích trong hàn tích cấp tính?",
+    "options": ["Đại hoàng", "Phan tả diệp", "Ba đậu sương", "Hỏa ma nhân"],
+    "correct_label": "C",
+    "explanation": "Ba đậu sương được nêu có công năng tuấn hạ lãnh tích."
+  },
+  {
+    "chapter_name": "Chương 6: THUỐC TẢ HẠ_",
+    "content": "Trong tình huống táo bón nhẹ ở thai phụ, chất nào được nêu có tính nhuận táo thông tiện?",
+    "options": ["Mật ong", "Cam toại", "Đại kích", "Đại hoàng"],
+    "correct_label": "A",
+    "explanation": "Mật ong (Phong mật) được nêu có tính bình, nhuận táo thông tiện."
+  },
+  {
+    "chapter_name": "Chương 6: THUỐC TẢ HẠ_",
+    "content": "Với biểu hiện phù thũng kèm tỳ thận dương hư, nguyên tắc nào được nêu thay cho việc dùng thuốc trục thủy mạnh?",
+    "options": ["Công hạ mạnh", "Thanh Can tả hỏa", "Ôn dương kiện Tỳ, hành khí lợi thủy", "Nhuận hạ đơn thuần"],
+    "correct_label": "C",
+    "explanation": "Phần giải thích nêu nguyên tắc ôn dương kiện Tỳ, hành khí lợi thủy."
+  },
+  {
+    "chapter_name": "Chương 6: THUỐC TẢ HẠ_",
+    "content": "Vị thuốc nào được nêu có thêm công năng trục ứ thông kinh bên cạnh tác dụng tả hạ?",
+    "options": ["Hỏa ma nhân", "Đại hoàng", "Mật ong", "Ba đậu sương"],
+    "correct_label": "B",
+    "explanation": "Đại hoàng được nêu có công năng trục ứ thông kinh."
+  },
+  {
+    "chapter_name": "Chương 6: THUỐC TẢ HẠ_",
+    "content": "Theo phần bào chế, Khiên ngưu tử dùng đường uống cần được xử lý thế nào?",
+    "options": ["Dùng sống hoàn toàn", "Ngâm nước lạnh", "Sao chín", "Sắc thật lâu"],
+    "correct_label": "C",
+    "explanation": "Phần giải thích nhấn mạnh Khiên ngưu tử cần sao chín để giảm tính kích thích."
+  },
+  {
+    "chapter_name": "Chương 10: 2026. bài 1. Đại cương về thuốc YHCT",
+    "content": "Theo lý luận Ngũ vị, vị nào có đặc tính năng tiết, năng táo, năng kiên và thường gắn với thanh tiết hỏa nhiệt?",
+    "options": ["Ngọt", "Đắng", "Chua", "Cay"],
+    "correct_label": "B",
+    "explanation": "Vị đắng được nêu có đặc tính năng tiết, năng táo, năng kiên."
+  },
+  {
+    "chapter_name": "Chương 10: 2026. bài 1. Đại cương về thuốc YHCT",
+    "content": "Theo danh mục Thai cấm dược trong ngân hàng, khi có Bán hạ, Chỉ thực và Can khương thì cần lưu ý điều gì?",
+    "options": ["Có thể tự ý dùng không cần cân nhắc", "Phải hết sức thận trọng và cân nhắc lợi ích-nguy cơ", "Luôn an toàn ở mọi thai kỳ", "Chỉ cần giảm nước sắc là đủ"],
+    "correct_label": "B",
+    "explanation": "Phần giải thích xếp các vị này vào nhóm phải dùng thận trọng ở thai phụ."
+  },
+  {
+    "chapter_name": "Chương 10: 2026. bài 1. Đại cương về thuốc YHCT",
+    "content": "Vị Cay (Tân) của Hương phụ được mô tả có đặc tính nào, phù hợp với hành khí và sơ Can giải uất?",
+    "options": ["Năng tiết, năng táo", "Năng tán, năng hành", "Năng thu, năng sáp", "Năng bổ, năng dưỡng"],
+    "correct_label": "B",
+    "explanation": "Vị Cay được nêu có đặc tính năng tán năng hành."
+  },
+  {
+    "chapter_name": "Chương 10: 2026. bài 1. Đại cương về thuốc YHCT",
+    "content": "Ngũ vị tử và Ô mai đều có vị Chua (Toan); đặc tính nào được nêu giúp thu liễm và cố sáp?",
+    "options": ["Năng tán, năng hành", "Năng tiết, năng táo", "Năng thu, năng sáp", "Năng bổ, năng ôn"],
+    "correct_label": "C",
+    "explanation": "Vị Chua được nêu có đặc tính năng thu năng sáp."
+  },
+  {
+    "chapter_name": "Chương 10: 2026. bài 1. Đại cương về thuốc YHCT",
+    "content": "Theo Thập bát phản, phối hợp Ô đầu với Bán hạ hoặc Bối mẫu được đánh giá thế nào?",
+    "options": ["Là phối hợp tương phản, có nguy cơ tăng độc tính", "Là phối hợp giúp giảm độc", "Là phối hợp bắt buộc để trị ho", "Không có lưu ý tương tác"],
+    "correct_label": "A",
+    "explanation": "Ô đầu phản Bán hạ và Bối mẫu theo quy tắc Thập bát phản."
+  },
+  {
+    "chapter_name": "Chương 10: 2026. bài 1. Đại cương về thuốc YHCT",
+    "content": "Theo nguyên lý thăng giáng phù trầm, tẩm muối được dùng để dẫn tác dụng thuốc theo hướng nào?",
+    "options": ["Giáng, trầm và hướng vào Thận", "Thăng, phù và ra ngoài biểu", "Tán ra phần biểu", "Thu sáp và cố nhiếp"],
+    "correct_label": "A",
+    "explanation": "Vị Mặn thuộc âm, có tính nhuận hạ, trầm giáng và được nêu là dẫn thuốc vào Thận."
+  },
+  {
+    "chapter_name": "Chương 10: 2026. bài 1. Đại cương về thuốc YHCT",
+    "content": "Trong tình huống cảm mạo phong hàn cần giải biểu, hướng tác dụng nào được nêu phù hợp?",
+    "options": ["Giáng và trầm", "Thu và sáp", "Thăng và phù", "Tả hạ và nhuận"],
+    "correct_label": "C",
+    "explanation": "Giải biểu được gắn với xu hướng thăng, phù, hướng ra ngoài biểu."
+  },
+  {
+    "chapter_name": "Chương 10: 2026. bài 1. Đại cương về thuốc YHCT",
+    "content": "Khi dùng thuốc kiện Tỳ tiêu đạo theo nội dung về kiêng kỵ ăn uống, nhóm thực phẩm nào cần hạn chế?",
+    "options": ["Rau củ mềm", "Nước ấm", "Cháo loãng", "Thức ăn nhiều béo, khó tiêu"],
+    "correct_label": "D",
+    "explanation": "Phần giải thích lưu ý kiêng chất béo và thức ăn khó tiêu để không tăng gánh nặng cho Tỳ vị."
+  },
+  {
+    "chapter_name": "Chương 10: 2026. bài 1. Đại cương về thuốc YHCT",
+    "content": "Cặp vị thuốc nào được nêu thuộc Thập bát phản và không nên phối hợp?",
+    "options": ["Đại hoàng và Mang tiêu", "Cam thảo và Cam toại", "Ngũ vị tử và Ô mai", "Hương phụ và Sa nhân"],
+    "correct_label": "B",
+    "explanation": "Cam thảo phản Cam toại theo quy tắc Thập bát phản."
+  },
+  {
+    "chapter_name": "Chương 10: 2026. bài 1. Đại cương về thuốc YHCT",
+    "content": "Với yêu cầu chọn thuốc vị đắng, tính hàn để tác động vùng Tỳ Vị theo quy kinh, cặp nào được nêu trong phần giải thích?",
+    "options": ["Đương quy hoặc Long nhãn", "Đại hoàng hoặc Mang tiêu", "Hoàng cầm hoặc Thương truật", "Nhân sâm hoặc Thục địa"],
+    "correct_label": "C",
+    "explanation": "Phần giải thích nêu Hoàng cầm hoặc Thương truật khi bàn về kết hợp khí vị và quy kinh."
+  },
+  {
+    "chapter_name": "Chương 13: bài 12.Thuốc Bình Can_",
+    "content": "Trong tình huống học tập về sốt cao co giật do nhiệt cực sinh phong, nhóm phối hợp nào được nêu?",
+    "options": ["Ôn trung và bổ dương", "Bổ khí và cố sáp", "Thanh nhiệt tả hỏa và Bình Can tức phong", "Trục thủy và công hạ"],
+    "correct_label": "C",
+    "explanation": "Phần giải thích nêu phối hợp thanh nhiệt tả hỏa với Bình Can tức phong."
+  },
+  {
+    "chapter_name": "Chương 13: bài 12.Thuốc Bình Can_",
+    "content": "Trong tình huống Can dương thượng kháng do Thận âm hư, nguyên tắc trị bản nào được nêu phối hợp?",
+    "options": ["Phối thuốc ôn dương", "Phối thuốc tư âm bổ huyết", "Chỉ dùng thuốc trục thủy", "Chỉ dùng thuốc công hạ"],
+    "correct_label": "B",
+    "explanation": "Phần giải thích nêu cần phối hợp thuốc tư âm bổ huyết khi gốc bệnh là âm hư."
+  },
+  {
+    "chapter_name": "Chương 13: bài 12.Thuốc Bình Can_",
+    "content": "Vị thuốc nào được nêu trong nhóm Bình Can tức phong có tác dụng an thai và bổ Can Thận?",
+    "options": ["Tang ký sinh", "Thuyền thoái", "Toàn yết", "Địa long"],
+    "correct_label": "A",
+    "explanation": "Tang ký sinh được nêu có tác dụng an thai, bổ Can Thận và cường cân cốt."
+  },
+  {
+    "chapter_name": "Chương 13: bài 12.Thuốc Bình Can_",
+    "content": "Trong nội dung về di chứng trúng phong mạn tính thiên về hàn, vị thuốc nào được nêu có lực tẩu tán, thông lạc mạnh?",
+    "options": ["Câu đằng", "Thuyền thoái", "Ngô công", "Tang ký sinh"],
+    "correct_label": "C",
+    "explanation": "Ngô công được nêu có tính ấm và thế mạnh tẩu tán, thông lạc."
+  },
+  {
+    "chapter_name": "Chương 13: bài 12.Thuốc Bình Can_",
+    "content": "Theo phần lâm sàng, vị thuốc nào được nêu trong nội dung giải độc rắn cắn?",
+    "options": ["Toàn yết", "Địa long", "Câu đằng", "Ngô công"],
+    "correct_label": "A",
+    "explanation": "Ngô công được nêu trong nội dung về giải độc rắn cắn."
+  },
+  {
+    "chapter_name": "Chương 13: bài 12.Thuốc Bình Can_",
+    "content": "Vị thuốc nào được nêu phù hợp với nội dung về dạ đề ở trẻ nhỏ?",
+    "options": ["Toàn yết", "Địa long", "Thuyền thoái", "Ngô công"],
+    "correct_label": "C",
+    "explanation": "Thuyền thoái được nêu có công năng trấn kinh nhẹ và dùng trong nội dung về dạ đề."
+  },
+  {
+    "chapter_name": "Chương 13: bài 12.Thuốc Bình Can_",
+    "content": "Theo phần an toàn, dấu hiệu nào có thể xuất hiện khi dùng quá liều Toàn yết?",
+    "options": ["Tăng cảm giác thèm ăn", "Da khô thoáng qua", "Ù tai đơn độc", "Nhịp tim chậm, tụt huyết áp và nguy cơ liệt hô hấp"],
+    "correct_label": "D",
+    "explanation": "Ngân hàng gốc cảnh báo độc tính thần kinh khi dùng Toàn yết quá liều."
+  },
+  {
+    "chapter_name": "Chương 13: bài 12.Thuốc Bình Can_",
+    "content": "Trong tình huống hen phế quản thể đàm nhiệt, vị thuốc nào được nêu có tác dụng bình suyễn?",
+    "options": ["Câu đằng", "Địa long", "Tang ký sinh", "Thuyền thoái"],
+    "correct_label": "B",
+    "explanation": "Địa long được nêu có tác dụng thanh Phế nhiệt, hóa đàm và bình suyễn."
+  },
+  {
+    "chapter_name": "Chương 13: bài 12.Thuốc Bình Can_",
+    "content": "Theo phần an toàn, vị thuốc nào cần tránh ở thai phụ trong tình huống được mô tả?",
+    "options": ["Thuyền thoái", "Tang ký sinh", "Kê huyết đằng", "Đương quy"],
+    "correct_label": "A",
+    "explanation": "Ngân hàng gốc lưu ý thận trọng/chống chỉ định Thuyền thoái trong tình huống thai phụ."
+  },
+  {
+    "chapter_name": "Chương 13: bài 12.Thuốc Bình Can_",
+    "content": "Trong nội dung về người tỳ vị hư hàn cần dùng vị Bình Can tính hàn, nhóm phối hợp nào được nêu để hỗ trợ Tỳ vị?",
+    "options": ["Cam toại và Đại kích", "Đại hoàng và Mang tiêu", "Can khương và Bạch truật", "Ba đậu sương và Nguyên hoa"],
+    "correct_label": "C",
+    "explanation": "Phần giải thích nêu phối hợp thuốc ôn trung kiện Tỳ như Can khương, Bạch truật."
+  },
+  {
+    "chapter_name": "Chương 15: 2026 YDCT THUỐC cố sáp",
+    "content": "Vị thuốc nào được nêu có tác dụng liễm Phế chỉ khái và thanh lợi yết hầu?",
+    "options": ["Sơn thù du", "Tang phiêu tiêu", "Kha tử", "Thạch lựu bì"],
+    "correct_label": "C",
+    "explanation": "Kha tử được nêu có tác dụng liễm Phế chỉ khái, thanh lợi yết hầu."
+  },
+  {
+    "chapter_name": "Chương 15: 2026 YDCT THUỐC cố sáp",
+    "content": "Theo nguyên tắc Bế môn lưu khấu, khi tiêu chảy do thấp nhiệt cần tránh dùng sớm nhóm thuốc nào?",
+    "options": ["Thuốc giải biểu", "Thuốc Cố sáp", "Thuốc bổ khí", "Thuốc dưỡng âm"],
+    "correct_label": "B",
+    "explanation": "Phần giải thích cảnh báo không dùng thuốc Cố sáp sớm khi thấp nhiệt còn hiện diện."
+  },
+  {
+    "chapter_name": "Chương 15: 2026 YDCT THUỐC cố sáp",
+    "content": "Vị thuốc nào được nêu là thuốc đặc trị chứng đái dầm ở trẻ em?",
+    "options": ["Ô mai", "Liên tử", "Khiếm thực", "Tang phiêu tiêu"],
+    "correct_label": "D",
+    "explanation": "Tang phiêu tiêu được nêu có công năng ích thận cố tinh, sáp niệu."
+  },
+  {
+    "chapter_name": "Chương 15: 2026 YDCT THUỐC cố sáp",
+    "content": "Trong nội dung về đau bụng do giun, vị thuốc nào có vị chua và được nêu có tác dụng an hồi chỉ thống?",
+    "options": ["Kha tử", "Ô mai", "Sơn thù du", "Xích thạch chi"],
+    "correct_label": "B",
+    "explanation": "Ô mai được nêu có tác dụng an hồi chỉ thống trong nội dung về đau bụng do giun."
+  },
+  {
+    "chapter_name": "Chương 15: 2026 YDCT THUỐC cố sáp",
+    "content": "Vị thuốc nào được nêu vừa ích thận cố tinh, vừa dưỡng tâm an thần?",
+    "options": ["Kha tử", "Tang phiêu tiêu", "Xích thạch chi", "Liên tử"],
+    "correct_label": "D",
+    "explanation": "Liên tử được nêu có tác dụng ích thận cố tinh và dưỡng tâm an thần."
+  },
+  {
+    "chapter_name": "Chương 15: 2026 YDCT THUỐC cố sáp",
+    "content": "Vị thuốc nào được nêu có tác dụng bổ thận kiện Tỳ, khu thấp chỉ đới?",
+    "options": ["Sơn thù du", "Ô mai", "Khiếm thực", "Ngũ vị tử"],
+    "correct_label": "C",
+    "explanation": "Khiếm thực được nêu có tác dụng bổ thận kiện Tỳ, khu thấp chỉ đới."
+  },
+  {
+    "chapter_name": "Chương 15: 2026 YDCT THUỐC cố sáp",
+    "content": "Vị thuốc nào được nêu vừa liễm Phế chỉ khái, vừa ích khí sinh tân chỉ khát?",
+    "options": ["Ngũ vị tử", "Ô mai", "Kha tử", "Tang phiêu tiêu"],
+    "correct_label": "A",
+    "explanation": "Ngũ vị tử được nêu có tác dụng liễm Phế chỉ khái và ích khí sinh tân."
+  },
+  {
+    "chapter_name": "Chương 15: 2026 YDCT THUỐC cố sáp",
+    "content": "Vị thuốc nào được nêu có tác dụng sáp trường chỉ tả, chỉ huyết và sinh cơ liễm sang?",
+    "options": ["Khiếm thực", "Xích thạch chi", "Sơn thù du", "Liên tử"],
+    "correct_label": "B",
+    "explanation": "Xích thạch chi được nêu có tác dụng sáp trường chỉ tả, chỉ huyết và sinh cơ liễm sang."
+  },
+  {
+    "chapter_name": "Chương 15: 2026 YDCT THUỐC cố sáp",
+    "content": "Trong tình huống chảy máu do huyết nhiệt, nguyên tắc nào được nêu thay cho việc dùng thuốc Cố sáp?",
+    "options": ["Dùng thuốc trục thủy", "Dùng thuốc ôn trung", "Dùng thuốc công hạ", "Tránh cố sáp và thanh nhiệt lương huyết"],
+    "correct_label": "D",
+    "explanation": "Phần giải thích cảnh báo Bế môn lưu khấu và nêu hướng thanh nhiệt lương huyết."
+  },
+  {
+    "chapter_name": "Chương 15: 2026 YDCT THUỐC cố sáp",
+    "content": "Vị thuốc nào được nêu có công năng bổ Can Thận, cố tinh và súc niệu?",
+    "options": ["Liên tử", "Sơn thù du", "Ô mai", "Kha tử"],
+    "correct_label": "B",
+    "explanation": "Sơn thù du được nêu có tác dụng bổ Can Thận cố tinh, súc niệu."
+  },
+  {
+    "chapter_name": "Chương 19: thuốc bổ khí huyết",
+    "content": "Trong tình huống học tập về khí hư muốn thoát, vị thuốc nào được nêu có công năng đại bổ nguyên khí, cứu thoát?",
+    "options": ["Đảng sâm", "Thái tử sâm", "Nhân sâm", "Hoàng kỳ"],
+    "correct_label": "C",
+    "explanation": "Nhân sâm được nêu có công năng đại bổ nguyên khí, cứu thoát."
+  },
+  {
+    "chapter_name": "Chương 19: thuốc bổ khí huyết",
+    "content": "Vị thuốc nào được nêu vừa bổ huyết, vừa hoạt huyết, điều kinh chỉ thống?",
+    "options": ["Long nhãn", "Đương quy", "Thục địa", "A giao"],
+    "correct_label": "B",
+    "explanation": "Đương quy được nêu có tác dụng bổ huyết, hoạt huyết và điều kinh."
+  },
+  {
+    "chapter_name": "Chương 19: thuốc bổ khí huyết",
+    "content": "Theo phần lâm sàng, vị thuốc nào được nêu có tác dụng bổ khí thăng dương và ích vệ cố biểu?",
+    "options": ["Nhân sâm", "Đảng sâm", "Tây dương sâm", "Hoàng kỳ"],
+    "correct_label": "D",
+    "explanation": "Hoàng kỳ được nêu có tác dụng bổ khí thăng dương, ích vệ cố biểu."
+  },
+  {
+    "chapter_name": "Chương 19: thuốc bổ khí huyết",
+    "content": "Loại sâm nào được nêu có tính mát, bổ khí dưỡng âm và sinh tân chỉ khát?",
+    "options": ["Nhân sâm", "Tây dương sâm", "Đảng sâm", "Thái tử sâm"],
+    "correct_label": "B",
+    "explanation": "Tây dương sâm được nêu có tính mát, bổ khí dưỡng âm và sinh tân chỉ khát."
+  },
+  {
+    "chapter_name": "Chương 19: thuốc bổ khí huyết",
+    "content": "Theo nội dung về an toàn trong ngân hàng, cặp vị thuốc nào cần tránh ở người đái tháo đường, tỳ vị hư nhược và đầy bụng?",
+    "options": ["Hoài sơn và Đại táo", "Nhân sâm và Hoàng kỳ", "Đương quy và A giao", "Long nhãn và Kê huyết đằng"],
+    "correct_label": "A",
+    "explanation": "Phần giải thích nêu Hoài sơn và Đại táo có thể không phù hợp với các yếu tố được mô tả trong câu hỏi."
+  },
+  {
+    "chapter_name": "Chương 19: thuốc bổ khí huyết",
+    "content": "Vị thuốc nào được nêu có tác dụng tư âm, nhuận táo, bổ huyết và chỉ huyết?",
+    "options": ["Đương quy", "Thục địa", "A giao", "Long nhãn"],
+    "correct_label": "C",
+    "explanation": "A giao được nêu có tác dụng tư âm, nhuận táo, bổ huyết và chỉ huyết."
+  },
+  {
+    "chapter_name": "Chương 19: thuốc bổ khí huyết",
+    "content": "Vị thuốc nào được nêu có tác dụng hoạt huyết bổ huyết, thư cân hoạt lạc?",
+    "options": ["Đương quy", "Long nhãn", "Thục địa", "Kê huyết đằng"],
+    "correct_label": "D",
+    "explanation": "Kê huyết đằng được nêu có tác dụng hoạt huyết bổ huyết, thư cân hoạt lạc."
+  },
+  {
+    "chapter_name": "Chương 19: thuốc bổ khí huyết",
+    "content": "Vị thuốc nào được nêu có tác dụng bổ ích Tâm Tỳ, dưỡng huyết an thần?",
+    "options": ["Thục địa", "Long nhãn", "A giao", "Đương quy"],
+    "correct_label": "B",
+    "explanation": "Long nhãn được nêu có tác dụng bổ ích Tâm Tỳ và dưỡng huyết an thần."
+  },
+  {
+    "chapter_name": "Chương 19: thuốc bổ khí huyết",
+    "content": "Vị thuốc nào được nêu có công năng bổ huyết tư âm, ích tinh điền tủy?",
+    "options": ["Thục địa", "Long nhãn", "Kê huyết đằng", "A giao"],
+    "correct_label": "A",
+    "explanation": "Thục địa được nêu có công năng bổ huyết tư âm, ích tinh điền tủy."
+  },
+  {
+    "chapter_name": "Chương 19: thuốc bổ khí huyết",
+    "content": "Vị thuốc nào được nêu có tác dụng kiện Tỳ hóa thấp, hòa trung và giải thử?",
+    "options": ["Hoài sơn", "Đảng sâm", "Bạch biển đậu", "Hoàng kỳ"],
+    "correct_label": "C",
+    "explanation": "Bạch biển đậu được nêu có tác dụng kiện Tỳ hóa thấp, hòa trung, giải thử."
+  }
+]

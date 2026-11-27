@@ -1,4 +1,5 @@
 import {
+  Subject,
   Chapter,
   CustomQuota,
   ExamAttempt,
@@ -7,7 +8,10 @@ import {
 } from '../types/quiz';
 import { getAnonymousSessionId } from '../utils/formatters';
 
-const API_BASE = '/api';
+// Hỗ trợ cấu hình VITE_API_URL khi deploy Frontend tách biệt (ví dụ Vercel/Netlify)
+// Mặc định gọi relative '/api' khi chạy local hoặc full-stack trên cùng domain
+const RAW_API_URL = import.meta.env.VITE_API_URL || '';
+const API_BASE = (RAW_API_URL ? RAW_API_URL.replace(/\/$/, '') : '') + '/api';
 
 async function handleResponse<T>(res: Response): Promise<T> {
   const data = await res.json().catch(() => ({}));
@@ -17,13 +21,21 @@ async function handleResponse<T>(res: Response): Promise<T> {
   return data as T;
 }
 
-export async function fetchChapters(): Promise<Chapter[]> {
-  const res = await fetch(`${API_BASE}/chapters`);
+export async function fetchSubjects(): Promise<Subject[]> {
+  const res = await fetch(`${API_BASE}/subjects`);
+  const data = await handleResponse<{ subjects: Subject[] }>(res);
+  return data.subjects;
+}
+
+export async function fetchChapters(subjectId?: number | null): Promise<Chapter[]> {
+  const url = subjectId ? `${API_BASE}/chapters?subject_id=${subjectId}` : `${API_BASE}/chapters`;
+  const res = await fetch(url);
   const data = await handleResponse<{ chapters: Chapter[] }>(res);
   return data.chapters;
 }
 
 export interface GenerateExamPayload {
+  subject_id?: number;
   exam_mode: 'chapter' | 'comprehensive';
   chapter_id?: number;
   chapter_ids?: number[];
@@ -102,11 +114,13 @@ export async function submitExamAttempt(
 export async function fetchExamHistory(params?: {
   sort?: 'asc' | 'desc';
   mode?: 'chapter' | 'comprehensive' | 'all';
+  subject_id?: number | null;
 }): Promise<HistorySummaryItem[]> {
   const query = new URLSearchParams();
   query.set('session_id', getAnonymousSessionId());
   if (params?.sort) query.set('sort', params.sort);
   if (params?.mode && params.mode !== 'all') query.set('mode', params.mode);
+  if (params?.subject_id) query.set('subject_id', String(params.subject_id));
 
   const res = await fetch(`${API_BASE}/history?${query.toString()}`);
   const data = await handleResponse<{ history: HistorySummaryItem[] }>(res);

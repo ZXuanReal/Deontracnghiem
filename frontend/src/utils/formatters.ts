@@ -108,25 +108,25 @@ export const QUESTION_LEVEL_CONFIG: Record<
   recognition: {
     label: 'Nhận biết',
     shortDesc: 'Ghi nhớ khái niệm, định nghĩa, phân loại cơ bản',
-    badgeClass: 'bg-pink-100 text-pink-800 border-pink-200',
-    iconEmoji: '🌸',
+    badgeClass: 'bg-yellow-100 text-yellow-900 border-yellow-300',
+    iconEmoji: '🐣',
   },
   understanding: {
     label: 'Thông hiểu',
     shortDesc: 'Giải thích cơ chế, nguyên lý, mối liên hệ dược lý',
-    badgeClass: 'bg-purple-100 text-purple-800 border-purple-200',
-    iconEmoji: '🎀',
+    badgeClass: 'bg-amber-100 text-amber-900 border-amber-300',
+    iconEmoji: '🌻',
   },
   application: {
     label: 'Vận dụng',
     shortDesc: 'Áp dụng kiến thức vào tình huống lâm sàng cụ thể',
-    badgeClass: 'bg-amber-100 text-amber-800 border-amber-200',
+    badgeClass: 'bg-orange-100 text-orange-900 border-orange-300',
     iconEmoji: '⭐',
   },
   advanced_application: {
     label: 'Vận dụng cao',
     shortDesc: 'Phân tích chuyên sâu, xử trí tương tác phức tạp',
-    badgeClass: 'bg-rose-100 text-rose-800 border-rose-200',
+    badgeClass: 'bg-emerald-100 text-emerald-900 border-emerald-300',
     iconEmoji: '👑',
   },
 };

@@ -7,16 +7,33 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
+model Subject {
+  id            Int           @id @default(autoincrement())
+  code          String        @unique // e.g. "duoc-ly"
+  name          String        // "Dược lý"
+  description   String?
+  icon          String?       @default("💊")
+  sort_order    Int           @default(0)
+  is_active     Boolean       @default(true)
+  created_at    DateTime      @default(now())
+  chapters      Chapter[]
+  exam_attempts ExamAttempt[]
+}
+
 model Chapter {
   id            Int           @id @default(autoincrement())
+  subject_id    Int?          @default(1)
   name          String
   description   String?
   sort_order    Int           @default(0)
   is_active     Boolean       @default(true)
   is_sample     Boolean       @default(false)
   created_at    DateTime      @default(now())
+  subject       Subject?      @relation(fields: [subject_id], references: [id], onDelete: Cascade)
   questions     Question[]
   exam_attempts ExamAttempt[]
+
+  @@index([subject_id, is_active])
 }
 
 model Question {
@@ -52,6 +69,7 @@ model Option {
 model ExamAttempt {
   id                   String          @id @default(uuid())
   anonymous_session_id String
+  subject_id           Int?
   exam_mode            String          // "chapter" | "comprehensive"
   chapter_id           Int?
   title                String
@@ -66,10 +84,12 @@ model ExamAttempt {
   duration_seconds     Int             @default(0)
   settings_snapshot    String          // JSON string
   status               String          @default("in_progress") // "in_progress" | "completed"
+  subject              Subject?        @relation(fields: [subject_id], references: [id], onDelete: SetNull)
   chapter              Chapter?        @relation(fields: [chapter_id], references: [id], onDelete: SetNull)
   attempt_answers      AttemptAnswer[]
 
   @@index([anonymous_session_id, status, completed_at])
+  @@index([subject_id])
 }
 
 model AttemptAnswer {
@@ -80,7 +100,7 @@ model AttemptAnswer {
   selected_label          String?
   is_correct              Boolean     @default(false)
   sort_order              Int         @default(0)
-  question_snapshot       String      // JSON string: { id, content, question_type, chapter_id, chapter_name, source_ref }
+  question_snapshot       String      // JSON string: { id, content, question_type, chapter_id, chapter_name, source_ref, subject_name }
   options_snapshot        String      // JSON string: [{ id, label, content, is_correct }]
   correct_answer_snapshot String      // "A" | "B" | "C" | "D"
   explanation_snapshot    String?

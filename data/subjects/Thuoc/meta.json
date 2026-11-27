@@ -1,0 +1,8 @@
+{
+  "code": "thuoc",
+  "name": "Thuốc Y Học Cổ Truyền",
+  "description": "Ngân hàng câu hỏi Thuốc Y học cổ truyền, gồm 19 chương và các đề 50 câu.",
+  "icon": "🌿",
+  "sort_order": 3,
+  "dataFile": "nganhangcauhoi.txt"
+}

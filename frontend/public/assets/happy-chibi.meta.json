@@ -1,0 +1,19 @@
+{
+  "name": "Happy",
+  "characterType": "2D Chibi",
+  "viewDirection": "Front (Chính diện)",
+  "aspectRatio": "1:1",
+  "targetSize": {
+    "width": 1024,
+    "height": 1024
+  },
+  "format": "PNG",
+  "background": "Transparent",
+  "pivot": "Bottom Center",
+  "pivotNormalized": {
+    "x": 0.5,
+    "y": 0.0
+  },
+  "pixelsPerUnit": 100,
+  "sortingLayer": "Characters"
+}

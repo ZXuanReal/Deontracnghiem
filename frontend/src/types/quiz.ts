@@ -5,8 +5,29 @@ export type QuestionType =
   | 'advanced_application'
   | string;
 
+export interface Subject {
+  id: number;
+  code: string;
+  name: string;
+  description: string | null;
+  icon: string;
+  sort_order: number;
+  total_chapters: number;
+  total_questions: number;
+  counts_by_type: {
+    recognition: number;
+    understanding: number;
+    application: number;
+    advanced_application: number;
+    [key: string]: number;
+  };
+}
+
 export interface Chapter {
   id: number;
+  subject_id?: number | null;
+  subject_name?: string | null;
+  subject_code?: string | null;
   name: string;
   description: string | null;
   sort_order: number;
@@ -54,6 +75,8 @@ export interface CustomQuota {
 }
 
 export interface ExamSettings {
+  subject_id?: number | null;
+  subject_name?: string | null;
   exam_mode: 'chapter' | 'comprehensive';
   chapter_id?: number | null;
   chapter_ids?: number[] | null;
@@ -61,6 +84,7 @@ export interface ExamSettings {
   selected_types: string[];
   requested_question_count: number | 'all';
   actual_question_count: number;
+  time_limit_seconds?: number;
   shuffle: boolean;
   use_custom_quota?: boolean;
   custom_quota?: CustomQuota | null;
@@ -68,6 +92,9 @@ export interface ExamSettings {
 
 export interface ExamAttempt {
   id: string;
+  subject_id?: number | null;
+  subject_name?: string | null;
+  subject_icon?: string | null;
   status?: 'in_progress' | 'completed';
   exam_mode: 'chapter' | 'comprehensive';
   chapter_id: number | null;
@@ -106,6 +133,9 @@ export interface GenerateExamResponse {
 export interface HistorySummaryItem {
   id: string;
   anonymous_session_id: string;
+  subject_id?: number | null;
+  subject_name?: string | null;
+  subject_icon?: string | null;
   exam_mode: 'chapter' | 'comprehensive';
   chapter_id: number | null;
   title: string;

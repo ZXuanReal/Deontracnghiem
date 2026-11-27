@@ -4,33 +4,33 @@
 
 @layer base {
   body {
-    background-color: #FFF5F8;
-    color: #43313A;
+    background-color: #FFFDF4;
+    color: #4A3519;
     font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
-    background-image: 
-      radial-gradient(circle at 15% 15%, rgba(248, 187, 208, 0.22) 0%, transparent 28%),
-      radial-gradient(circle at 85% 80%, rgba(236, 106, 154, 0.12) 0%, transparent 32%);
+    background-image:
+      radial-gradient(circle at 15% 15%, rgba(253, 224, 139, 0.34) 0%, transparent 30%),
+      radial-gradient(circle at 85% 80%, rgba(245, 158, 11, 0.14) 0%, transparent 34%);
     background-attachment: fixed;
   }
 }
 
-/* Custom soft scrollbar */
+/* Custom warm sunny scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #FFF5F8;
+  background: #FFFDF4;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #F8BBD0;
+  background: #FDE08B;
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #EC6A9A;
+  background: #F59E0B;
 }
 
 @keyframes floatSlow {
@@ -44,4 +44,89 @@
 
 .animate-float-slow {
   animation: floatSlow 3.5s ease-in-out infinite;
+}
+
+/* ================= Happy 2D Chibi Mascot (Sorting Layer: Characters) ================= */
+.kitty-layer,
+.happy-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 46;
+}
+.happy-flock-layer {
+  z-index: 45;
+}
+.kitty-layer-fixed,
+.happy-layer-fixed {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  overflow: visible !important;
+}
+.kitty-walker,
+.happy-walker {
+  position: absolute;
+  top: 0;
+  left: 0;
+  will-change: transform;
+  pointer-events: none;
+}
+.happy-sprite {
+  position: relative;
+  display: block;
+  pointer-events: none;
+  transform-origin: 50% 100%;
+  will-change: transform;
+  filter: drop-shadow(0 2px 6px rgba(217, 119, 6, 0.35))
+          drop-shadow(0 6px 14px rgba(180, 83, 9, 0.16));
+}
+.happy-walker:hover .happy-sprite {
+  filter: drop-shadow(0 2px 8px rgba(245, 158, 11, 0.55))
+          drop-shadow(0 8px 18px rgba(217, 119, 6, 0.25));
+}
+.happy-sparkle {
+  position: absolute;
+  font-size: 11px;
+  line-height: 1;
+  color: #f59e0b;
+  opacity: 0;
+  text-shadow: 0 0 6px rgba(253, 224, 71, 0.9);
+  pointer-events: none;
+}
+
+/* ================= Chuchi 2D Chibi Mascot (Sorting Layer: Characters) ================= */
+.chuchi-layer {
+  z-index: 46;
+}
+.chuchi-sprite {
+  position: relative;
+  display: block;
+  pointer-events: none;
+  transform-origin: 50% 100%;
+  will-change: transform;
+  filter: drop-shadow(0 2px 5px rgba(139, 92, 246, 0.28))
+          drop-shadow(0 5px 12px rgba(74, 53, 25, 0.16));
+}
+.chuchi-walker:hover .chuchi-sprite {
+  filter: drop-shadow(0 2px 8px rgba(139, 92, 246, 0.5))
+          drop-shadow(0 7px 16px rgba(109, 40, 217, 0.24));
+}
+.chuchi-sparkle {
+  position: absolute;
+  font-size: 10px;
+  line-height: 1;
+  color: #8b5cf6;
+  opacity: 0;
+  text-shadow: 0 0 6px rgba(196, 181, 253, 0.95);
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .happy-sparkle,
+  .chuchi-sparkle { display: none; }
 }

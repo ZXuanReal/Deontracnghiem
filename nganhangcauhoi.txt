@@ -3122,3 +3122,3535 @@ Nguồn: Nhóm IA: Quinidin / Tác dụng không mong muốn – Trang 57
 
 
 
+
+
+Nguồn tài liệu: [BUỔI 6] bài. Hormon và thuốc tác động hệ nội tiết.pdf
+Tổng số câu: 40 câu.
+Hình thức: Trắc nghiệm 4 lựa chọn A, B, C, D.
+
+PHẦN I. NHẬN BIẾT (10 CÂU)
+Câu 1. Hormon tuyến giáp T4 (Tetraiodothyronin) thuộc nhóm bản chất hóa học nào sau đây?
+A. Dẫn chất acid amin (tyrosin).
+B. Peptid.
+C. Protein.
+D. Steroid.
+Nguồn: Phân loại hormon – Trang 7
+
+Câu 2. Hormon tuyến tụy (insulin, glucagon) thuộc nhóm phân loại nào dựa trên bản chất hóa học?
+A. Steroid.
+B. Peptid hoặc protein.
+C. Dẫn xuất tyrosin.
+D. Dẫn xuất acid béo.
+Nguồn: Phân loại hormon – Trang 7
+
+Câu 3. Tỷ lệ % của T4 (Thyroxine) trong số lượng hormon được hình thành tại tuyến giáp là bao nhiêu?
+A. 10%
+B. 50%
+C. 70%
+D. 90%
+Nguồn: Thyroid hormone formation – Trang 15
+
+Câu 4. Liều dùng hàng ngày của Calcitonin cá hồi (Miacalcic) đường xịt mũi ở bệnh nhân loãng xương thường là bao nhiêu (đơn vị: UI)?
+A. 50 UI - 200 UI dùng mỗi ngày hoặc cách ngày.
+B. 500 UI dùng mỗi ngày.
+C. 10 UI dùng mỗi tuần.
+D. 1000 UI dùng mỗi ngày.
+Nguồn: Calcitonin (Chế phẩm) – Trang 22
+
+Câu 5. Trong điều trị cường giáp, liều tấn công của Thionamid (thiouracil) là bao nhiêu?
+A. 10-20 mg/ngày.
+B. 50-100 mg/ngày.
+C. 150-200 mg/ngày.
+D. 500-1000 mg/ngày.
+Nguồn: Thionamid (thiouracil) – Trang 25
+
+Câu 6. Hormon ACTH được tiết ra từ tuyến nào?
+A. Vỏ thượng thận.
+B. Tuyến tiền yên.
+C. Tuyến tùng.
+D. Tuyến tụy.
+Nguồn: Hormon tuyến yên – Trang 30
+
+Câu 7. Hormon nào sau đây là Glucocorticoid được sinh ra từ lớp bó của vỏ thượng thận?
+A. Aldosteron.
+B. Testosteron.
+C. Cortisol (Hydrocortison).
+D. Adrenalin.
+Nguồn: Hormon vỏ thượng thận – Trang 32
+
+Câu 8. Thuốc Metformin thuộc nhóm thuốc hạ đường huyết nào?
+A. Sulfonylurea.
+B. Biguanid.
+C. Thiazolidinedione (TZD).
+D. Glinides.
+Nguồn: Thuốc hạ đường huyết đường uống – Trang 47
+
+Câu 9. Dapagliflozin là thuốc điều trị đái tháo đường có cơ chế tác dụng như thế nào?
+A. Kích thích tiết insulin.
+B. Ức chế kênh đồng vận chuyển SGLT2 ở ống thận gần, thải glucose qua nước tiểu.
+C. Giảm sản xuất glucose ở gan.
+D. Làm chậm hấp thu carbohydrat ở ruột.
+Nguồn: Thuốc hạ đường huyết (Cơ chế) – Trang 47, 49
+
+Câu 10. Thuốc tránh thai khẩn cấp (như Postinor) có thành phần hoạt chất chính là gì?
+A. Estradiol.
+B. Testosteron.
+C. Levonorgestrel liều cao (1,5mg hoặc 0,75mg).
+D. Mifepriston.
+Nguồn: Bảng Thuốc tránh thai – Trang 60
+
+
+PHẦN II. THÔNG HIỂU (10 CÂU)
+Câu 11. Cơ chế tác động của các hormon bản chất steroid (như estrogen, progesteron) đối với tế bào đích khác biệt như thế nào so với hormon peptid?
+A. Chúng hoạt hóa cAMP và protein kinase ở màng tế bào.
+B. Chúng tan trong lipid, gắn vào receptor nội bào, thay đổi hoạt động phiên mã ARN của gen để tổng hợp protein.
+C. Chúng đóng vai trò như enzym phân giải màng tế bào.
+D. Chúng chỉ tác động vào tủy sống.
+Nguồn: Cơ chế tác động của hormon – Trang 9, 10
+
+Câu 12. Triệu chứng "Chịu lạnh kém, rụng tóc, táo bón, yếu mệt, chậm phát triển trí tuệ (ở trẻ em)" là hậu quả của tình trạng nào?
+A. Cường giáp (Basedow).
+B. Nhiễm độc iod.
+C. Suy giáp (thiếu thyroxin).
+D. Cường cận giáp.
+Nguồn: Hậu quả của thiếu thyroxin – Trang 16
+
+Câu 13. Tác dụng của Calcitonin đối với sự chuyển hóa Canxi trong cơ thể là gì?
+A. Tăng hấp thu Canxi ở ruột và tăng Canxi máu.
+B. Kích thích hủy cốt bào, giải phóng Canxi vào máu.
+C. Ức chế tái hấp thu Canxi ở thận, ức chế hủy cốt bào ở xương, làm giảm Canxi máu.
+D. Tăng sản xuất vitamin D ở thận.
+Nguồn: Calcitonin (Tác dụng) – Trang 20
+
+Câu 14. Sự khác biệt cơ bản về tác dụng trên tim mạch của bệnh cường giáp (Basedow) so với suy giáp là gì?
+A. Cường giáp làm nhịp tim chậm, suy giáp làm nhịp tim nhanh.
+B. Cường giáp gây nhịp tim nhanh, vã mồ hôi, hồi hộp do tăng chuyển hóa cơ sở; suy giáp làm mạch chậm.
+C. Cả hai đều gây hạ huyết áp nặng.
+D. Không có sự khác biệt về tim mạch giữa hai bệnh lý này.
+Nguồn: Bệnh cường giáp & Suy giáp – Trang 16, 24
+
+Câu 15. Vì sao Glucocorticoid (như Prednisolon, Dexamethason) lại gây ra hội chứng Cushing (mặt trăng tròn, gù trâu) khi sử dụng kéo dài?
+A. Vì thuốc làm tăng quá trình tạo cơ bắp.
+B. Vì thuốc làm tăng chuyển hóa lipid, tăng tổng hợp mỡ ở vùng thân mình (mặt, cổ, lưng).
+C. Vì thuốc làm tăng giữ Kali và thải Natri.
+D. Vì thuốc gây phù nề toàn thân do dị ứng.
+Nguồn: Glucocorticoid (Tác dụng) – Trang 33
+
+Câu 16. Chức năng của hormon Oxytocin đối với hệ sinh sản là gì?
+A. Kích thích sinh tinh trùng ở nam giới.
+B. Ức chế rụng trứng.
+C. Kích thích co bóp tử cung gây chuyển dạ, cầm máu sau sinh và kích thích tiết sữa.
+D. Làm dày niêm mạc tử cung.
+Nguồn: Hormon tuyến yên – Trang 30
+
+Câu 17. Trong các thuốc điều trị đái tháo đường, nhóm Sulfonylurea (SU) làm hạ đường huyết chủ yếu thông qua cơ chế nào?
+A. Ức chế hấp thu đường ở ruột non.
+B. Tăng nhạy cảm của tế bào ngoại vi với insulin.
+C. Kích thích tế bào beta của tuyến tụy tiết insulin.
+D. Thải trừ đường qua đường tiểu.
+Nguồn: Bảng đặc điểm thuốc hạ đường huyết – Trang 48
+
+Câu 18. Một trong những nhược điểm nổi bật khi sử dụng Pioglitazon (nhóm TZD) trong điều trị ĐTĐ typ 2 là gì?
+A. Gây hạ đường huyết quá mức và sụt cân nhanh.
+B. Gây tăng cân, phù, suy tim sung huyết và tăng nguy cơ gãy xương.
+C. Rối loạn tiêu hóa nặng nề.
+D. Gây nhiễm toan ceton.
+Nguồn: Bảng đặc điểm thuốc hạ đường huyết – Trang 48
+
+Câu 19. Việc sử dụng Testosteron ở nam giới ngoài tác dụng androgen (phát triển giới tính) còn có tác dụng đồng hóa (anabolic). Đặc điểm của tác dụng đồng hóa là gì?
+A. Giảm sản xuất hồng cầu (erythropoietin).
+B. Tăng thoái hóa protein, loãng xương.
+C. Đồng hóa protid, giữ nitơ, Ca, P, phát triển cơ bắp, kích thích sinh erythropoietin.
+D. Gây nữ hóa tuyến vú.
+Nguồn: Hormon sinh dục (Testosteron) – Trang 54
+
+Câu 20. Thuốc tránh thai loại phối hợp (Estrogen + Progestin) ngăn ngừa thai kỳ bằng cơ chế chính nào?
+A. Diệt tinh trùng tại âm đạo.
+B. Ức chế tuyến yên tiết FSH và LH qua cơ chế điều hòa ngược (feedback âm), từ đó ức chế sự phóng noãn (rụng trứng).
+C. Kích thích tử cung co bóp đẩy trứng ra ngoài.
+D. Ngăn cản tinh trùng đi vào tử cung.
+Nguồn: Thuốc tránh thai (Cơ chế) – Trang 58
+
+
+PHẦN III. VẬN DỤNG (10 CÂU)
+Câu 21. Một bệnh nhân nữ 45 tuổi bị bướu cổ địa phương do thiếu iod trong khẩu phần ăn, tuyến yên tăng tiết TSH nhưng tuyến giáp không tổng hợp đủ T3, T4. Bác sĩ nên chỉ định bổ sung hoạt chất nào sau đây để phòng/trị bệnh?
+A. Insulin.
+B. Corticoid.
+C. Dung dịch Lugol (hoặc Kali iodid).
+D. Calcitonin.
+Nguồn: Muối iodur (I-) và iod – Trang 26, 19
+
+Câu 22. Bệnh nhân có chẩn đoán loãng xương nặng sau mãn kinh, thường xuyên bị đau nhức xương tủy. Bác sĩ chỉ định một loại thuốc hormon dạng xịt mũi để ức chế hủy cốt bào và giảm đau xương. Đó là thuốc gì?
+A. Dexamethason.
+B. Testosteron.
+C. Calcitonin cá hồi (Miacalcic).
+D. Levothyroxin.
+Nguồn: Calcitonin (Chỉ định, Chế phẩm) – Trang 21, 22
+
+Câu 23. Bệnh nhân bị cơn "bão tuyến giáp" (nhiễm độc giáp cấp) cần được kiểm soát nhịp tim đập rất nhanh và giảm triệu chứng cường giao cảm (hồi hộp, lo âu, run tay). Bác sĩ sức hồi sức sẽ kết hợp thuốc kháng giáp với thuốc nào sau đây?
+A. Thuốc phong bế beta-adrenergic (như Propranolol).
+B. Thuốc cường giao cảm (như Adrenalin).
+C. Thuốc lợi tiểu quai.
+D. Thuốc kháng Histamin H1.
+Nguồn: Ức chế beta-adrenergic – Trang 29
+
+Câu 24. Bệnh nhân nam 50 tuổi bị đái tháo đường type 2, có chỉ số BMI = 29 (thừa cân). Không có tiền sử bệnh lý tim mạch hay suy thận. Theo khuyến cáo, thuốc lựa chọn KHỞI ĐẦU để kiểm soát đường huyết và không gây tăng cân là:
+A. Insulin tiêm.
+B. Metformin (nhóm Biguanid).
+C. Glibenclamid (nhóm Sulfonylurea).
+D. Pioglitazon (nhóm TZD).
+Nguồn: Bảng đặc điểm và phác đồ ĐTĐ – Trang 48, 51
+
+Câu 25. Bệnh nhân nữ 60 tuổi bị viêm khớp dạng thấp, đang uống thuốc Methylprednisolon (một loại Glucocorticoid) thời gian dài. Tác dụng không mong muốn (ADR) nào sau đây có nguy cơ cao xảy ra và bệnh nhân cần được cảnh báo?
+A. Viêm tụy cấp.
+B. Suy giáp.
+C. Loét dạ dày - tá tràng, loãng xương, tăng đường huyết.
+D. Giảm mỡ máu.
+Nguồn: Glucocorticoid (ADR) – Trang 34
+
+Câu 26. Bệnh nhân Đái tháo đường đang tiêm Insulin. Sau khi tiêm 30 phút, bệnh nhân cảm thấy bủn rủn, vã mồ hôi, tim đập nhanh, đói lả (dấu hiệu hạ đường huyết). Đây là tác dụng phụ điển hình của nhóm thuốc hạ đường huyết nào khi dùng quá liều hoặc sai thời điểm?
+A. Metformin.
+B. Acarbose.
+C. Insulin hoặc Sulfonylurea.
+D. Sitagliptin (ức chế DPP-4).
+Nguồn: Tác dụng của insulin – Trang 44
+
+Câu 27. Để chẩn đoán hội chứng Cushing (cường tiết cortisol) trên lâm sàng, bác sĩ nội tiết thường sử dụng loại Glucocorticoid tổng hợp nào sau đây để làm test ức chế?
+A. Prednisolon.
+B. Dexamethason.
+C. Hydrocortison.
+D. Triamcinolon.
+Nguồn: Hormon vỏ thượng thận (Glucocorticoid) – Trang 32
+
+Câu 28. Phụ nữ trẻ sau khi quan hệ tình dục không an toàn muốn sử dụng thuốc tránh thai khẩn cấp. Dược sĩ tư vấn cho bệnh nhân sử dụng Postinor (thành phần Levonorgestrel). Lưu ý quan trọng nhất khi dùng loại thuốc này là gì?
+A. Phải dùng vào ngày thứ nhất của chu kỳ kinh nguyệt.
+B. Dùng ngay sau khi quan hệ và không nên dùng quá 4 viên/tháng.
+C. Thuốc này có thể thay thế thuốc phá thai.
+D. Uống liên tục mỗi ngày 1 viên.
+Nguồn: Thuốc tránh thai khẩn cấp – Trang 58
+
+Câu 29. Bệnh nhân 75 tuổi, có nhiều bệnh lý phức tạp đi kèm, sức khỏe yếu. Mục tiêu kiểm soát HbA1c cho bệnh nhân này theo hướng dẫn lão khoa (người già) nên đặt ở mức nào để tránh nguy cơ hạ đường huyết nguy hiểm?
+A. < 6,5%
+B. < 7,0%
+C. < 7,5%
+D. < 8,5%
+Nguồn: Mục tiêu điều trị ĐTĐ (người già) – Trang 41
+
+Câu 30. Sản phụ sau sinh bị đờ tử cung gây băng huyết (chảy máu nhiều do tử cung không co thắt). Bác sĩ sản khoa cần tiêm ngay lập tức một loại hormon để kích thích co bóp tử cung, cầm máu. Đó là hormon nào?
+A. Estrogen.
+B. Progesteron.
+C. Oxytocin.
+D. ADH (Vasopressin).
+Nguồn: Hormon tuyến yên (Oxytocin) – Trang 30
+
+
+PHẦN IV. VẬN DỤNG CAO (10 CÂU)
+Câu 31. Dựa trên cơ chế tác động của hormon tuyến giáp ($T_3, T_4$), giải thích tại sao bệnh nhân cường giáp (Basedow) thường có chỉ số Cholesterol và Triglycerid máu GIẢM thấp hơn bình thường?
+A. Vì hormon tuyến giáp làm giảm hấp thu mỡ ở ruột.
+B. Vì $T_3, T_4$ làm tăng phân hủy triglycerid, phospholipid và tăng chuyển hóa cholesterol thành acid mật để đào thải.
+C. Vì bệnh nhân chán ăn, không hấp thu được dinh dưỡng.
+D. Vì hormon tuyến giáp ức chế men tổng hợp cholesterol tại gan giống nhóm statin.
+Nguồn: Tác dụng của $T_3, T_4$ (Chuyển hóa) – Trang 17
+
+Câu 32. Tại sao thuốc Metformin (Biguanid) thường được ưu tiên lựa chọn đầu tay (first-line) cho bệnh nhân Đái tháo đường type 2 bị béo phì, so với nhóm Sulfonylurea (SU)?
+A. Vì Metformin kích thích tiết insulin rất mạnh.
+B. Vì Metformin không làm tăng cân (thậm chí có thể giúp giảm cân nhẹ), dùng đơn độc ít gây nguy cơ hạ đường huyết quá mức, khác với SU thường gây tăng cân và dễ hạ đường huyết.
+C. Vì Metformin là thuốc tiêm, tác dụng nhanh.
+D. Vì Metformin thải đường qua nước tiểu giúp giảm cân.
+Nguồn: Bảng đặc điểm thuốc hạ đường huyết – Trang 48
+
+Câu 33. Khi điều trị nhiễm độc giáp cấp (Cơn bão giáp trạng) hoặc quá liều Levothyroxin, việc sử dụng Ipodate (Oragrafin) hoặc Corticosteroid liều cao có chung một cơ chế dược lý quan trọng là gì?
+A. Đều phá hủy tuyến giáp vĩnh viễn.
+B. Đều ức chế quá trình chuyển hóa T4 (ít hoạt tính) thành T3 (có hoạt tính sinh học mạnh nhất) ở ngoại biên (gan, thận).
+C. Đều kích thích tuyến yên giảm tiết TSH.
+D. Đều làm tăng đào thải iod qua nước tiểu.
+Nguồn: Ipodate & Corticosteroid – Trang 27, 29
+
+Câu 34. Một bệnh nhân đang điều trị lao bằng Rifampicin (chất cảm ứng men gan mạnh) và đồng thời sử dụng viên tránh thai kết hợp (Estrogen + Progestin). Nguy cơ lâm sàng nào có thể xảy ra và giải thích cơ chế?
+A. Bệnh nhân có nguy cơ mang thai ngoài ý muốn vì Rifampicin gây cảm ứng men gan, làm tăng chuyển hóa và thải trừ hormon tránh thai, dẫn đến giảm nồng độ thuốc trong máu và làm mất tác dụng tránh thai.
+B. Bệnh nhân có nguy cơ huyết khối tĩnh mạch do hai thuốc hiệp đồng tác dụng.
+C. Bệnh nhân bị rong kinh kéo dài do Rifampicin gây rối loạn đông máu.
+D. Không có tương tác thuốc xảy ra giữa 2 loại này.
+Nguồn: Thuốc tránh thai (Tương tác thuốc) – Trang 59
+
+Câu 35. Một bệnh nhân bị Đái tháo đường type 2 có biến chứng suy thận mạn (eGFR thấp). Trong số các thuốc hạ đường huyết sau đây, thuốc nào bị CHỐNG CHỈ ĐỊNH tuyệt đối do nguy cơ tích lũy gây nhiễm acid lactic chết người?
+A. Insulin tiêm.
+B. Sitagliptin (Ức chế DPP-4).
+C. Liraglutide (Đồng vận GLP-1).
+D. Metformin.
+Nguồn: Bảng đặc điểm thuốc hạ đường huyết (Biguanide) – Trang 48
+
+Câu 36. Tại sao bệnh nhân điều trị bệnh lý tự miễn (như Lupus ban đỏ) bằng Corticoid kéo dài (Glucocorticoid) khi muốn dừng thuốc thì BẮT BUỘC phải giảm liều từ từ (tapering) mà không được ngưng đột ngột?
+A. Để tránh hiện tượng dội ngược (rebound) gây dị ứng thuốc.
+B. Vì dùng Corticoid ngoại sinh kéo dài sẽ ức chế trục Dưới đồi - Tuyến yên - Thượng thận (Feedback âm), làm teo vỏ thượng thận. Nếu ngưng đột ngột, tuyến thượng thận không kịp sản xuất Cortisol nội sinh, bệnh nhân sẽ rơi vào cơn suy thượng thận cấp đe dọa tính mạng.
+C. Để cơ thể quen dần với việc không giữ nước.
+D. Để ngăn ngừa loãng xương tái phát.
+Nguồn: Glucocorticoid (ADR) – Trang 34, 12
+
+Câu 37. Giải thích cơ sở phối hợp thuốc viên hạ đường huyết trong các chế phẩm như Glucovance (Glibenclamid + Metformin)?
+A. Hai thuốc cùng một nhóm sẽ cộng gộp tác dụng hạ đường huyết.
+B. Phối hợp hai cơ chế khác nhau: Glibenclamid kích thích tụy tiết insulin, trong khi Metformin làm giảm sản xuất glucose ở gan và tăng nhạy cảm insulin ở ngoại biên. Sự kết hợp này đánh vào cơ chế bệnh sinh đa dạng của ĐTĐ2, tăng hiệu quả và giảm số lượng viên thuốc.
+C. Glibenclamid làm giảm tác dụng phụ tiêu chảy của Metformin.
+D. Metformin bảo vệ dạ dày khỏi tác dụng phụ của Glibenclamid.
+Nguồn: Thuốc hạ đường huyết phối hợp – Trang 50
+
+Câu 38. Bệnh nhân nữ 35 tuổi bị ung thư cổ tử cung. Theo dược lý học, việc sử dụng các chế phẩm chứa Estrogen ở bệnh nhân này được xem là:
+A. Chỉ định tuyệt đối để thu nhỏ khối u.
+B. Chống chỉ định (CCĐ) vì Estrogen có thể kích thích sự phát triển của các khối u phụ thuộc nội tiết (K nội mạc tử cung, K vú).
+C. Có thể dùng nếu kết hợp với kháng sinh.
+D. Có thể dùng an toàn.
+Nguồn: Estrogen (CCĐ) – Trang 56
+
+Câu 39. So sánh sự khác biệt về dược động học ảnh hưởng đến chỉ định lâm sàng giữa Insulin Aspart (tác dụng nhanh) và Insulin Glargine (tác dụng kéo dài)?
+A. Aspart có khởi phát nhanh (5-15 phút), tạo đỉnh (30-90 phút), dùng ngay trước bữa ăn để kiểm soát đường huyết sau ăn; Glargine phóng thích từ từ, không tạo đỉnh, tác dụng kéo dài 24h, dùng 1 lần/ngày để cung cấp insulin nền (basal insulin).
+B. Aspart dùng để kéo dài thời gian sống, Glargine dùng cấp cứu.
+C. Aspart tiêm bắp, Glargine tiêm tĩnh mạch.
+D. Aspart dùng cho ĐTĐ typ 1, Glargine dùng cho ĐTĐ typ 2.
+Nguồn: Bảng phân loại Insulin – Trang 46
+
+Câu 40. Thuốc Dapagliflozin (nhóm ức chế kênh SGLT2) là một bước tiến mới trong điều trị Đái tháo đường type 2 vì ngoài tác dụng hạ đường huyết, nó còn mang lại lợi ích đặc biệt nào và cũng gây ra rủi ro gì?
+A. Lợi ích: Tăng cân nhanh giúp người gầy hồi phục; Rủi ro: Viêm tụy cấp.
+B. Lợi ích: Giảm cân, hạ huyết áp, giảm tỷ lệ tử vong liên quan đến tim mạch; Rủi ro: Dễ gây nhiễm nấm đường niệu - dục do đường bị thải ra nhiều qua nước tiểu.
+C. Lợi ích: Chữa lành tế bào beta tụy; Rủi ro: Tiêu cơ vân.
+D. Lợi ích: Làm chậm hấp thu đường ở ruột; Rủi ro: Gây táo bón nặng.
+Nguồn: Bảng đặc điểm thuốc hạ đường huyết (SGLT2) – Trang 49
+
+
+ĐÁP ÁN VÀ GIẢI THÍCH CHI TIẾT
+Câu 01: A
+Giải thích: Theo phân loại hormon dựa trên bản chất hóa học, hormon tuyến giáp (thyroxin - $T_4$) là dẫn chất của acid amin tyrosin.
+Nguồn: Phân loại hormon – Trang 7
+Câu 02: B
+Giải thích: Insulin và glucagon do tuyến tụy tiết ra có bản chất là các peptid hoặc protein (polypeptid).
+Nguồn: Phân loại hormon – Trang 7
+Câu 03: D
+Giải thích: Trong quá trình tổng hợp tại tuyến giáp, Thyroxine ($T_4$) chiếm tới 90%, trong khi Triiodothyronine ($T_3$) chỉ chiếm 10% nhưng có hoạt tính chuyển hóa mạnh nhất.
+Nguồn: Thyroid hormone formation – Trang 15
+Câu 04: A
+Giải thích: Calcitonin cá hồi (biệt dược Miacalcic) thường được đóng chai 50 UI, 200 UI và dùng xịt mũi mỗi ngày hoặc cách ngày để điều trị loãng xương.
+Nguồn: Calcitonin (Chế phẩm) – Trang 22
+Câu 05: C
+Giải thích: Giai đoạn tấn công bằng Thionamid (thiouracil) kéo dài 3-6 tuần với liều lượng từ 150-200 mg/ngày.
+Nguồn: Thionamid (thiouracil) – Trang 25
+Câu 06: B
+Giải thích: Tuyến tiền yên (anterior pituitary) tiết ra các hormon kích thích như ACTH (kích thích vỏ thượng thận), GH, TSH.
+Nguồn: Hormon tuyến yên – Trang 30
+Câu 07: C
+Giải thích: Vỏ thượng thận tiết ra 3 lớp hormon. Lớp bó tiết ra Glucocorticoid (đại diện là cortisol/hydrocortison).
+Nguồn: Hormon vỏ thượng thận – Trang 32
+Câu 08: B
+Giải thích: Metformin (cùng với buformin) thuộc nhóm Biguanid, là thuốc hạ đường huyết đường uống cơ bản nhất.
+Nguồn: Thuốc hạ đường huyết đường uống – Trang 47
+Câu 09: B
+Giải thích: Dapagliflozin là thuốc ức chế kênh đồng vận chuyển Natri-Glucose (SGLT2) ở ống thận gần, làm tăng đào thải glucose qua nước tiểu.
+Nguồn: Thuốc hạ đường huyết (Cơ chế) – Trang 47, 49
+Câu 10: C
+Giải thích: Postinor là thuốc tránh thai khẩn cấp phổ biến, có thành phần chính là Levonorgestrel với hàm lượng cao (0,75mg hoặc 1,5mg).
+Nguồn: Bảng Thuốc tránh thai – Trang 60
+Câu 11: B
+Giải thích: Các hormon steroid do đặc tính tan trong lipid nên có khả năng xuyên qua màng tế bào, gắn vào receptor nội bào (tế bào chất hoặc nhân) và trực tiếp điều hòa phiên mã gen (mARN).
+Nguồn: Cơ chế tác động của hormon – Trang 9, 10
+Câu 12: C
+Giải thích: Thiếu thyroxin (suy giáp) làm giảm chuyển hóa cơ sở dẫn đến các triệu chứng điển hình như phù niêm dịch, chịu lạnh kém, rụng tóc, táo bón, đần độn ở trẻ em.
+Nguồn: Hậu quả của thiếu thyroxin – Trang 16
+Câu 13: C
+Giải thích: Calcitonin làm hạ Canxi huyết bằng cách ức chế hủy cốt bào ở xương (giữ canxi trong xương) và ức chế tái hấp thu Canxi ở ống thận.
+Nguồn: Calcitonin (Tác dụng) – Trang 20
+Câu 14: B
+Giải thích: Cường giáp (như Basedow) tăng tiết T3/T4 làm tăng chuyển hóa, tăng nhịp tim, hồi hộp; trong khi suy giáp làm giảm chuyển hóa cơ sở dẫn đến nhịp tim chậm.
+Nguồn: Bệnh cường giáp & Suy giáp – Trang 16, 24
+Câu 15: B
+Giải thích: Glucocorticoid tác động lên quá trình chuyển hóa lipid, khi dùng kéo dài gây rối loạn phân bố mỡ, làm tích tụ mỡ bất thường ở mặt (mặt trăng tròn), lưng (gù trâu), và bụng, tạo nên HC Cushing.
+Nguồn: Glucocorticoid (Tác dụng) – Trang 33
+Câu 16: C
+Giải thích: Oxytocin do tuyến yên tiết ra có vai trò đặc biệt quan trọng trong việc kích thích cơ trơn tử cung co bóp trong chuyển dạ và kích thích tuyến vú tiết sữa.
+Nguồn: Hormon tuyến yên – Trang 30
+Câu 17: C
+Giải thích: Sulfonylurea (SU) làm hạ đường huyết chủ yếu bằng cơ chế kích thích trực tiếp tế bào beta của đảo tụy tăng tiết insulin nội sinh.
+Nguồn: Bảng đặc điểm thuốc hạ đường huyết – Trang 48
+Câu 18: B
+Giải thích: Mặc dù TZD (Pioglitazon) làm tăng nhạy cảm insulin, nhưng tác dụng phụ nghiêm trọng của nó là gây giữ nước, tăng cân, phù, suy tim sung huyết và làm tăng nguy cơ gãy xương.
+Nguồn: Bảng đặc điểm thuốc hạ đường huyết – Trang 48
+Câu 19: C
+Giải thích: Testosteron (androgen) có chức năng đồng hóa mạnh mẽ, giúp giữ lại nitơ, canxi, phospho để phát triển xương, cơ bắp và kích thích tủy xương sinh hồng cầu.
+Nguồn: Hormon sinh dục (Testosteron) – Trang 54
+Câu 20: B
+Giải thích: Thuốc tránh thai phối hợp cung cấp estrogen và progestin ngoại sinh, nồng độ cao trong máu sẽ gửi tín hiệu ức chế (negative feedback) lên tuyến yên, ngăn tiết FSH và LH, do đó ức chế hoàn toàn quá trình rụng trứng.
+Nguồn: Thuốc tránh thai (Cơ chế) – Trang 58
+Câu 21: C
+Giải thích: Tuyến giáp cần Iod làm nguyên liệu tổng hợp T3, T4. Thiếu iod gây bướu cổ địa phương, do đó việc bổ sung dung dịch Lugol (chứa I2, KI) là phương pháp phòng và trị liệu thay thế hiệu quả.
+Nguồn: Muối iodur (I-) và iod – Trang 26, 19
+Câu 22: C
+Giải thích: Calcitonin (đặc biệt là Calcitonin cá hồi dưới dạng xịt mũi) ức chế hoạt động của hủy cốt bào, ngăn chặn tiêu xương, thường được chỉ định cho bệnh nhân loãng xương (đặc biệt sau mãn kinh) và có tác dụng giảm đau xương rõ rệt.
+Nguồn: Calcitonin (Chỉ định, Chế phẩm) – Trang 21, 22
+Câu 23: A
+Giải thích: Trong nhiễm độc giáp, lượng hormon tuyến giáp quá cao gây cường giao cảm nguy hiểm (tim đập nhanh, bão giáp). Thuốc chẹn beta (Propranolol) dùng để đối kháng trực tiếp các triệu chứng này, kiểm soát nhịp tim nhanh chóng.
+Nguồn: Ức chế beta-adrenergic – Trang 29
+Câu 24: B
+Giải thích: Ở bệnh nhân ĐTĐ typ 2 mới mắc, có kèm béo phì/thừa cân, Metformin (nhóm Biguanid) luôn được khuyến cáo là thuốc lựa chọn đầu tay (first-line) vì không gây tăng cân, ít nguy cơ hạ đường huyết và giảm tỷ lệ tử vong tim mạch.
+Nguồn: Bảng đặc điểm và phác đồ ĐTĐ – Trang 48, 51
+Câu 25: C
+Giải thích: Glucocorticoid dùng toàn thân kéo dài gây nhiều ADR nghiêm trọng như loét dạ dày - tá tràng (tăng tiết dịch vị), loãng xương (mất canxi, giảm tạo cốt bào), tăng đường huyết (tạo glucose từ protein), đục thủy tinh thể, dễ nhiễm trùng.
+Nguồn: Glucocorticoid (ADR) – Trang 34
+Câu 26: C
+Giải thích: Insulin và nhóm Sulfonylurea (SU) (chất kích thích tiết insulin) mang rủi ro cao gây hạ đường huyết nghiêm trọng nếu tiêm quá liều, hoặc bệnh nhân bỏ bữa sau khi tiêm.
+Nguồn: Tác dụng của insulin – Trang 44
+Câu 27: B
+Giải thích: Dexamethason là một glucocorticoid tổng hợp có hoạt tính rất mạnh, thường được sử dụng trong nghiệm pháp "test ức chế Dexamethason" để chẩn đoán hội chứng Cushing trên lâm sàng.
+Nguồn: Hormon vỏ thượng thận (Glucocorticoid) – Trang 32
+Câu 28: B
+Giải thích: Postinor chứa progestin liều cao để ức chế rụng trứng hoặc cản trở sự làm tổ. Nó cần được uống càng sớm càng tốt sau giao hợp không bảo vệ và tuyệt đối không được lạm dụng quá 4 viên trong một tháng do tác dụng phụ rối loạn kinh nguyệt.
+Nguồn: Thuốc tránh thai khẩn cấp – Trang 58
+Câu 29: D
+Giải thích: Đối với bệnh nhân cao tuổi, đặc biệt những người có sức khỏe kém, kỳ vọng sống ngắn hoặc mắc nhiều bệnh lý phức tạp, mục tiêu HbA1c được nới lỏng (thường < 8,0% hoặc < 8,5%) để giảm thiểu rủi ro hạ đường huyết, vốn rất nguy hiểm ở người già.
+Nguồn: Mục tiêu điều trị ĐTĐ (người già) – Trang 41
+Câu 30: C
+Giải thích: Oxytocin có tác dụng đặc hiệu lên cơ trơn tử cung (nhất là tử cung cuối thai kỳ). Tiêm Oxytocin gây co bóp tử cung mạnh mẽ, giúp tống xuất thai, nhau thai và kẹp các mạch máu cơ tử cung để cầm máu băng huyết sau sinh.
+Nguồn: Hormon tuyến yên (Oxytocin) – Trang 30
+Câu 31: B
+Giải thích: Hormon tuyến giáp đẩy nhanh tốc độ phân hủy lipid (triglycerid, phospholipid) tại các mô mỡ, đồng thời tăng tốc độ gan chuyển hóa cholesterol thành acid mật để đào thải qua ruột. Do đó, dù ăn nhiều, bệnh nhân Basedow thường sụt cân và mỡ máu giảm.
+Nguồn: Tác dụng của $T_3, T_4$ (Chuyển hóa) – Trang 17
+Câu 32: B
+Giải thích: Metformin cải thiện sự đề kháng insulin ở ngoại vi và giảm sản xuất đường tại gan mà không bắt tụy tiết thêm insulin. Do đó, nó không gây hạ đường huyết đột ngột và không làm tăng cân, rất lý tưởng cho bệnh nhân béo phì.
+Nguồn: Bảng đặc điểm thuốc hạ đường huyết – Trang 48
+Câu 33: B
+Giải thích: T4 do tuyến giáp tiết ra bản thân nó có ít hoạt tính. Tại mô ngoại biên, enzym sẽ cắt bớt iod để chuyển T4 thành T3 có hoạt tính cao. Ipodate và Corticosteroid liều cao chặn quá trình khử iod này, lập tức làm giảm nồng độ T3 hoạt động trong máu.
+Nguồn: Ipodate & Corticosteroid – Trang 27, 29
+Câu 34: A
+Giải thích: Rifampicin là thuốc gây cảm ứng hệ enzym Cytochrome P450 ở gan, khiến gan tăng tốc độ chuyển hóa các thuốc dùng chung, bao gồm cả hormon tránh thai. Nồng độ hormon sinh dục giảm xuống dưới mức trị liệu dẫn đến vỡ kế hoạch (mang thai).
+Nguồn: Thuốc tránh thai (Tương tác thuốc) – Trang 59
+Câu 35: D
+Giải thích: Metformin được thải trừ hoàn toàn qua thận dưới dạng không đổi. Khi suy thận nặng, Metformin bị tích tụ, ức chế quá trình oxy hóa tại ty thể, làm tăng sản xuất và giảm thanh thải acid lactic, dẫn đến nhiễm toan lactic tử vong.
+Nguồn: Bảng đặc điểm thuốc hạ đường huyết (Biguanide) – Trang 48
+Câu 36: B
+Giải thích: Cortisol được điều hòa theo cơ chế feedback âm. Đưa Glucocorticoid ngoại sinh vào liên tục làm tuyến yên tưởng cơ thể đã đủ, ngừng tiết ACTH. Lâu ngày vỏ thượng thận bị teo do không được kích thích. Ngưng thuốc đột ngột, vỏ thượng thận không thể "tỉnh lại" ngay, gây suy thượng thận cấp.
+Nguồn: Glucocorticoid (ADR) – Trang 34, 12
+Câu 37: B
+Giải thích: Đái tháo đường typ 2 có 2 vấn đề: tuyến tụy kém tiết insulin và tế bào kháng insulin. Phối hợp SU (kích tụy) và Metformin (giảm kháng, giảm gan tiết đường) tấn công cùng lúc vào cả 2 cơ chế sinh bệnh học, mang lại hiệu quả hạ đường cao hơn nhiều.
+Nguồn: Thuốc hạ đường huyết phối hợp – Trang 50
+Câu 38: B
+Giải thích: Estrogen có vai trò kích thích sự phân bào và tăng sinh niêm mạc nội mạc tử cung, tuyến vú. Ở bệnh nhân đã mắc các loại ung thư phụ thuộc nội tiết này, estrogen sẽ đóng vai trò như chất "tiếp nhiên liệu", làm khối u tiến triển nhanh hơn. Do đó, đây là chống chỉ định tuyệt đối.
+Nguồn: Estrogen (CCĐ) – Trang 56
+Câu 39: A
+Giải thích: Insulin Aspart là analog được thay đổi cấu trúc axit amin để hấp thu ngay lập tức vào máu, bao phủ lượng đường tăng vọt sau ăn. Glargine được bào chế để kết tủa ở mô dưới da, phóng thích chậm rải rác suốt 24 giờ, bắt chước lượng insulin nền ổn định của cơ thể mà không tạo đỉnh hạ đường huyết.
+Nguồn: Bảng phân loại Insulin – Trang 46
+Câu 40: B
+Giải thích: Nhóm SGLT2i không can thiệp vào tụy, mà thải đường thẳng qua thận, kéo theo nước và natri. Điều này làm giảm lượng calo (giảm cân), giảm thể tích tuần hoàn (hạ huyết áp, tốt cho tim). Rủi ro là nước tiểu nhiều đường tạo môi trường lý tưởng cho nấm và vi khuẩn niệu-dục phát triển.
+Nguồn: Bảng đặc điểm thuốc hạ đường huyết (SGLT2) – Trang 49
+
+
+
+
+
+Nguồn tài liệu: [BUỔI 7] bài. Thuốc tác động tiêu hóa.pdf
+
+Tổng số câu: 40 câu.
+
+Hình thức: Trắc nghiệm 4 lựa chọn A, B, C, D.
+
+
+
+======================================================================
+
+TỔNG HỢP KIẾN THỨC TRỌNG TÂM BÀI GIẢNG
+
+======================================================================
+
+1. Thông tin học phần:
+
+- Học phần: Dược lý học (Đối tượng: Bác sĩ Y học cổ truyền năm 3 - Khoa Y Dược cổ truyền, ĐH Y khoa Phạm Ngọc Thạch).
+
+- Chủ đề chính (4 phần): Thuốc điều trị viêm, loét dạ dày - tá tràng; Thuốc điều trị tiêu chảy; Thuốc nhuận tràng; Thuốc chống nôn.
+
+- Lưu ý chuyên môn: Nội dung slide tập trung vào dược lý Y học hiện đại (cơ chế, dược động học, chỉ định, chống chỉ định, ADR, liều dùng, tương tác thuốc), không đề cập đến lý luận Y học cổ truyền.
+
+
+
+2. Tóm tắt kiến thức theo 4 nhóm thuốc:
+
+- Nhóm 1: Thuốc điều trị viêm, loét dạ dày - tá tràng (Trang 4 - 21)
+
+  + Đại cương: Mất cân bằng giữa yếu tố phá hủy (HCl, Pepsin, NSAID, H. pylori) và yếu tố bảo vệ (Dịch nhầy, HCO3-, Prostaglandin, NO, lưu lượng máu).
+
+  + Giảm tiết/trung hòa acid: H2RA (Cimetidin, Ranitidin, Famotidin, Nizatidin - ức chế cạnh tranh thuận nghịch thụ thể H2, giảm ~70% acid/24h); PPI (Omeprazol, Esomeprazol, Lansoprazol, Rabeprazol, Pantoprazol - tiền dược bao tan trong ruột, uống trước ăn 30 phút, ức chế không thuận nghịch bơm H+/K+-ATPase trong 24-48h); P-CAB (Vonoprazan - ngăn dòng K+ trao đổi với H+ tại bơm proton); Antacid (base yếu chứa Al3+, Mg2+, Ca2+ trung hòa trực tiếp H+).
+
+  + Bảo vệ niêm mạc & diệt HP: Misoprostol (tương tự PGE2 gắn thụ thể EP3, tăng tiết nhầy/HCO3-, co thắt tử cung - CCĐ phụ nữ có thai); Sucralfat (hoạt hóa ở pH < 4 tạo hàng rào bám dính ổ loét); Bismuth (bảo vệ niêm mạc, diệt HP, tạo bismuth sulfid làm đen phân/lưỡi). Phác đồ diệt HP (3 thuốc 14 ngày, 4 thuốc 10-14 ngày, cứu vãn có levofloxacin).
+
+
+
+- Nhóm 2: Thuốc điều trị tiêu chảy (Trang 22 - 34)
+
+  + Nguyên tắc: Ưu tiên đánh giá và duy trì cân bằng nước, điện giải (Oresol 245 mOsm/L, tỷ lệ Glucose/Na+ ~ 1:1 qua kênh đồng vận, không dùng quá 24h sau pha).
+
+  + Kháng nhu động ruột nhóm opioid: Loperamid (không qua hàng rào máu não, không dùng cho trẻ < 12/15 tuổi theo WHO), Diphenoxylat/Diphenoxin (phối hợp atropin). CCĐ trong viêm đại tràng giả mạc do kháng sinh, đau bụng không do tiêu chảy.
+
+  + Thuốc hấp phụ: Kaolin-pectin, Attapulgit (CCĐ tiêu chảy cấp ở trẻ em), Diosmectit.
+
+  + Cơ chế khác: Racecadotril (ức chế enkephalinase ngoại vi, thủy phân thành thiorphan, tăng nguy cơ phù mạch với ACEI); Octreotid (tương tự somatostatin, trị tiêu chảy do u carcinoid/AIDS); Crofelemer (ức chế kênh Cl-, trị tiêu chảy do thuốc ARV); Bismuth subsalicylat; Men vi sinh; Kháng sinh (chỉ dùng khi xác định đúng nguyên nhân nhiễm khuẩn).
+
+
+
+- Nhóm 3: Thuốc nhuận tràng (Trang 35 - 45)
+
+  + Tạo khối (Psyllium, Methylcellulose, Polycarbophil): Hút nước trương nở, an toàn sinh lý nhất, cần uống đủ nước tránh tắc thực quản, khởi phát 12-72h.
+
+  + Thẩm thấu: PEG/Macrogol (trơ sinh học), Lactulose/Sorbitol/Mannitol (giảm pH ruột, giảm NH3 máu trị bệnh não gan), Muối Mg (giải phóng CCK, thận trọng suy thận/tim), Glycerin (đặt trực tràng, 15-60 phút).
+
+  + Làm mềm phân: Docusat (nhũ hóa phân, kích thích tiết dịch), Dầu khoáng (CCĐ phối hợp docusat vì tăng hấp thu dầu khoáng gây u hạt/viêm phổi hít).
+
+  + Kích thích: Bisacodyl, Natri picosulfat, Senna (dùng dài ngày gây nhiễm sắc tố đại tràng), Dầu thầu dầu.
+
+  + Nhóm khác: Lubiproston (gắn EP4 tăng cAMP tiết Cl-), Linaclotid & Plecanatid (gắn GC-C tăng cGMP tiết Cl-, HCO3-).
+
+
+
+- Nhóm 4: Thuốc chống nôn (Trang 46 - 47)
+
+  + Cơ chế trung tâm nôn (NTS) và vùng kích hoạt hóa thụ thể (CTZ) với các thụ thể D2, 5-HT3, NK1, H1, M1.
+
+  + Phân nhóm: Kháng NK1 (Aprepitant, Rolapitant - hóa trị); Kháng D2 (Prochlorperazin, Domperidon, Metoclopramid); Kháng 5-HT3 (Ondansetron, Granisetron, Dolasetron); Kháng H1 (Diphenhydramin, Meclizin, Promethazin - say tàu xe, sau phẫu thuật); Kháng muscarin (Scopolamin - say tàu xe); Khác (Canabinoid, Vitamin B6 cho thai kỳ, Dexamethason phối hợp trong hóa trị).
+
+
+
+======================================================================
+
+ĐỀ KIỂM TRA TRẮC NGHIỆM (40 CÂU)
+
+======================================================================
+
+
+
+PHẦN I. NHẬN BIẾT (10 CÂU)
+
+
+
+Câu 1. Trong sinh lý bệnh học viêm, loét dạ dày – tá tràng, yếu tố nào sau đây được xếp vào nhóm yếu tố bảo vệ niêm mạc?
+
+A. Pepsin.
+
+B. Acid hydrocloric (HCl).
+
+C. Prostaglandin và ion bicarbonat ($HCO_{3}^{-}$).
+
+D. Thuốc kháng viêm không steroid (NSAID).
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 5.
+
+
+
+Câu 2. Thuốc đối kháng thụ thể histamin $H_{2}$ ($H_{2}RA$) có đặc điểm dược lực học nào sau đây?
+
+A. Ức chế không thuận nghịch bơm $H^{+}/K^{+}$-ATPase tại tế bào thành.
+
+B. Cạnh tranh thuận nghịch với histamin tại thụ thể $H_{2}$, ức chế khoảng 70% lượng acid tiết trong 24 giờ.
+
+C. Trung hòa trực tiếp ion $H^{+}$ trong lòng dạ dày tạo thành muối và nước.
+
+D. Ngăn cản dòng ion $K^{+}$ trao đổi với $H^{+}$ tại bơm proton.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 7.
+
+
+
+Câu 3. Hoạt chất nào sau đây thuộc nhóm thuốc cạnh tranh ion kali (P-CAB) được sử dụng trong điều trị viêm loét dạ dày – tá tràng?
+
+A. Rabeprazol.
+
+B. Vonoprazan.
+
+C. Famotidin.
+
+D. Sucralfat.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 12.
+
+
+
+Câu 4. Misoprostol tác động lên tế bào thành và tế bào biểu mô niêm mạc dạ dày thông qua việc liên kết với thụ thể nào sau đây?
+
+A. Thụ thể $H_{2}$.
+
+B. Thụ thể $M_{3}$.
+
+C. Thụ thể $EP_{3}$.
+
+D. Thụ thể $CCK_{2}$.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 15.
+
+
+
+Câu 5. Theo tiêu chuẩn của Tổ chức Y tế Thế giới (WHO) được trình bày trong bài giảng, tiêu chảy được định nghĩa là tình trạng đi tiêu phân lỏng từ bao nhiêu lần trở lên trong 24 giờ?
+
+A. 2 lần trở lên.
+
+B. 3 lần trở lên.
+
+C. 4 lần trở lên.
+
+D. 5 lần trở lên.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 23.
+
+
+
+Câu 6. Trong thành phần dung dịch bù nước và điện giải Oresol 245 (ORS), nồng độ thẩm thấu của Glucose và Natri lần lượt là bao nhiêu?
+
+A. Glucose 65 mmol/L và Natri 75 mmol/L.
+
+B. Glucose 75 mmol/L và Natri 75 mmol/L.
+
+C. Glucose 90 mmol/L và Natri 75 mmol/L.
+
+D. Glucose 75 mmol/L và Natri 65 mmol/L.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 24.
+
+
+
+Câu 7. Hoạt chất nào sau đây có bản chất là octapeptid tổng hợp có cấu trúc và tác động tương tự somatostatin, dùng điều trị tiêu chảy nặng do khối u carcinoid?
+
+A. Racecadotril.
+
+B. Crofelemer.
+
+C. Octreotid.
+
+D. Diphenoxylat.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 31.
+
+
+
+Câu 8. Theo sinh lý bài tiết và tái hấp thu dịch ở đường tiêu hóa, lượng nước còn lại trong phân được đào thải ra ngoài mỗi ngày vào khoảng bao nhiêu?
+
+A. 100 mL/ngày.
+
+B. 500 mL/ngày.
+
+C. 1.000 mL/ngày.
+
+D. 1.500 mL/ngày.
+
+Nguồn: Thuốc nhuận tràng – Trang 36.
+
+
+
+Câu 9. Thuốc nhuận tràng nào sau đây thuộc nhóm thuốc nhuận tràng kích thích có bản chất là dẫn chất anthraquinon chiết xuất từ Phan tả diệp?
+
+A. Bisacodyl.
+
+B. Senna.
+
+C. Psyllium.
+
+D. Docusat natri.
+
+Nguồn: Thuốc nhuận tràng – Trang 42.
+
+
+
+Câu 10. Nhóm thuốc chống nôn nào sau đây tác động bằng cách đối kháng thụ thể $NK_{1}$ tại vùng vỏ nhân đơn độc (NTS) để điều trị nôn do hóa trị?
+
+A. Ondansetron, granisetron.
+
+B. Prochlorperazin, metoclopramid.
+
+C. Aprepitant, rolapitant.
+
+D. Diphenhydramin, meclizin.
+
+Nguồn: Thuốc chống nôn – Trang 47.
+
+
+
+PHẦN II. THÔNG HIỂU (10 CÂU)
+
+
+
+Câu 11. Vì sao các thuốc ức chế bơm proton (PPI) thường được bào chế dưới dạng viên bao tan trong ruột và khuyến cáo uống trước bữa ăn khoảng 30 phút?
+
+A. Do PPI dễ bị phân hủy trong môi trường acid dịch vị và cần thức ăn kích thích tiết acid tạo môi trường pH acid để chuyển tiền dược thành dạng có hoạt tính.
+
+B. Do PPI gây kích ứng niêm mạc dạ dày mạnh nếu uống lúc đói và thức ăn giúp làm tăng sinh khả dụng tại ruột non.
+
+C. Do PPI chỉ hấp thu được tại dạ dày khi có sự hiện diện của dịch mật và enzym tụy được tiết ra trong bữa ăn.
+
+D. Do PPI cạnh tranh trực tiếp với acid amin trong thức ăn để gắn vào protein huyết tương nhằm kéo dài thời gian bán thải.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 9.
+
+
+
+Câu 12. Điểm khác biệt chính về cơ chế tác dụng giữa nhóm ức chế bơm proton (PPI) và nhóm cạnh tranh kali (P-CAB) tại tế bào thành dạ dày là gì?
+
+A. PPI ức chế không thuận nghịch bơm $H^{+}/K^{+}$-ATPase, trong khi P-CAB ngăn cản dòng ion $K^{+}$ trao đổi với $H^{+}$ tại bơm proton.
+
+B. PPI gắn vào thụ thể $H_{2}$ làm giảm cAMP nội bào, trong khi P-CAB gắn vào thụ thể $M_{3}$ làm giảm ion $Ca^{2+}$ nội bào.
+
+C. PPI chỉ ức chế bơm proton ở trạng thái nghỉ, trong khi P-CAB kích thích tổng hợp prostaglandin bảo vệ tế bào thành.
+
+D. PPI có tác dụng trung hòa trực tiếp acid HCl trong lòng dạ dày, trong khi P-CAB tạo màng bao phủ ổ loét.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 9, 12.
+
+
+
+Câu 13. Tại sao khi sử dụng thuốc trung hòa acid (antacid) chứa nhôm hydroxid $Al(OH)_{3}$ kéo dài lại có thể gây táo bón và giảm phosphat huyết tương?
+
+A. Ion $Al^{3+}$ làm tăng nhu động đại tràng và tăng đào thải phosphat qua ống thận.
+
+B. Ion $Al^{3+}$ làm giảm co bóp cơ trơn ruột và gắn kết với phosphat trong lòng ruột làm giảm hấp thu phosphat.
+
+C. Ion $Al^{3+}$ kích thích tiết cholecystokinin gây ứ trệ phân và ức chế hấp thu vitamin D.
+
+D. Ion $Al^{3+}$ làm tăng áp suất thẩm thấu trong lòng ruột kéo nước ra ngoài và kết tủa calci huyết tương.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 13.
+
+
+
+Câu 14. Cơ chế nào giải thích hiện tượng phân và lưỡi có màu đen khi người bệnh sử dụng các chế phẩm chứa Bismuth?
+
+A. Bismuth gây xuất huyết vi thể tại niêm mạc dạ dày – ruột làm biến đổi hemoglobin thành hematin màu đen.
+
+B. Bismuth phản ứng với khí $H_{2}S$ trong đường tiêu hóa tạo thành bismuth sulfid màu đen không tan.
+
+C. Bismuth bị oxy hóa bởi acid dịch vị tạo thành kết tủa bismuth oxyd màu đen bám trên nhung mao ruột.
+
+D. Bismuth kích thích bài tiết sắc tố mật quá mức vào lòng tá tràng tạo phức hợp màu đen với thức ăn.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 19.
+
+
+
+Câu 15. Vì sao trong thành phần của dung dịch bù nước và điện giải đường uống Oresol (ORS), nồng độ Glucose được thiết kế bằng hoặc hơi cao hơn nồng độ ion $Na^{+}$?
+
+A. Để tạo áp suất thẩm thấu cao kéo nước từ tế bào niêm mạc vào lòng ruột giúp làm loãng độc tố vi khuẩn.
+
+B. Để tối ưu hóa quá trình tái hấp thu nước và điện giải thông qua kênh đồng vận chuyển Glucose – $Na^{+}$ ở niêm mạc ruột.
+
+C. Để cung cấp năng lượng trực tiếp cho cơ trơn ruột tăng co bóp đẩy nhanh vi khuẩn gây bệnh ra ngoài.
+
+D. Để trung hòa môi trường kiềm trong lòng ruột non do nội độc tố của vi khuẩn tả tiết ra.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 24.
+
+
+
+Câu 16. Đặc điểm dược động học nào giúp Loperamid kiểm soát hiệu quả triệu chứng tiêu chảy mà không gây tác dụng kiểu opioid trên thần kinh trung ương ở liều điều trị?
+
+A. Loperamid bị chuyển hóa hoàn toàn thành chất bất hoạt ngay tại lòng ruột trước khi vào tuần hoàn chung.
+
+B. Loperamid không đi qua được hàng rào máu não nên chỉ tác động chọn lọc lên thụ thể opioid ở đám rối thần kinh ruột.
+
+C. Loperamid chỉ gắn vào thụ thể opioid ở cơ vòng hậu môn mà không gắn vào thụ thể ở hệ thần kinh.
+
+D. Loperamid được phối hợp sẵn với atropin liều thấp nhằm đối kháng toàn bộ tác dụng trên hệ thần kinh trung ương.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 25.
+
+
+
+Câu 17. Cơ chế tác dụng chống tiêu chảy của Racecadotril khác biệt với nhóm kháng nhu động ruột opioid ở điểm nào sau đây?
+
+A. Racecadotril ức chế enzym enkephalinase ngoại vi làm tăng enkephalin nội sinh, giúp giảm tiết nước và điện giải mà không làm liệt nhu động ruột.
+
+B. Racecadotril bao phủ niêm mạc ruột và hấp phụ trực tiếp nội độc tố vi khuẩn tương tự như attapulgit.
+
+C. Racecadotril ức chế kênh ion $Cl^{-}$ trên tế bào biểu mô ruột non làm giảm tiết dịch do thuốc kháng retrovirus.
+
+D. Racecadotril bổ sung trực tiếp các chủng vi khuẩn có lợi giúp tái lập cân bằng hệ vi sinh đường ruột.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 29, 30.
+
+
+
+Câu 18. Vì sao Lactulose được ưu tiên lựa chọn trong điều trị hỗ trợ bệnh não gan bên cạnh tác dụng nhuận tràng thẩm thấu?
+
+A. Lactulose hấp thu nhanh vào máu và gắn kết trực tiếp với amoniac ($NH_{3}$) tạo phức hợp thải trừ qua thận.
+
+B. Lactulose bị vi khuẩn đại tràng chuyển hóa thành acid lactic làm giảm pH lòng ruột, tạo điều kiện khuếch tán và giảm nồng độ $NH_{3}$ trong máu.
+
+C. Lactulose kích thích phóng thích cholecystokinin giúp tăng cường chuyển hóa urê tại tế bào gan.
+
+D. Lactulose ức chế trực tiếp các vi khuẩn sinh urê ở ruột non và làm tăng tái hấp thu nước ở kết tràng.
+
+Nguồn: Thuốc nhuận tràng – Trang 39, 45.
+
+
+
+Câu 19. Điểm giống nhau cơ bản về cơ chế phân tử giữa Lubiproston và Linaclotid trong điều trị táo bón mạn tính là gì?
+
+A. Đều là các chất xơ bán tổng hợp hút nước trương nở làm tăng thể tích khối phân.
+
+B. Đều kích thích tăng tiết dịch giàu ion $Cl^{-}$ vào lòng ruột thông qua các chất truyền tin thứ hai nội bào (cAMP hoặc cGMP).
+
+C. Đều kích ứng trực tiếp đầu mút thần kinh cơ trơn đại tràng gây tăng co bóp đẩy phân.
+
+D. Đều nhũ hóa khối phân và làm giảm sức căng bề mặt giúp nước thấm sâu vào phân.
+
+Nguồn: Thuốc nhuận tràng – Trang 44, 45.
+
+
+
+Câu 20. Nhận định nào sau đây là SAI khi so sánh các nhóm thuốc nhuận tràng được trình bày trong tài liệu?
+
+A. Thuốc nhuận tràng tạo khối là nhóm an toàn, sinh lý nhất nhưng bắt buộc phải uống kèm nhiều nước.
+
+B. Thuốc nhuận tràng kích thích cho tác dụng nhanh, mạnh nhưng có nhiều tác dụng không mong muốn và tương tác thuốc nguy hiểm.
+
+C. Dầu khoáng thuộc nhóm làm mềm phân và nên được phối hợp thường xuyên với docusat để tăng hiệu quả điều trị táo bón.
+
+D. Các thuốc nhuận tràng muối magie cần thận trọng trên người bệnh suy thận, suy tim hoặc rối loạn điện giải.
+
+Nguồn: Thuốc nhuận tràng – Trang 41, 45.
+
+
+
+PHẦN III. VẬN DỤNG (10 CÂU)
+
+
+
+Câu 21. Tình huống học tập: Một người bệnh nam 52 tuổi đang điều trị loét dạ dày tiến triển bằng Omeprazol 40 mg/ngày và có sử dụng đồng thời Clopidogrel để dự phòng huyết khối sau đặt stent mạch vành. Theo kiến thức dược lý trong bài giảng, tương tác thuốc nào cần được lưu ý ở trường hợp này?
+
+A. Omeprazol ức chế chuyển hóa Clopidogrel qua CYP2C19 làm giảm nồng độ dạng có hoạt tính trong huyết tương, dẫn đến giảm tác dụng chống kết tập tiểu cầu.
+
+B. Omeprazol làm tăng pH dạ dày khiến Clopidogrel bị phân hủy hoàn toàn trước khi xuống đến ruột non.
+
+C. Clopidogrel cảm ứng enzym gan làm tăng thải trừ Omeprazol qua thận, khiến vết loét dạ dày không thể liền sẹo.
+
+D. Phối hợp hai thuốc này gây cạnh tranh đào thải tại ống thận làm tăng độc tính trên cơ quan tạo máu.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 9, 11.
+
+
+
+Câu 22. Tình huống học tập: Một người bệnh nữ 35 tuổi được kê đơn uống Sucralfat dạng hỗn dịch 1g để điều trị viêm loét dạ dày cấp, đồng thời bác sĩ kê thêm thuốc kháng sinh nhóm quinolon và thuốc antacid để giảm nóng rát tức thời. Cách hướng dẫn dùng thuốc nào sau đây là phù hợp nhất với cơ chế của Sucralfat?
+
+A. Uống Sucralfat cùng lúc với antacid trong bữa ăn để tăng khả năng tạo phức hợp bám dính vào ổ loét.
+
+B. Uống Sucralfat trước bữa ăn khi dạ dày còn acid, và uống các thuốc khác (như quinolon, antacid) cách xa Sucralfat ít nhất 2 giờ.
+
+C. Uống antacid trước 15 phút để nâng pH dạ dày lên trên 7 rồi mới uống Sucralfat nhằm tránh kích ứng niêm mạc.
+
+D. Uống Sucralfat ngay sau bữa ăn no và uống chung với kháng sinh quinolon để giảm tác dụng phụ trên tiêu hóa.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 17.
+
+
+
+Câu 23. Tình huống học tập: Một người bệnh nữ 28 tuổi bị đau khớp mạn tính phải dùng thuốc NSAID kéo dài, nay xuất hiện triệu chứng đau thượng vị và nội soi có vết loét dạ dày. Người bệnh thông báo mình đang mang thai ở tuần thứ 10. Thuốc bảo vệ niêm mạc dạ dày nào sau đây CHỐNG CHỈ ĐỊNH tuyệt đối cho người bệnh này?
+
+A. Sucralfat.
+
+B. Misoprostol.
+
+C. Nhôm phosphat dạng gel.
+
+D. Famotidin.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 15, 16.
+
+
+
+Câu 24. Tình huống học tập: Một người bệnh đang điều trị nhiễm nấm toàn thân bằng Ketoconazol đường uống, đồng thời có triệu chứng ợ chua do thừa acid nên muốn dùng thêm Cimetidin. Dựa trên tương tác thuốc của nhóm $H_{2}RA$, cách xử trí nào sau đây là hợp lý nhất?
+
+A. Uống Cimetidin trước Ketoconazol 30 phút để bảo vệ niêm mạc dạ dày khỏi tác dụng kích ứng của thuốc kháng nấm.
+
+B. Uống Ketoconazol trước, sau đó 2 giờ mới uống Cimetidin vì $H_{2}RA$ làm giảm hấp thu Ketoconazol; đồng thời lưu ý nguy cơ Cimetidin ức chế CYP450.
+
+C. Nghiền nát hai thuốc uống chung với một cốc sữa để tăng độ hòa tan của Ketoconazol trong môi trường kiềm.
+
+D. Thay Cimetidin bằng hỗn dịch antacid chứa nhôm và magie uống ngay cùng thời điểm với Ketoconazol.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 8.
+
+
+
+Câu 25. Tình huống học tập: Một sinh viên thực tập pha 1 gói bột Oresol 245 (4,1 g) vào đúng 200 mL nước đun sôi để nguội cho bệnh nhi tiêu chảy cấp uống lúc 8 giờ sáng. Đến 10 giờ sáng hôm sau (sau 26 giờ), dung dịch pha vẫn còn khoảng một nửa trong cốc đậy kín. Theo hướng dẫn sử dụng Oresol trong bài giảng, xử trí nào sau đây là đúng?
+
+A. Tiếp tục cho trẻ uống hết phần dung dịch còn lại trong cốc vì đã được đậy kín và pha đúng tỷ lệ chuẩn.
+
+B. Đun sôi lại dung dịch cũ để tiệt khuẩn rồi để nguội cho trẻ uống tiếp nhằm tránh lãng phí.
+
+C. Đổ bỏ phần dung dịch đã pha quá 24 giờ và pha một gói mới với 200 mL nước đun sôi để nguội.
+
+D. Pha thêm 100 mL nước lọc vào phần dung dịch cũ để giảm nồng độ thẩm thấu trước khi cho trẻ uống.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 24.
+
+
+
+Câu 26. Tình huống học tập: Một người bệnh nam 40 tuổi đi du lịch về bị tiêu chảy cấp, đi tiêu phân lỏng 6 lần/ngày kèm sốt cao $39^\circ\text{C}$ và trong phân có lẫn nhầy máu. Trong các lựa chọn xử trí ban đầu, nhận định nào sau đây phù hợp với nguyên tắc điều trị tiêu chảy?
+
+A. Sử dụng ngay Loperamid liều tối đa 16 mg/ngày để cầm tiêu chảy nhanh chóng, ngăn ngừa mất nước.
+
+B. Chống chỉ định dùng Racecadotril và thận trọng với thuốc kháng nhu động ruột vì người bệnh có biểu hiện tiêu chảy xâm lấn (sốt, phân có máu/mủ).
+
+C. Chỉ định ngay Attapulgit liều cao kết hợp với Diphenoxylat để làm đặc khối phân và giảm số lần đi tiêu.
+
+D. Chỉ cần uống men vi sinh đơn độc vì tiêu chảy ở khách du lịch luôn tự khỏi mà không cần bù nước điện giải.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 23, 26, 30, 33.
+
+
+
+Câu 27. Tình huống học tập: Một người bệnh nhiễm HIV/AIDS đang điều trị bằng phác đồ thuốc kháng retrovirus (ARV) xuất hiện tiêu chảy kéo dài. Sau khi thăm khám và làm xét nghiệm đã loại trừ hoàn toàn nguyên nhân tiêu chảy do nhiễm trùng. Thuốc nào sau đây được chỉ định chuyên biệt cho tình trạng này với cơ chế ức chế kênh $Cl^{-}$ ở niêm mạc ruột non?
+
+A. Crofelemer liều 125 mg x 2 lần/ngày.
+
+B. Bismuth subsalicylat liều 262 mg mỗi 30 phút.
+
+C. Kaolin – Pectin liều 26,2 g/lần.
+
+D. Diphenoxin liều 2 mg x 4 lần/ngày.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 32.
+
+
+
+Câu 28. Tình huống học tập: Một người bệnh nam 65 tuổi vừa trải qua đợt nhồi máu cơ tim cấp, hiện đang nằm điều trị phục hồi và gặp tình trạng táo bón nhẹ. Bác sĩ muốn lựa chọn thuốc giúp người bệnh đi tiêu dễ dàng, phân mềm, tránh phải rặn gắng sức làm tăng áp lực lồng ngực (nghiệm pháp Valsalva). Nhóm thuốc nào sau đây phù hợp nhất với mục tiêu này?
+
+A. Thuốc nhuận tràng kích thích mạnh như dầu thầu dầu.
+
+B. Thuốc nhuận tràng làm mềm phân (Docusat) hoặc thuốc nhuận tràng tạo khối (Psyllium kèm uống đủ nước).
+
+C. Thuốc nhuận tràng thẩm thấu muối Magie sulfat liều cao.
+
+D. Thuốc đặt trực tràng Bisacodyl 10 mg kết hợp thụt tháo đại tràng mỗi ngày.
+
+Nguồn: Thuốc nhuận tràng – Trang 37, 40, 45.
+
+
+
+Câu 29. Tình huống học tập: Một người bệnh nữ 45 tuổi chuẩn bị nội soi đại tràng toàn bộ vào sáng ngày mai. Bác sĩ chỉ định sử dụng Polyethylen glycol (PEG / Macrogol) để làm sạch ruột. Đặc tính nào sau đây giúp PEG phù hợp với chỉ định này?
+
+A. PEG trơ về mặt sinh học, không bị lên men, không chuyển hóa, không hấp thu và không làm thay đổi cân bằng điện giải của cơ thể.
+
+B. PEG kích thích mạnh đầu mút thần kinh cơ trơn đại tràng gây co thắt tống toàn bộ phân ra ngoài trong vòng 15 phút.
+
+C. PEG hấp thu vào tuần hoàn và bài tiết qua ống mật giúp làm sạch đồng thời cả đường mật và đại tràng.
+
+D. PEG được vi khuẩn đường ruột lên men tạo khí $CO_{2}$ giúp làm giãn nở lòng đại tràng thuận lợi cho việc đưa ống nội soi.
+
+Nguồn: Thuốc nhuận tràng – Trang 39, 45.
+
+
+
+Câu 30. Tình huống học tập: Một người bệnh bị say tàu xe nặng mỗi khi di chuyển bằng ô tô đường dài. Dựa trên sơ đồ cơ chế và phân loại thuốc chống nôn trong bài giảng, nhóm thuốc nào sau đây tác động lên hệ tiền đình để dự phòng và điều trị tình trạng này?
+
+A. Thuốc kháng serotonin $5-HT_{3}$ (Ondansetron) và thuốc kháng $NK_{1}$ (Aprepitant).
+
+B. Thuốc kháng histamin $H_{1}$ (Diphenhydramin, meclizin) và thuốc kháng muscarin (Scopolamin).
+
+C. Vitamin B6 liều cao và Dexamethason đường tiêm tĩnh mạch.
+
+D. Domperidon và Metoclopramid tác động chọn lọc trên thụ thể $D_{2}$ ở ống tiêu hóa.
+
+Nguồn: Thuốc chống nôn – Trang 46, 47.
+
+
+
+PHẦN IV. VẬN DỤNG CAO (10 CÂU)
+
+
+
+Câu 31. Tình huống học tập: Một người bệnh nam 58 tuổi có tiền sử suy thận mạn mức độ nặng và bệnh tim mạch, đang dùng Digoxin hàng ngày. Gần đây người bệnh thường xuyên bị đầy hơi, nóng rát thượng vị và táo bón. Nếu người bệnh tự ý mua thuốc không kê đơn để xử trí đồng thời hai triệu chứng này, phối hợp nào sau đây tiềm ẩn nhiều nguy cơ bất lợi nghiêm trọng nhất dựa trên kiến thức trong bài giảng?
+
+A. Dùng antacid chứa $Mg(OH)_{2}$ để giảm nóng rát (nguy cơ tích lũy $Mg^{2+}$ gây độc TKTƯ ở người suy thận và giảm hấp thu Digoxin) kết hợp uống Psyllium cùng lúc với Digoxin (làm giảm thêm hấp thu Digoxin).
+
+B. Dùng Omeprazol 20 mg trước ăn sáng 30 phút kết hợp uống Polyethylen glycol pha nước vào buổi chiều.
+
+C. Dùng Famotidin 20 mg trước khi đi ngủ kết hợp đặt viên Glycerin trực tràng khi táo bón.
+
+D. Dùng hỗn dịch nhôm phosphat sau ăn 2 giờ kết hợp điều chỉnh chế độ ăn giàu chất xơ.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 13, 14; Thuốc nhuận tràng – Trang 38, 39.
+
+
+
+Câu 32. Tình huống học tập: Một người bệnh đang điều trị tăng huyết áp bằng thuốc ức chế men chuyển (ACEI) bị tiêu chảy cấp không kèm sốt, phân không có nhầy máu. Nếu bác sĩ cân nhắc kê đơn Racecadotril để giảm tiết dịch ruột, nguy cơ tương tác thuốc đặc hiệu nào cần phải cảnh giác và chống chỉ định nếu người bệnh đã từng gặp phải trước đó?
+
+A. Tăng nguy cơ xuất hiện tình trạng phù mạch do dùng đồng thời Racecadotril với thuốc ức chế men chuyển (ACEI).
+
+B. Tăng nguy cơ xoắn đỉnh và rối loạn nhịp thất nặng do hạ kali máu cấp tính.
+
+C. Tăng nguy cơ hội chứng Reye và xuất huyết tiêu hóa ồ ạt do thành phần salicylat.
+
+D. Tăng nguy cơ liệt ruột cơ năng và tắc ruột do ức chế quá mức nhu động đại tràng.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 30.
+
+
+
+Câu 33. Tình huống học tập: Một người bệnh nữ 32 tuổi bị táo bón mạn tính vô căn, tự ý dùng viên uống Bisacodyl bao tan trong ruột. Để thuốc phát huy tác dụng nhanh hơn và tránh đau dạ dày, người bệnh đã uống Bisacodyl cùng lúc với một gói thuốc trung hòa acid (antacid). Hậu quả dược lý nào sau đây có khả năng xảy ra nhất?
+
+A. Antacid làm tăng pH dạ dày khiến lớp bao tan trong ruột của Bisacodyl bị phá vỡ sớm ngay tại dạ dày – tá tràng, gây kích ứng niêm mạc dạ dày – tá tràng.
+
+B. Antacid tạo phức chelat không tan với Bisacodyl làm mất hoàn toàn tác dụng nhuận tràng và gây tắc ruột cơ học.
+
+C. Bisacodyl làm tăng hấp thu ion $Al^{3+}$ từ antacid vào máu gây ngộ độc hệ thần kinh trung ương và nhuyễn xương.
+
+D. Phối hợp này gây phản ứng sinh khí $CO_{2}$ ồ ạt trong lòng dạ dày dẫn đến nguy cơ thủng ổ loét cũ.
+
+Nguồn: Thuốc nhuận tràng – Trang 43.
+
+
+
+Câu 34. Tình huống học tập: Một người bệnh đái tháo đường type 2 đang tiêm Insulin hàng ngày xuất hiện tiêu chảy nặng dai dẳng do khối u carcinoid ở ruột và được chỉ định tiêm dưới da Octreotid. Ngoài việc theo dõi tác dụng phụ trên đường tiêu hóa và nguy cơ sỏi mật khi dùng kéo dài, nhân viên y tế cần đặc biệt theo dõi biến chứng chuyển hóa nào do tương tác giữa Octreotid và Insulin?
+
+A. Nguy cơ hạ đường huyết nghiêm trọng do Octreotid ức chế tiết glucagon làm giảm khả năng đối kháng với Insulin.
+
+B. Nguy cơ nhiễm toan ceton do Octreotid kích thích tuyến tụy tăng tiết glucagon quá mức.
+
+C. Nguy cơ tăng kali máu cấp tính do Octreotid ức chế bơm $Na^{+}/K^{+}$-ATPase ở cơ vân.
+
+D. Nguy cơ hạ calci máu nặng do Octreotid làm giảm hấp thu vitamin D tại hỗng tràng.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 31.
+
+
+
+Câu 35. Tình huống học tập: Phân tích lập luận điều trị sau đây trên một người bệnh táo bón mạn tính: "Người bệnh bị táo bón cứng đầu, nên phối hợp đồng thời Docusat natri đường uống cùng với Dầu khoáng đường uống để vừa nhũ hóa khối phân, vừa bôi trơn lòng đại tràng nhằm đạt hiệu quả tống phân tối đa". Điểm chưa hợp lý và nguy hiểm trong phương án này là gì?
+
+A. Docusat làm tăng mức độ hấp thu của dầu khoáng qua đường tiêu hóa, dẫn đến tích tụ dầu khoáng ở các mô, cơ quan gây u hạt và nhiều tác động bất lợi; đây là phối hợp chống chỉ định.
+
+B. Dầu khoáng sẽ trung hòa điện tích của Docusat natri làm kết tủa cả hai thuốc thành sỏi phân gây tắc ruột.
+
+C. Phối hợp này gây kích thích quá mức đám rối thần kinh ruột dẫn đến tiêu chảy mất nước và rối loạn điện giải nặng trong vòng 30 phút.
+
+D. Docusat natri ức chế chuyển hóa dầu khoáng tại gan làm tăng nồng độ men gan cấp tính.
+
+Nguồn: Thuốc nhuận tràng – Trang 40, 41, 45.
+
+
+
+Câu 36. Tình huống học tập: Một người bệnh nam 70 tuổi bị rối loạn nhịp tim đang dùng Amiodaron kéo dài. Người bệnh bị táo bón và muốn sử dụng thuốc nhuận tràng. Dựa trên thông tin về tương tác thuốc trong bài giảng, vì sao phải TRÁNH phối hợp Bisacodyl cho người bệnh này và nên chuyển sang nhóm thuốc nào an toàn hơn?
+
+A. Bisacodyl tương tác với Amiodaron làm tăng nguy cơ rối loạn nhịp thất, xoắn đỉnh (do giảm kali máu); nên chuyển sang nhóm tạo khối (Psyllium) hoặc thẩm thấu trơ (PEG) kèm uống đủ nước.
+
+B. Bisacodyl ức chế enzym CYP3A4 làm tăng nồng độ Amiodaron gây suy giáp; nên chuyển sang dùng Dầu thầu dầu liều cao.
+
+C. Amiodaron làm mất tác dụng kích thích nhu động của Bisacodyl; nên chuyển sang dùng Senna kéo dài hàng tháng.
+
+D. Bisacodyl cạnh tranh gắn protein huyết tương với Amiodaron gây xuất huyết; nên chuyển sang dùng Muối Magie sulfat liều cao.
+
+Nguồn: Thuốc nhuận tràng – Trang 38, 39, 43, 45.
+
+
+
+Câu 37. Tình huống học tập: So sánh hai thuốc điều trị viêm loét dạ dày – tá tràng là Cimetidin và Pantoprazol trên một người bệnh cao tuổi đang sử dụng nhiều thuốc chuyển hóa qua hệ enzym gan (như Warfarin, Diazepam). Nhận định nào sau đây chính xác nhất dựa trên tài liệu?
+
+A. Cimetidin ức chế mạnh nhiều isoenzym CYP450 (CYP1A2, CYP2C9, CYP2D6, CYP3A4) gây tăng nồng độ nhiều thuốc dùng chung; trong nhóm PPI, mức độ chuyển hóa qua CYP2C19 của Pantoprazol thấp hơn Omeprazol/Esomeprazol.
+
+B. Pantoprazol ức chế mạnh CYP450 hơn Cimetidin gấp 10 lần nên làm tăng độc tính của Warfarin nhiều hơn.
+
+C. Cimetidin hoàn toàn không chuyển hóa qua gan mà thải trừ nguyên dạng qua phân nên an toàn tuyệt đối cho người dùng đa thuốc.
+
+D. Pantoprazol và Cimetidin đều có tác dụng kháng androgen mạnh gây vú to ở nam giới cao tuổi.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 8, 9, 11.
+
+
+
+Câu 38. Tình huống học tập: Một bệnh nhi 18 tháng tuổi (cân nặng 11 kg) bị tiêu chảy cấp không sốt, phân không có nhầy máu, được đưa đến cơ sở y tế. Bác sĩ chỉ định bù nước bằng Oresol 245 và cân nhắc thuốc hỗ trợ giảm tiết dịch ruột. Dựa trên độ tuổi và các chống chỉ định trong bài giảng, lựa chọn nào sau đây là phù hợp nhất?
+
+A. Có thể sử dụng Racecadotril (dùng được cho trẻ từ 3 tháng tuổi, liều trẻ 9 – 13 kg là 20 mg x 3 lần/ngày); KHÔNG dùng Loperamid, Diphenoxylat hay Attapulgit.
+
+B. Sử dụng Loperamid dung dịch uống liều 2 mg/lần vì thuốc không qua hàng rào máu não nên an toàn cho trẻ dưới 2 tuổi.
+
+C. Sử dụng Diphenoxylat phối hợp Atropin viên nén vì thuốc được chỉ định kiểm soát tiêu chảy cấp cho mọi lứa tuổi trẻ em.
+
+D. Sử dụng Attapulgit gói 3 g vì thuốc chỉ tác động tại chỗ trong lòng ruột và chống chỉ định cho người lớn.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 26, 27, 28, 29.
+
+
+
+Câu 39. Tình huống học tập: Một người bệnh ung thư chuẩn bị bước vào đợt hóa trị có nguy cơ gây nôn cao. Phác đồ chống nôn dự phòng thường kết hợp nhiều thuốc tác động lên các thụ thể khác nhau. Dựa vào sơ đồ cơ chế các thuốc chống nôn trong bài giảng, sự phối hợp nào sau đây tác động đồng thời lên cả thụ thể $5-HT_{3}$ (ở đường tiêu hóa/CTZ), thụ thể $NK_{1}$ (ở NTS) và cơ chế hỗ trợ chống nôn do hóa trị?
+
+A. Ondansetron + Aprepitant + Dexamethason.
+
+B. Scopolamin + Meclizin + Vitamin B6.
+
+C. Domperidon + Loperamid + Bismuth subsalicylat.
+
+D. Diphenhydramin + Promethazin + Sucralfat.
+
+Nguồn: Thuốc chống nôn – Trang 47.
+
+
+
+Câu 40. Tình huống học tập: Một người bệnh nam 48 tuổi được chẩn đoán loét tá tràng có nhiễm vi khuẩn Helicobacter pylori (HP), không có tiền sử dị ứng thuốc. Dựa trên cấu trúc các phác đồ điều trị HP được tóm tắt trong bài giảng, nhận định nào sau đây đúng về nguyên tắc phối hợp thuốc?
+
+A. Phác đồ 3 thuốc chuẩn gồm 1 thuốc PPI phối hợp với 2 kháng sinh, thời gian điều trị là 14 ngày; phác đồ 4 thuốc có Bismuth gồm PPI + Bismuth + 2 kháng sinh trong 10 – 14 ngày.
+
+B. Phác đồ 3 thuốc gồm 1 thuốc kháng thụ thể $H_{2}$, 1 thuốc antacid và Bismuth uống trong 7 ngày.
+
+C. Phác đồ cứu vãn sử dụng đơn độc kháng sinh Levofloxacin liều cao trong 5 ngày mà không cần dùng kèm thuốc ức chế tiết acid.
+
+D. Phác đồ 4 thuốc không Bismuth chỉ sử dụng 1 loại kháng sinh duy nhất kết hợp với PPI, Sucralfat và Misoprostol trong 28 ngày.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 20.
+
+
+
+======================================================================
+
+ĐÁP ÁN VÀ GIẢI THÍCH CHI TIẾT
+
+======================================================================
+
+
+
+Câu 1: C
+
+Giải thích: Theo sơ đồ cân bằng yếu tố phá hủy và bảo vệ tại dạ dày (Trang 5), yếu tố bảo vệ bao gồm: Dịch nhầy, $HCO_{3}^{-}$, Prostaglandin, NO, lưu lượng máu và sức đề kháng. Pepsin, HCl và NSAID là các yếu tố phá hủy.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 5.
+
+
+
+Câu 2: B
+
+Giải thích: Thuốc đối kháng thụ thể histamin $H_{2}$ ($H_{2}RA$) cạnh tranh thuận nghịch với histamin để liên kết với thụ thể $H_{2}$ trên tế bào thành, giúp ức chế tiết acid (tác động kém hơn PPI, ức chế khoảng 70% lượng acid tiết trong 24 giờ).
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 7.
+
+
+
+Câu 3: B
+
+Giải thích: Vonoprazan (viên nén 20 mg) là thuốc đại diện thuộc nhóm thuốc cạnh tranh $K^{+}$ (P-CAB) được nêu trong slide. Rabeprazol là PPI, Famotidin là $H_{2}RA$, Sucralfat là thuốc bảo vệ niêm mạc.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 12.
+
+
+
+Câu 4: C
+
+Giải thích: Misoprostol là một prostaglandin tổng hợp tương tự $PGE_{2}$, liên kết với thụ thể $EP_{3}$ trên màng tế bào thành (giảm cAMP nội bào -> giảm tiết acid) và trên màng tế bào biểu mô (tăng tiết chất nhầy và bicarbonat).
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 15.
+
+
+
+Câu 5: B
+
+Giải thích: Theo định nghĩa của Tổ chức Y tế Thế giới (WHO) được trích dẫn trong slide, tiêu chảy là tình trạng đi tiêu phân lỏng từ 3 lần trở lên trong 24 giờ.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 23.
+
+
+
+Câu 6: B
+
+Giải thích: Theo bảng thành phần Oresol 245 trong slide, nồng độ thẩm thấu của Glucose là 75 mmol/L, Natri là 75 mmol/L, Clorid là 65 mmol/L, Kali là 20 mmol/L, Citrat là 10 mmol/L, tổng độ thẩm thấu là 245 mmol/L.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 24.
+
+
+
+Câu 7: C
+
+Giải thích: Octreotid là octapeptid tổng hợp có cấu trúc và tác động tương tự somatostatin, ức chế sự phóng thích hormon của khối u ruột/tụy, được chỉ định trong tiêu chảy nặng do khối u carcinoid, khối u tiết peptid vận mạch ruột (VIPoma) và tiêu chảy dai dẳng ở người bệnh AIDS.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 31.
+
+
+
+Câu 8: A
+
+Giải thích: Theo phần sinh lý bài tiết và tái hấp thu dịch tiêu hóa, mỗi ngày có 8 – 9 lít dịch vào ruột non, 1 – 1,5 lít qua hồi tràng và manh tràng để tái hấp thu tại kết tràng, lượng nước còn lại trong phân chỉ khoảng 100 mL/ngày.
+
+Nguồn: Thuốc nhuận tràng – Trang 36.
+
+
+
+Câu 9: B
+
+Giải thích: Trong phân loại thuốc nhuận tràng kích thích, nhóm Anthraquinon gồm Senna (chiết xuất từ Phan tả diệp) và Cascara sagrada (chiết xuất từ Vỏ thiêng). Bisacodyl thuộc nhóm Diphenylmethan.
+
+Nguồn: Thuốc nhuận tràng – Trang 42.
+
+
+
+Câu 10: C
+
+Giải thích: Theo sơ đồ các thuốc chống nôn, nhóm thuốc kháng neurokinin (Aprepitant, rolapitant) đối kháng thụ thể $NK_{1}$ tại vùng vỏ nhân đơn độc (NTS) để điều trị nôn do hóa trị.
+
+Nguồn: Thuốc chống nôn – Trang 47.
+
+
+
+Câu 11: A
+
+Giải thích: Thuốc ức chế bơm proton (PPI) kém bền trong môi trường acid dịch vị nên phải bào chế dạng viên bao tan trong ruột để hấp thu ở ruột non; sau đó thuốc đi theo máu đến tế bào thành và cần thức ăn kích thích tiết acid tạo môi trường pH acid để chuyển dạng tiền dược PPI thành dạng có hoạt tính, do đó phải uống trước ăn 30 phút.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 9.
+
+
+
+Câu 12: A
+
+Giải thích: PPI ức chế không thuận nghịch hoạt động của bơm $H^{+}/K^{+}$-ATPase (kéo dài 24 – 48h đến khi bơm mới được tổng hợp), trong khi P-CAB (như vonoprazan) ức chế hoạt động của bơm proton bằng cách ngăn dòng ion $K^{+}$ trao đổi với $H^{+}$ tại bơm proton.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 9, 12.
+
+
+
+Câu 13: B
+
+Giải thích: Nhôm hydroxid $Al(OH)_{3}$ gây tác dụng không mong muốn là táo bón và làm giảm nồng độ phosphat huyết tương do ion $Al^{3+}$ gắn kết với phosphat trong lòng ruột làm cản trở sự hấp thu phosphat.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 13.
+
+
+
+Câu 14: B
+
+Giải thích: Khi uống Bismuth, hoạt chất này phản ứng với khí $H_{2}S$ có trong đường tiêu hóa tạo thành hợp chất bismuth sulfid có màu đen không tan, gây hiện tượng đen lưỡi và đen phân (cần phân biệt với xuất huyết tiêu hóa).
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 19.
+
+
+
+Câu 15: B
+
+Giải thích: Nguyên tắc pha dung dịch bù nước điện giải (ORS) là tỷ lệ Glucose bằng hoặc hơi cao hơn ion $Na^{+}$ nhằm tận dụng cơ chế tái hấp thu qua kênh đồng vận chuyển Glucose – $Na^{+}$ ở niêm mạc ruột, kéo theo nước và điện giải được hấp thu hiệu quả.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 24.
+
+
+
+Câu 16: B
+
+Giải thích: Theo sơ đồ cơ chế và dược động học của Loperamid, thuốc không đi qua được hàng rào máu não nên không gây tác dụng opioid trên thần kinh trung ương, mà chỉ tác động lên thụ thể opioid ở đám rối thần kinh ruột làm giảm nhu động và giảm co thắt cơ trơn.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 25.
+
+
+
+Câu 17: A
+
+Giải thích: Racecadotril thủy phân thành chất có hoạt tính thiorphan, ức chế enzym enkephalinase ngoại vi làm tăng tác dụng của enkephalin nội sinh ở đường tiêu hóa, từ đó giảm bài tiết nước và điện giải vào ruột non mà không làm chậm nhu động ruột như nhóm opioid.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 29, 30.
+
+
+
+Câu 18: B
+
+Giải thích: Lactulose là disaccharid bán tổng hợp không hấp thu, khi xuống đại tràng được vi khuẩn chuyển hóa thành acid lactic làm giảm pH ruột; môi trường acid này chuyển $NH_{3}$ thành $NH_{4}^{+}$ không khuếch tán ngược vào máu, giúp giảm $NH_{3}$ máu trong điều trị bệnh não gan.
+
+Nguồn: Thuốc nhuận tràng – Trang 39, 45.
+
+
+
+Câu 19: B
+
+Giải thích: Lubiproston gắn thụ thể $EP_{4}$ hoạt hóa cAMP làm tăng tiết dịch giàu $Cl^{-}$; Linaclotid gắn thụ thể GC-C hoạt hóa cGMP làm tăng tiết $Cl^{-}$, $HCO_{3}^{-}$ và chất lỏng vào lòng ruột. Cả hai đều làm tăng tiết dịch giàu $Cl^{-}$ thông qua chất truyền tin thứ hai nội bào.
+
+Nguồn: Thuốc nhuận tràng – Trang 44, 45.
+
+
+
+Câu 20: C
+
+Giải thích: Dầu khoáng tuyệt đối KHÔNG được phối hợp với Docusat (chống chỉ định phối hợp docusat với dầu khoáng) vì docusat làm tăng hấp thu dầu khoáng vào cơ thể, phân bố đến các mô cơ quan gây u hạt và nhiều tác dụng bất lợi.
+
+Nguồn: Thuốc nhuận tràng – Trang 40, 41, 45.
+
+
+
+Câu 21: A
+
+Giải thích: Theo phần tương tác thuốc của nhóm PPI, các thuốc PPI (đặc biệt omeprazol chuyển hóa mạnh qua CYP2C19) làm giảm nồng độ Clopidogrel dạng chuyển hóa có hoạt tính trong huyết tương, dẫn đến làm giảm tác dụng chống đông/chống kết tập tiểu cầu.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 9, 11.
+
+
+
+Câu 22: B
+
+Giải thích: Sucralfat cần môi trường acid dịch vị ($pH < 4$) để hoạt hóa tạo phức hợp bám dính bao phủ ổ loét nên phải dùng trước bữa ăn. Mặt khác, lớp màng bao phủ của Sucralfat làm giảm hấp thu nhiều thuốc (như quinolon) và antacid làm giảm sự gắn kết của Sucralfat, do đó phải dùng các thuốc khác trước Sucralfat 2 giờ.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 17.
+
+
+
+Câu 23: B
+
+Giải thích: Misoprostol làm tăng trương lực tử cung, tăng tần suất và cường độ cơn co thắt tử cung, làm chín muồi và giãn cổ tử cung gây sảy thai/chuyển dạ, do đó CHỐNG CHỈ ĐỊNH cho phụ nữ mang thai.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 15, 16.
+
+
+
+Câu 24: B
+
+Giải thích: Các thuốc $H_{2}RA$ làm giảm hấp thu các thuốc kháng nấm nhóm azol (itraconazol, ketoconazol) do làm giảm độ acid dạ dày, vì vậy cần uống $H_{2}RA$ sau ketoconazol 2 giờ. Đồng thời Cimetidin ức chế mạnh enzym CYP450 nên cần thận trọng tương tác.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 8.
+
+
+
+Câu 25: C
+
+Giải thích: Theo lưu ý sử dụng chế phẩm Oresol (ORS) trong slide, dung dịch phải được pha đúng hướng dẫn và KHÔNG được dùng dung dịch ORS đã pha quá 24 giờ. Do đó cần đổ bỏ phần dung dịch đã pha 26 giờ và pha gói mới.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 24.
+
+
+
+Câu 26: B
+
+Giải thích: Người bệnh có tiêu chảy kèm sốt cao và phân nhầy máu gợi ý tiêu chảy xâm lấn do vi khuẩn. Theo bài giảng, Racecadotril chống chỉ định trong tiêu chảy kèm sốt/lẫn mủ, máu trong phân; các thuốc kháng nhu động ruột cũng tránh dùng trong tiêu chảy nhiễm khuẩn xâm lấn vì làm chậm đào thải vi khuẩn và độc tố.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 23, 26, 30, 33.
+
+
+
+Câu 27: A
+
+Giải thích: Crofelemer (liều 125 mg x 2 lần/ngày) có cơ chế ức chế kênh $Cl^{-}$ trên tế bào hấp thu ở niêm mạc ruột non làm giảm mất nước liên quan đến tiết $Cl^{-}$, được chỉ định điều trị tiêu chảy ở người bệnh dùng thuốc ARV (HIV/AIDS) sau khi đã loại trừ tiêu chảy nhiễm trùng.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 32.
+
+
+
+Câu 28: B
+
+Giải thích: Đối với người bệnh phục hồi sau nhồi máu cơ tim cấp, trĩ hoặc nứt hậu môn cần tránh rặn gắng sức (nghiệm pháp Valsalva), slide chỉ định nhóm thuốc nhuận tràng tạo khối (Psyllium, methylcellulose kèm uống đủ nước) hoặc thuốc nhuận tràng làm mềm phân (Docusat).
+
+Nguồn: Thuốc nhuận tràng – Trang 37, 40, 45.
+
+
+
+Câu 29: A
+
+Giải thích: Polyethylen glycol (PEG / Macrogol) có tính chất trơ sinh học: không bị lên men, không chuyển hóa, không hấp thu và không làm thay đổi cân bằng điện giải, giúp làm sạch ruột tốt nên được chỉ định chuẩn bị trước phẫu thuật hoặc thủ thuật nội soi đại tràng.
+
+Nguồn: Thuốc nhuận tràng – Trang 39, 45.
+
+
+
+Câu 30: B
+
+Giải thích: Theo sơ đồ các thuốc chống nôn (Trang 47), cơ quan tiền đình có chứa các thụ thể $H_{1}$ và M; do đó thuốc kháng histamin $H_{1}$ (Diphenhydramin, meclizin, promethazin) và thuốc kháng muscarin (Scopolamin) được chỉ định chuyên biệt cho say tàu xe.
+
+Nguồn: Thuốc chống nôn – Trang 46, 47.
+
+
+
+Câu 31: A
+
+Giải thích: Ở người bệnh suy thận nặng, antacid chứa $Mg(OH)_{2}$ chống chỉ định vì nguy cơ hấp thu quá độ $Mg^{2+}$ gây độc tính trên hệ thần kinh trung ương; ngoài ra antacid và thuốc nhuận tràng tạo khối (Psyllium) đều làm giảm hấp thu Digoxin nếu uống cùng lúc hoặc trong vòng 2 giờ.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 13, 14; Thuốc nhuận tràng – Trang 38, 39.
+
+
+
+Câu 32: A
+
+Giải thích: Theo mục tương tác thuốc và chống chỉ định của Racecadotril (Trang 30), việc dùng đồng thời Racecadotril với thuốc ức chế men chuyển (ACEI) có thể làm tăng nguy cơ phù mạch, và thuốc chống chỉ định ở người có tình trạng phù mạch do dùng ACEI.
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 30.
+
+
+
+Câu 33: A
+
+Giải thích: Theo phần tương tác thuốc của nhóm nhuận tràng kích thích (Trang 43), nếu dùng Bisacodyl cùng với antacid hoặc $H_{2}RA$ trong vòng 1 giờ sẽ làm tăng pH dạ dày, khiến viên thuốc tan quá nhanh ngay tại dạ dày – tá tràng và gây kích ứng niêm mạc dạ dày – tá tràng.
+
+Nguồn: Thuốc nhuận tràng – Trang 43.
+
+
+
+Câu 34: A
+
+Giải thích: Theo phần tương tác thuốc của Octreotid (Trang 31), thuốc gây nguy cơ hạ đường huyết trên người bệnh đang dùng Insulin do Octreotid ức chế sự tiết hormon glucagon (hormon đối kháng điều hòa đường huyết).
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 31.
+
+
+
+Câu 35: A
+
+Giải thích: Theo slide về thuốc nhuận tràng làm mềm phân (Trang 40, 41, 45), dạng dầu khoáng nhũ hóa hấp thu tới 50% và phân bố đến các mô cơ quan gây tác động bất lợi (u hạt, viêm phổi hít). Khi phối hợp Docusat với Dầu khoáng sẽ làm tăng hấp thu dầu khoáng vào cơ thể, do đó đây là phối hợp chống chỉ định tuyệt đối.
+
+Nguồn: Thuốc nhuận tràng – Trang 40, 41, 45.
+
+
+
+Câu 36: A
+
+Giải thích: Theo phần tương tác thuốc của Bisacodyl (Trang 43), Bisacodyl tương tác với Amiodaron (và erythromycin IV, quinidin...) gây rối loạn nhịp thất, tăng nguy cơ xoắn đỉnh do giảm kali máu nên phải tránh phối hợp. Nhóm tạo khối (Psyllium) hoặc thẩm thấu trơ (PEG) an toàn và sinh lý hơn cho người bệnh này.
+
+Nguồn: Thuốc nhuận tràng – Trang 38, 39, 43, 45.
+
+
+
+Câu 37: A
+
+Giải thích: Cimetidin ức chế nhiều isoenzym CYP450 (CYP1A2, CYP2C9, CYP2D6, CYP3A4) gây tăng nồng độ nhiều thuốc dùng chung (Trang 8). Trong nhóm PPI, mức độ chuyển hóa qua CYP2C19 giảm dần theo thứ tự: omeprazol/esomeprazol > pantoprazol > lansoprazol > rabeprazol (Trang 9), nên pantoprazol ít tương tác qua CYP2C19 hơn omeprazol/esomeprazol.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 8, 9, 11.
+
+
+
+Câu 38: A
+
+Giải thích: Theo bài giảng: Loperamid được WHO khuyến cáo không dùng cho trẻ em dưới 12/15 tuổi (Trang 26); Diphenoxylat chỉ dùng cho trẻ trên 2 tuổi (Trang 27); Attapulgit chống chỉ định tiêu chảy cấp ở trẻ em (Trang 28); Racecadotril có thể dùng cho trẻ từ 3 tháng tuổi với liều trẻ 9 – 13 kg là 20 mg x 3 lần/ngày (Trang 29).
+
+Nguồn: Thuốc điều trị tiêu chảy – Trang 26, 27, 28, 29.
+
+
+
+Câu 39: A
+
+Giải thích: Theo sơ đồ các thuốc chống nôn (Trang 47), Ondansetron đối kháng thụ thể $5-HT_{3}$ ở đường tiêu hóa và CTZ, Aprepitant đối kháng thụ thể $NK_{1}$ ở NTS, và Dexamethason được dùng phối hợp trong chống nôn do hóa trị. Các lựa chọn khác chứa thuốc say tàu xe, chống tiêu chảy hoặc bảo vệ dạ dày.
+
+Nguồn: Thuốc chống nôn – Trang 47.
+
+
+
+Câu 40: A
+
+Giải thích: Theo bảng phác đồ điều trị Helicobacter pylori (Trang 20), phác đồ 3 thuốc gồm PPI + 2 kháng sinh dùng trong 14 ngày; phác đồ 4 thuốc gồm PPI + 3 kháng sinh hoặc PPI + Bismuth + 2 kháng sinh dùng trong 10 – 14 ngày; phác đồ cứu vãn có levofloxacin gồm PPI + 2 hoặc 3 kháng sinh.
+
+Nguồn: Thuốc điều trị viêm, loét dạ dày – tá tràng – Trang 20.
+
+
+
+======================================================================
+
+BẢNG ĐÁP ÁN TỔNG HỢP (40 CÂU)
+
+======================================================================
+
+Câu 01: C
+
+Câu 02: B
+
+Câu 03: B
+
+Câu 04: C
+
+Câu 05: B
+
+Câu 06: B
+
+Câu 07: C
+
+Câu 08: A
+
+Câu 09: B
+
+Câu 10: C
+
+Câu 11: A
+
+Câu 12: A
+
+Câu 13: B
+
+Câu 14: B
+
+Câu 15: B
+
+Câu 16: B
+
+Câu 17: A
+
+Câu 18: B
+
+Câu 19: B
+
+Câu 20: C
+
+Câu 21: A
+
+Câu 22: B
+
+Câu 23: B
+
+Câu 24: B
+
+Câu 25: C
+
+Câu 26: B
+
+Câu 27: A
+
+Câu 28: B
+
+Câu 29: A
+
+Câu 30: B
+
+Câu 31: A
+
+Câu 32: A
+
+Câu 33: A
+
+Câu 34: A
+
+Câu 35: A
+
+Câu 36: A
+
+Câu 37: A
+
+Câu 38: A
+
+Câu 39: A
+
+Câu 40: A 
+
+
+
+
+Nguồn tài liệu: [BUỔI 8] bài. Thuốc TĐ hô hấp -vitamin.pdf
+Tổng số câu: 40 câu.
+Hình thức: Trắc nghiệm 4 lựa chọn A, B, C, D.
+
+PHẦN I. NHẬN BIẾT (10 CÂU)
+Câu 1. Thuốc ho Codein hoạt động dựa trên cơ chế chính nào?
+A. Làm giảm độ sánh của đàm.
+B. Ức chế trung tâm ho và giảm tiết dịch phế quản.
+C. Giảm hoạt hóa thụ thể ho tại chỗ.
+D. Làm tăng dịch tiết niêm mạc đường hô hấp.
+Nguồn: Thuốc trị ho (Opioid) – Trang 6
+
+Câu 2. Thành phần chính của thuốc ho có nguồn gốc từ Eucalyptus (Bạch đàn) là gì?
+A. Codein.
+B. Guaifenesin.
+C. Eucalyptol (cineol).
+D. Dextromethorphan.
+Nguồn: Thuốc trị ho (Eucalyptus) – Trang 5
+
+Câu 3. Thuốc N-acetylcystein thuộc nhóm thuốc nào trong điều trị hô hấp?
+A. Thuốc trị ho khan.
+B. Thuốc long đàm.
+C. Thuốc tiêu đàm.
+D. Thuốc kháng histamin H1.
+Nguồn: Thuốc tiêu đàm – Trang 9
+
+Câu 4. Trong điều trị hen phế quản, nhóm thuốc LABA là từ viết tắt của:
+A. Thuốc kháng viêm Corticosteroid dạng hít.
+B. Chất chủ vận beta-2 adrenergic tác dụng chậm - kéo dài (Long acting beta2-agonists).
+C. Chất kháng cholinergic tác dụng ngắn.
+D. Chất chủ vận beta-2 adrenergic tác dụng ngắn - nhanh.
+Nguồn: Đại cương Hen phế quản – Trang 11
+
+Câu 5. Vitamin nào sau đây tan trong dầu (lipid)?
+A. Vitamin B1, B2, B6.
+B. Vitamin C, B12.
+C. Vitamin A, D, E, K.
+D. Vitamin P, H, B5.
+Nguồn: Vitamin (Phân loại) – Trang 19
+
+Câu 6. Vitamin nào tham gia tổng hợp các yếu tố đông máu (II, VII, IX, X) ở gan?
+A. Vitamin A.
+B. Vitamin D.
+C. Vitamin E.
+D. Vitamin K.
+Nguồn: Bảng Vitamin A, D, E, K – Trang 22
+
+Câu 7. Thiếu Vitamin C gây ra bệnh lý nào sau đây?
+A. Bệnh tê phù (Béribéri).
+B. Bệnh Pellagra.
+C. Bệnh Scorbut.
+D. Bệnh mù lòa.
+Nguồn: Bảng Vitamin tan trong nước – Trang 27
+
+Câu 8. Nguyên nhân gây bệnh thiếu máu hồng cầu to là gì?
+A. Ức chế tổng hợp Hemoglobin do thiếu Sắt.
+B. Viêm loét dạ dày - tá tràng.
+C. Ức chế tổng hợp ADN (ức chế phân chia tế bào) do thiếu Vitamin B12 và acid folic.
+D. Sử dụng thuốc ức chế bơm proton kéo dài.
+Nguồn: Nguyên nhân thiếu máu – Trang 36
+
+Câu 9. Mật độ khoáng chất của xương (BMD) được sử dụng để đánh giá chỉ số nào theo T-score?
+A. Khối lượng xương.
+B. Tình trạng sụn khớp.
+C. Dịch ổ khớp.
+D. Cấu trúc vi mạch.
+Nguồn: Đại cương loãng xương – Trang 43, 45
+
+Câu 10. Trong các nhóm thuốc điều trị loãng xương, Bisphosphonates thuộc phân nhóm nào?
+A. Thuốc chống hủy xương (Antiresorptive).
+B. Thuốc tăng tạo xương (Anabolic).
+C. Thuốc tác động kép.
+D. Thuốc bổ trợ vitamin.
+Nguồn: Điều trị bằng thuốc – Trang 48, 50
+
+
+PHẦN II. THÔNG HIỂU (10 CÂU)
+Câu 11. Đặc điểm dược động học nào giải thích lý do việc dùng quá liều vitamin tan trong dầu dễ gây độc tính tích lũy?
+A. Vì chúng hấp thu trực tiếp vào máu mà không cần chất nhũ hóa.
+B. Vì chúng lọc được qua cầu thận và thải trừ nhanh qua nước tiểu.
+C. Vì chúng không bền với nhiệt độ.
+D. Vì chúng hấp thu cùng với lipid, cần acid mật và khi dư thừa sẽ tích lũy ở gan và mô mỡ, khó thải trừ.
+Nguồn: Nguyên nhân thừa vitamin – Trang 20
+
+Câu 12. Cơ chế làm loãng đàm của thuốc N-acetylcystein là gì?
+A. Kích thích tăng tiết thanh dịch để làm loãng đàm.
+B. Ức chế hệ thống lông mao đẩy đàm ra ngoài.
+C. Cắt đứt các cầu nối disulfit (-S-S-) trong chuỗi glycoprotein của đàm, làm giảm độ sánh.
+D. Sát khuẩn và kháng viêm tại chỗ đường hô hấp.
+Nguồn: Thuốc tiêu đàm – Trang 9
+
+Câu 13. Cơ sở lý luận của việc sử dụng Dextromethorphan thay vì Codein trong điều trị ho khan là gì?
+A. Dextromethorphan có tác dụng giảm đau mạnh hơn.
+B. Dextromethorphan ít tác dụng ức chế trên hệ lông mao hô hấp hơn và vẫn duy trì hiệu quả giảm ho tốt.
+C. Dextromethorphan có thể làm loãng đàm.
+D. Dextromethorphan có khả năng chữa viêm họng.
+Nguồn: Thuốc trị ho (Opioid) – Trang 6
+
+Câu 14. Trong phác đồ GINA điều trị hen phế quản, vai trò của "Anti-inflammatory reliever (AIR) - ICS-formoterol" (Track 1) là gì?
+A. Chỉ dùng để cắt cơn khẩn cấp, không có tác dụng ngừa cơn.
+B. Vừa làm thuốc kiểm soát (ngừa cơn) vừa dùng cắt cơn (MART), giúp giảm nguy cơ đợt cấp hiệu quả hơn so với chỉ dùng SABA.
+C. Chỉ dùng để kháng sinh đường ruột.
+D. Thay thế hoàn toàn phác đồ thở oxy.
+Nguồn: GINA 2026 – Trang 13
+
+Câu 15. Vì sao thuốc Ambroxol, Bromhexin (nhóm tiêu đàm) cần phải THẬN TRỌNG khi sử dụng cho bệnh nhân viêm loét dạ dày - tá tràng?
+A. Vì thuốc làm tăng huyết áp mạnh.
+B. Vì thuốc gây buồn ngủ, chóng mặt.
+C. Vì thuốc có thể gây kích ứng niêm mạc tiêu hóa, làm nặng thêm tình trạng loét.
+D. Vì thuốc gây suy thận cấp.
+Nguồn: Thuốc tiêu đàm – Trang 9
+
+Câu 16. Chức năng vận chuyển của máu bao gồm việc chuyên chở chất nào sau đây?
+A. Oxy ($O_2$), Carbon dioxide ($CO_2$), chất dinh dưỡng và hormon.
+B. Sụn và xương bào.
+C. Dịch tủy sống.
+D. Chỉ chuyên chở tế bào miễn dịch.
+Nguồn: Vai trò của máu – Trang 34
+
+Câu 17. Sắt được chỉ định bổ sung trong trường hợp nào sau đây?
+A. Bệnh nhân bị thiếu máu hồng cầu to do thiếu vitamin B12.
+B. Bệnh nhân thừa sắt (Hemochromatosis).
+C. Bệnh nhân thiếu máu nhược sắc do mất máu mạn tính (rong kinh, trĩ, nhiễm giun) hoặc cơ thể kém hấp thu sắt.
+D. Người lớn khỏe mạnh tập thể thao cường độ cao.
+Nguồn: Thuốc điều trị thiếu máu (Sắt) – Trang 37
+
+Câu 18. Cơ chế tác dụng chống loãng xương của nhóm Bisphosphonates (Alendronat, Zoledronic acid) là gì?
+A. Tăng sinh tạo cốt bào (tăng tạo xương).
+B. Bổ sung trực tiếp canxi vào xương.
+C. Ức chế hoạt động của hủy cốt bào, làm giảm quá trình tiêu xương.
+D. Tạo lớp xi măng sinh học bao bọc xương.
+Nguồn: Thuốc chống hủy xương – Trang 48, 50
+
+Câu 19. Tác dụng của vitamin B9 (Acid folic) trong thai kỳ có ý nghĩa quan trọng như thế nào?
+A. Kích thích thèm ăn cho sản phụ.
+B. Tổng hợp acid nucleic và tế bào máu, ngăn ngừa dị tật ống thần kinh ở thai nhi.
+C. Tăng lượng sữa mẹ sau sinh.
+D. Phòng chống ung thư vú.
+Nguồn: Thuốc điều trị thiếu máu (Acid folic) – Trang 39
+
+Câu 20. Bệnh loãng xương người già (loãng xương tiên phát) được đặc trưng bởi cơ chế nào?
+A. Tăng tạo xương, giảm hủy xương.
+B. Tăng hủy xương, tạo xương bình thường (như sau mãn kinh).
+C. Tăng hủy xương, giảm tạo xương.
+D. Chỉ do thiếu hụt Canxi trong thức ăn.
+Nguồn: Phân loại loãng xương – Trang 44
+
+
+PHẦN III. VẬN DỤNG (10 CÂU)
+Câu 21. Một bệnh nhân đến nhà thuốc than phiền bị ho khan, ho nhiều về đêm gây khó ngủ. Dược sĩ cân nhắc một loại kháng histamin H1 có tính an thần tốt để làm siro ho ban đêm. Đó là thuốc nào?
+A. Guaifenesin.
+B. N-acetylcystein.
+C. Alimemazin (hoặc Chlorpheniramin, Promethazin).
+D. Terbutalin.
+Nguồn: Thuốc trị ho (Kháng histamin H1) – Trang 7
+
+Câu 22. Bệnh nhân Đang điều trị hen phế quản bậc 3 (Step 3) được bác sĩ kê đơn thuốc dạng hít phối hợp giữa ICS (Budesonid) và LABA (Formoterol). Biệt dược phổ biến của sự phối hợp này là:
+A. Ventolin.
+B. Symbicort.
+C. Seretide.
+D. Singulair.
+Nguồn: Bảng thuốc phối hợp (Symbicort) – Trang 15
+
+Câu 23. Một vận động viên thể thao tự ý sử dụng một loại thuốc nội tiết (dạng tiêm) để làm tăng số lượng hồng cầu nhằm tăng cường thể lực, nhưng thuốc này thường bị cấm trong thể thao (doping). Đó là thuốc gì?
+A. Vitamin B12.
+B. Acid Folic.
+C. Sắt tiêm.
+D. Erythropoietin (EPO).
+Nguồn: Thuốc điều trị thiếu máu (Erythropoietin) – Trang 40
+
+Câu 24. Người cao tuổi bị loãng xương nặng được bác sĩ chỉ định dùng thuốc Alendronat (Fosamax) 70mg uống mỗi tuần 1 lần. Lưu ý BẮT BUỘC nào về cách dùng thuốc mà dược sĩ cần hướng dẫn bệnh nhân?
+A. Uống vào buổi tối trước khi đi ngủ.
+B. Uống trong bữa ăn.
+C. Uống vào một ngày cố định trong tuần lúc sáng sớm bụng trống, uống với 200 ml nước, và phải giữ tư thế đứng/ngồi thẳng ít nhất 30 phút sau khi uống.
+D. Có thể nhai hoặc nghiền thuốc.
+Nguồn: Thuốc chống hủy xương (Alendronat) – Trang 48
+
+Câu 25. Bệnh nhân có tiền sử suy hô hấp và hen phế quản mạn tính mua thuốc ho. Bạn phải KHUYÊN bệnh nhân TRÁNH TUYỆT ĐỐI thuốc nào vì nó gây ức chế hô hấp và co thắt phế quản nhẹ?
+A. N-acetylcystein.
+B. Dextromethorphan.
+C. Eucalyptus (cineol) hoặc Codein (opioid).
+D. Ambroxol.
+Nguồn: Thuốc trị ho (Eucalyptus, Opioid) – Trang 5, 6
+
+Câu 26. Một trẻ sơ sinh bị xuất huyết, bác sĩ cần tiêm một loại vitamin để tổng hợp các yếu tố đông máu tại gan nhằm cầm máu. Đó là vitamin:
+A. Vitamin K.
+B. Vitamin A.
+C. Vitamin E.
+D. Vitamin B12.
+Nguồn: Bảng Vitamin A,D,E,K – Trang 22
+
+Câu 27. Một bệnh nhân nam có tiền sử nghiện rượu, bị tổn thương thần kinh ngoại biên, đau mỏi cơ bắp. Bác sĩ kê đơn kết hợp Vitamin B1, B6, B12 (3B). Cơ sở của việc dùng Vitamin B1 (Thiamin) trong trường hợp này là gì?
+A. Để chống đông máu.
+B. B1 là coenzym chuyển hóa glucid, giúp các tế bào thần kinh và cơ hoạt động bình thường, khắc phục bệnh tê phù/tổn thương thần kinh.
+C. Để tăng sức đề kháng chống viêm.
+D. Để điều trị loãng xương.
+Nguồn: Bảng Vitamin tan trong nước – Trang 27, 28
+
+Câu 28. Bệnh nhân bị thiếu máu hồng cầu to, viêm đau dây thần kinh, được chẩn đoán thiếu máu Biermer (do thiếu yếu tố nội tại dạ dày không hấp thu được chất). Thuốc cần chỉ định tiêm là:
+A. Sắt đường tĩnh mạch.
+B. Vitamin C.
+C. Vitamin B12.
+D. Vitamin K.
+Nguồn: Thuốc điều trị thiếu máu (Vitamin B12) – Trang 38
+
+Câu 29. Cụ bà 75 tuổi, đi đo mật độ loãng xương (DXA) cho kết quả T-score = -3,0 và có tiền sử gãy lún đốt sống. Theo phân loại chuẩn, bệnh nhân này đang ở mức độ nào?
+A. Bình thường.
+B. Thiếu xương (Osteopenia).
+C. Loãng xương (Osteoporosis).
+D. Loãng xương nặng (Severe/Established osteoporosis).
+Nguồn: Chẩn đoán Phân loại T-score – Trang 45
+
+Câu 30. Một bệnh nhân bị đau nửa đầu dữ dội cần dùng thuốc giảm đau bậc cao nhưng có nguy cơ loét dạ dày. Để hỗ trợ giảm đau xương cấp tính khi gãy xương hoặc loãng xương nhẹ, bác sĩ có thể dùng thuốc xịt mũi nào?
+A. Alendronat.
+B. Calcitonin.
+C. Corticoid.
+D. Vitamin D3.
+Nguồn: Điều trị bằng thuốc (Calcitonin) – Trang 50
+
+
+PHẦN IV. VẬN DỤNG CAO (10 CÂU)
+Câu 31. Khi phân tích nguyên tắc phối hợp thuốc hen phế quản theo GINA, tại sao không bao giờ được sử dụng LABA (ví dụ Formoterol, Salmeterol) đơn độc để điều trị hen suyễn mà phải luôn kết hợp với ICS (ví dụ Budesonid, Fluticason)?
+A. Vì LABA không có tác dụng trên cơ trơn phế quản.
+B. Vì LABA chỉ giải quyết triệu chứng co thắt (giãn phế quản) mà không điều trị được bản chất viêm mạn tính của hen. Việc dùng LABA đơn trị làm che lấp triệu chứng viêm, tăng nguy cơ tử vong do cơn hen ác tính. Cần ICS để kháng viêm tận gốc.
+C. Vì ICS làm tăng hấp thu LABA ở phổi.
+D. Vì LABA làm tăng huyết áp nếu không có ICS ức chế lại.
+Nguồn: Đại cương, Thuốc điều trị HPQ, GINA – Trang 11, 13, 15
+
+Câu 32. Tại sao lại dùng N-acetylcystein (một thuốc tiêu đàm) làm thuốc giải độc đặc hiệu trong cấp cứu ngộ độc Paracetamol quá liều?
+A. Nó bao bọc dạ dày, ngăn hấp thu Paracetamol.
+B. Nó làm tăng thải trừ Paracetamol qua nước tiểu.
+C. Nó cung cấp nhóm sulfhydryl (-SH) giúp phục hồi nồng độ Glutathione ở gan, từ đó chuyển hóa chất trung gian độc hại (NAPQI) của Paracetamol thành chất không độc.
+D. Nó làm nôn mửa tống chất độc ra ngoài.
+Nguồn: Thuốc tiêu đàm (N-acetylcystein) – Trang 9
+
+Câu 33. Giải thích tại sao Vitamin C (Acid ascorbic) thường được kê đơn uống kết hợp cùng với viên Sắt trong điều trị thiếu máu thiếu sắt?
+A. Vitamin C làm giảm tác dụng phụ táo bón của Sắt.
+B. Vitamin C là chất chống oxy hóa, xúc tác chuyển ion Sắt $Fe^{3+}$ thành $Fe^{2+}$, giúp tăng cường hấp thu Sắt qua niêm mạc ruột.
+C. Vitamin C và Sắt cùng có tác dụng tổng hợp hồng cầu trực tiếp.
+D. Vitamin C ức chế sự bài tiết của Sắt qua thận.
+Nguồn: Vitamin tan trong nước - cơ chế (Vitamin C) – Trang 28
+
+Câu 34. Cơ sở lý luận của việc chỉ định Montelukast (thuốc kháng thụ thể leukotrien) trong phác đồ điều trị hen phế quản là gì và tác dụng không mong muốn nghiêm trọng cần lưu ý là gì?
+A. Nó kháng trực tiếp histamin. Tác dụng phụ: ngủ gà.
+B. Nó ức chế tổng hợp kháng thể IgE. Tác dụng phụ: suy thận.
+C. Nó chặn tác động của Leukotrien (chất gây viêm và co thắt phế quản mạnh giải phóng từ tế bào mast). Dùng làm thuốc bổ trợ (ngừa cơn). Tác dụng phụ: độc tính tâm thần kinh (ảo giác, trầm cảm, kích động).
+D. Nó làm giãn cơ trơn phế quản trực tiếp như Salbutamol. Tác dụng phụ: run tay.
+Nguồn: Thuốc bổ trợ phối hợp (Kháng thụ thể leukotrien) – Trang 14, 15
+
+Câu 35. Một người phụ nữ uống viên sắt trị thiếu máu liên tục bằng dạng viên kẽm hoặc sắt vô cơ. Do tác dụng phụ kích ứng niêm mạc tiêu hóa, bệnh nhân tự ý nhai thuốc kèm với kháng sinh Tetracyclin. Tương tác bất lợi nào sẽ xảy ra?
+A. Không có tương tác.
+B. Sắt tạo phức chelat không hấp thu được với Tetracyclin, làm giảm hấp thu và mất tác dụng của cả hai thuốc.
+C. Tetracyclin làm tăng độc tính của Sắt lên gan.
+D. Gây xuất huyết dạ dày ồ ạt.
+Nguồn: Kiến thức Dược lý học liên hệ Sắt (Dù slide rút gọn, quy luật tương tác kim loại đa hóa trị là kiến thức bắt buộc).
+
+Câu 36. Sự khác biệt cơ bản về cơ chế tác dụng của thuốc chống hủy xương (như Alendronat) và thuốc tăng tạo xương (như Teriparatid) trong điều trị loãng xương là gì?
+A. Alendronat cung cấp canxi; Teriparatid cung cấp vitamin D.
+B. Alendronat ức chế hoạt động của Hủy cốt bào (ngăn xương mất đi); Teriparatid kích thích hoạt động của Tạo cốt bào (xây dựng lại mô xương mới).
+C. Cả hai đều ức chế hủy cốt bào nhưng Teriparatid dùng đường uống.
+D. Alendronat chỉ dùng cho nam giới, Teriparatid dùng cho nữ giới.
+Nguồn: Bảng thuốc trị loãng xương (Nhóm 1 & Nhóm 2) – Trang 48, 49
+
+Câu 37. Phân tích vì sao thuốc Fluticason/salmeterol (Seretide Evohaler) CHỈ được dùng để duy trì ngừa cơn hằng ngày mà KHÔNG được dùng để cắt cơn hen cấp tính?
+A. Vì nó gây dị ứng nặng.
+B. Mặc dù là LABA nhưng Salmeterol có thời gian khởi phát tác dụng chậm (từ 10-20 phút), không đủ nhanh để giải quyết tình trạng co thắt phế quản cấp tính gây nghẹt thở. Phải dùng thuốc khởi phát nhanh (SABA hoặc Formoterol) để cắt cơn.
+C. Vì nó dạng xịt không hấp thu được qua phổi đang co thắt.
+D. Vì thuốc này làm giảm huyết áp mạnh.
+Nguồn: Bảng thuốc phối hợp (Seretide) – Trang 15
+
+Câu 38. Tại sao việc lạm dụng hoặc dùng quá liều Vitamin A ở phụ nữ có thai (PNCT) lại bị chống chỉ định nghiêm trọng?
+A. Gây sảy thai tự nhiên.
+B. Vitamin A tan trong dầu, tích lũy ở mô mỡ và gan. Quá liều Vitamin A ở PNCT có khả năng gây dị tật thai nhi (quái thai).
+C. Gây tăng cân quá mức cho mẹ.
+D. Làm đái tháo đường thai kỳ nặng hơn.
+Nguồn: Bảng Vitamin A,D,E,K (Thiếu/Thừa) – Trang 22
+
+Câu 39. Khi bệnh nhân loãng xương phải nằm bất động lâu ngày do gãy cổ xương đùi, ngoài việc điều trị ngoại khoa (thay khớp háng) và giảm đau, bác sĩ nội khoa BẮT BUỘC phải dự phòng các biến chứng nguy hiểm nào?
+A. Nhồi máu cơ tim cấp.
+B. Viêm dạ dày cấp.
+C. Viêm phổi, nhiễm trùng tiểu và tắc mạch (huyết khối tĩnh mạch do bất động).
+D. Suy gan cấp.
+Nguồn: Điều trị triệu chứng và ngoại khoa – Trang 51
+
+Câu 40. Bệnh nhân có tiền sử sỏi thận và tăng canxi máu (Hypercalcemia). Đánh giá việc kê đơn bổ sung Vitamin D3 và Canxi liều cao cho bệnh nhân này?
+A. Cực kỳ cần thiết để phòng loãng xương.
+B. Chống chỉ định hoặc cần thận trọng tối đa. Vitamin D làm tăng hấp thu canxi ở ruột, tăng canxi máu, dẫn đến tăng gánh nặng đào thải qua thận, làm trầm trọng thêm tình trạng sỏi thận và độc tính của tăng canxi huyết.
+C. Bình thường, không có tương tác.
+D. Chỉ dùng Vitamin D, không dùng canxi.
+Nguồn: Tác dụng cơ chế Vitamin D – Trang 20, 22
+
+
+ĐÁP ÁN VÀ GIẢI THÍCH CHI TIẾT
+Câu 01: B
+Giải thích: Codein là thuốc trị ho dẫn xuất opioid có tác dụng ức chế trung tâm ho ở hành não và giảm tiết dịch phế quản.
+Nguồn: Thuốc trị ho (Opioid) – Trang 6
+Câu 02: C
+Giải thích: Tinh dầu khuynh diệp (Eucalyptus - Bạch đàn) có thành phần hoạt chất chính là Eucalyptol (cineol), có tác dụng sát khuẩn hô hấp và dịu ho.
+Nguồn: Thuốc trị ho (Eucalyptus) – Trang 5
+Câu 03: C
+Giải thích: N-acetylcystein thuộc nhóm thuốc tiêu đàm (mucolytics), làm giảm độ quánh của đàm bằng cách cắt đứt cầu nối disulfid.
+Nguồn: Thuốc tiêu đàm – Trang 9
+Câu 04: B
+Giải thích: LABA (Long-acting beta2-agonists) là nhóm chất chủ vận thụ thể beta-2 adrenergic có tác dụng giãn phế quản chậm và kéo dài.
+Nguồn: Đại cương Hen phế quản – Trang 11
+Câu 05: C
+Giải thích: Các vitamin tan trong dầu (lipid) gồm 4 vitamin: Vitamin A, D, E và K; các vitamin nhóm B và vitamin C là vitamin tan trong nước.
+Nguồn: Vitamin (Phân loại) – Trang 19
+Câu 06: D
+Giải thích: Vitamin K là đồng yếu tố cần thiết cho quá trình tổng hợp và hoạt hóa các yếu tố đông máu phụ thuộc vitamin K (II, VII, IX, X) tại gan.
+Nguồn: Bảng Vitamin A, D, E, K – Trang 22
+Câu 07: C
+Giải thích: Thiếu hụt Vitamin C gây rối loạn tổng hợp collagen, làm thành mạch kém bền vững dẫn đến bệnh Scorbut (chảy máu chân răng, xuất huyết dưới da).
+Nguồn: Bảng Vitamin tan trong nước – Trang 27
+Câu 08: C
+Giải thích: Thiếu Vitamin B12 hoặc acid folic (B9) làm ức chế tổng hợp ADN và quá trình phân chia tế bào hồng cầu tại tủy xương, gây thiếu máu hồng cầu to.
+Nguồn: Nguyên nhân thiếu máu – Trang 36
+Câu 09: A
+Giải thích: Đo mật độ khoáng của xương (BMD) và tính chỉ số T-score là tiêu chuẩn vàng để đánh giá khối lượng xương và chẩn đoán loãng xương.
+Nguồn: Đại cương loãng xương – Trang 43, 45
+Câu 10: A
+Giải thích: Nhóm Bisphosphonates (Alendronat, Risedronat, Acid zoledronic) thuộc phân nhóm thuốc chống hủy xương (Antiresorptive), là lựa chọn hàng đầu trong điều trị loãng xương.
+Nguồn: Điều trị bằng thuốc – Trang 48, 50
+Câu 11: D
+Giải thích: Vitamin tan trong dầu hấp thu cùng lipid nhờ acid mật; khi dùng dư thừa không đào thải nhanh qua nước tiểu như vitamin tan trong nước mà tích lũy tại gan và mô mỡ, dễ gây ngộ độc.
+Nguồn: Nguyên nhân thừa vitamin – Trang 20
+Câu 12: C
+Giải thích: Nhóm sulfhydryl (-SH) tự do của N-acetylcystein cắt đứt các cầu nối disulfid (-S-S-) của sợi mucoprotein trong dịch nhầy, làm đàm loãng ra và dễ tống xuất.
+Nguồn: Thuốc tiêu đàm – Trang 9
+Câu 13: B
+Giải thích: Dextromethorphan là dẫn chất morphinan tổng hợp chỉ ức chế trung tâm ho, hầu như không giảm đau, không gây nghiện và ít ức chế hoạt động hệ lông mao đường hô hấp hơn Codein.
+Nguồn: Thuốc trị ho (Opioid) – Trang 6
+Câu 14: B
+Giải thích: Theo GINA (Track 1), phối hợp ICS-formoterol liều thấp đóng vai trò vừa là thuốc duy trì kiểm soát viêm vừa là thuốc cắt cơn (MART/AIR), giúp giảm đáng kể nguy cơ đợt cấp nặng.
+Nguồn: GINA 2026 – Trang 13
+Câu 15: C
+Giải thích: Ambroxol và Bromhexin làm tan chất nhầy nên có thể phá vỡ hàng rào chất nhầy bảo vệ niêm mạc dạ dày, gây kích ứng và làm nặng thêm ổ loét dạ dày - tá tràng.
+Nguồn: Thuốc tiêu đàm – Trang 9
+Câu 16: A
+Giải thích: Máu đảm nhận chức năng vận chuyển oxy từ phổi đến mô, CO2 từ mô về phổi, cùng các chất dinh dưỡng, chất điện giải và hormon đi khắp cơ thể.
+Nguồn: Vai trò của máu – Trang 34
+Câu 17: C
+Giải thích: Sắt là nguyên liệu tổng hợp Hemoglobin, được chỉ định trong thiếu máu thiếu sắt (thiếu máu hồng cầu nhỏ nhược sắc) do mất máu mạn tính, kém hấp thu hoặc tăng nhu cầu.
+Nguồn: Thuốc điều trị thiếu máu (Sắt) – Trang 37
+Câu 18: C
+Giải thích: Bisphosphonates gắn mạnh vào hydroxyapatit của xương và ức chế hoạt động của hủy cốt bào (osteoclast), từ đó làm giảm quá trình hủy xương.
+Nguồn: Thuốc chống hủy xương – Trang 48, 50
+Câu 19: B
+Giải thích: Acid folic (Vitamin B9) cần thiết cho sự tổng hợp ADN, tạo máu và sự đóng ống thần kinh của phôi thai; bổ sung trước và trong thai kỳ giúp phòng ngừa dị tật ống thần kinh.
+Nguồn: Thuốc điều trị thiếu máu (Acid folic) – Trang 39
+Câu 20: C
+Giải thích: Loãng xương ở người cao tuổi (loãng xương tiên phát typ 2) vừa có sự gia tăng hủy xương vừa kèm theo suy giảm chức năng tạo cốt bào (giảm tạo xương).
+Nguồn: Phân loại loãng xương – Trang 44
+Câu 21: C
+Giải thích: Các kháng histamin H1 thế hệ 1 như Alimemazin, Chlorpheniramin, Promethazin có tác dụng chống ho ngoại biên/trung ương kèm tác dụng an thần gây ngủ, phù hợp cho ho khan về đêm.
+Nguồn: Thuốc trị ho (Kháng histamin H1) – Trang 7
+Câu 22: B
+Giải thích: Symbicort là chế phẩm hít phối hợp giữa Budesonid (ICS) và Formoterol (LABA khởi phát nhanh). Seretide là phối hợp Fluticason và Salmeterol; Ventolin là Salbutamol; Singulair là Montelukast.
+Nguồn: Bảng thuốc phối hợp (Symbicort) – Trang 15
+Câu 23: D
+Giải thích: Erythropoietin (EPO) kích thích tủy xương tăng sinh dòng hồng cầu giúp tăng khả năng vận chuyển oxy cho cơ bắp, nên bị cấm sử dụng như chất doping trong thi đấu thể thao.
+Nguồn: Thuốc điều trị thiếu máu (Erythropoietin) – Trang 40
+Câu 24: C
+Giải thích: Alendronat hấp thu rất kém khi có thức ăn và dễ gây viêm loét thực quản, nên bắt buộc phải uống lúc đói sáng sớm với một cốc nước đầy (200 ml) và ngồi hoặc đứng thẳng ít nhất 30 phút.
+Nguồn: Thuốc chống hủy xương (Alendronat) – Trang 48
+Câu 25: C
+Giải thích: Codein và tinh dầu Eucalyptus (cineol) có nguy cơ gây ức chế trung tâm hô hấp và co thắt phế quản, chống chỉ định ở bệnh nhân suy hô hấp hoặc đang lên cơn hen phế quản.
+Nguồn: Thuốc trị ho (Eucalyptus, Opioid) – Trang 5, 6
+Câu 26: A
+Giải thích: Trẻ sơ sinh có hệ vi khuẩn đường ruột chưa phát triển và dự trữ Vitamin K thấp nên dễ bị xuất huyết do thiếu yếu tố đông máu; cần tiêm dự phòng/điều trị bằng Vitamin K.
+Nguồn: Bảng Vitamin A,D,E,K – Trang 22
+Câu 27: B
+Giải thích: Người nghiện rượu mạn tính thường thiếu hụt Vitamin B1 (Thiamin) - coenzym thiết yếu trong chuyển hóa glucid của mô thần kinh và cơ, dẫn đến viêm đa dây thần kinh và bệnh tê phù Beriberi.
+Nguồn: Bảng Vitamin tan trong nước – Trang 27, 28
+Câu 28: C
+Giải thích: Thiếu máu ác tính Biermer do thiếu yếu tố nội (Intrinsic factor) của dạ dày làm cơ thể không hấp thu được Vitamin B12 qua đường uống, do đó bắt buộc phải bổ sung Vitamin B12 bằng đường tiêm.
+Nguồn: Thuốc điều trị thiếu máu (Vitamin B12) – Trang 38
+Câu 29: D
+Giải thích: Theo tiêu chuẩn WHO về mật độ xương (DXA): T-score <= -2,5 là loãng xương; khi T-score <= -2,5 kèm theo có một hoặc nhiều biến chứng gãy xương do loãng xương được phân loại là loãng xương nặng.
+Nguồn: Chẩn đoán Phân loại T-score – Trang 45
+Câu 30: B
+Giải thích: Calcitonin dạng xịt mũi ngoài tác dụng ức chế hủy cốt bào chống mất xương còn có tác dụng giảm đau xương cấp tính (qua cơ chế tăng beta-endorphin trung ương) ở bệnh nhân gãy lún đốt sống do loãng xương.
+Nguồn: Điều trị bằng thuốc (Calcitonin) – Trang 50
+Câu 31: B
+Giải thích: Cơ chế cốt lõi của hen phế quản là viêm mạn tính đường thở. Dùng LABA đơn độc chỉ làm giãn phế quản triệu chứng mà không kiểm soát nền viêm, dễ làm lu mờ dấu hiệu nặng và tăng nguy cơ tử vong do cơn hen ác tính, nên bắt buộc phải phối hợp với ICS.
+Nguồn: Đại cương, Thuốc điều trị HPQ, GINA – Trang 11, 13, 15
+Câu 32: C
+Giải thích: N-acetylcystein là tiền chất cung cấp nhóm sulfhydryl (-SH) để gan tái tổng hợp Glutathione dự trữ, giúp liên hợp và khử độc chất chuyển hóa NAPQI của Paracetamol, ngăn ngừa hoại tử tế bào gan.
+Nguồn: Thuốc tiêu đàm (N-acetylcystein) – Trang 9
+Câu 33: B
+Giải thích: Sắt hấp thu tốt nhất ở tá tràng dưới dạng sắt hóa trị 2 (Fe2+). Vitamin C có tính khử mạnh giúp duy trì và chuyển sắt từ dạng Fe3+ sang Fe2+, làm tăng rõ rệt sinh khả dụng đường uống của viên sắt.
+Nguồn: Vitamin tan trong nước - cơ chế (Vitamin C) – Trang 28
+Câu 34: C
+Giải thích: Montelukast đối kháng chọn lọc thụ thể CysLT1 của leukotrien, giúp giảm co thắt phế quản và giảm viêm đường thở; tuy nhiên cần lưu ý cảnh báo tác dụng không mong muốn trên tâm thần kinh (rối loạn giấc ngủ, kích động, trầm cảm).
+Nguồn: Thuốc bổ trợ phối hợp (Kháng thụ thể leukotrien) – Trang 14, 15
+Câu 35: B
+Giải thích: Ion sắt (Fe2+/Fe3+) là cation đa hóa trị sẽ tạo phức chelat bền vững không tan với kháng sinh nhóm Tetracyclin ngay tại ống tiêu hóa, làm giảm mạnh sự hấp thu và hiệu lực điều trị của cả hai thuốc.
+Nguồn: Kiến thức Dược lý học liên hệ Sắt
+Câu 36: B
+Giải thích: Alendronat thuộc nhóm chống hủy xương (ức chế hủy cốt bào nhằm ngăn mất xương thêm), trong khi Teriparatid (PTH tái tổ hợp) thuộc nhóm đồng hóa xương (kích thích tạo cốt bào tổng hợp xương mới).
+Nguồn: Bảng thuốc trị loãng xương (Nhóm 1 & Nhóm 2) – Trang 48, 49
+Câu 37: B
+Giải thích: Salmeterol trong Seretide có thời gian khởi phát giãn phế quản chậm (10 - 20 phút), không đáp ứng được yêu cầu cắt cơn co thắt phế quản cấp tính (cần dùng SABA như Salbutamol hoặc ICS-Formoterol có khởi phát nhanh 1 - 3 phút).
+Nguồn: Bảng thuốc phối hợp (Seretide) – Trang 15
+Câu 38: B
+Giải thích: Vitamin A tan trong dầu và tích lũy lâu trong cơ thể; dùng liều cao Vitamin A (hoặc các dẫn chất retinoid) trong thai kỳ có nguy cơ cao gây quái thai (dị tật sọ mặt, tim mạch, thần kinh trung ương của thai nhi).
+Nguồn: Bảng Vitamin A,D,E,K (Thiếu/Thừa) – Trang 22
+Câu 39: C
+Giải thích: Bệnh nhân cao tuổi gãy cổ xương đùi phải nằm bất động kéo dài có nguy cơ tử vong cao do các biến chứng thứ phát như huyết khối tĩnh mạch sâu/thuyên tắc phổi, viêm phổi ứ đọng, nhiễm trùng tiết niệu và loét tỳ đè.
+Nguồn: Điều trị triệu chứng và ngoại khoa – Trang 51
+Câu 40: B
+Giải thích: Vitamin D3 làm tăng hấp thu canxi từ ruột vào máu; ở người đã có tăng canxi máu và sỏi thận, việc dùng thêm Vitamin D3 và canxi liều cao sẽ làm nặng thêm tình trạng tăng canxi huyết, canxi niệu và lắng đọng sỏi thận.
+Nguồn: Tác dụng cơ chế Vitamin D – Trang 20, 22
+
+BẢNG ĐÁP ÁN TỔNG HỢP VÀ GIẢI THÍCH (THUỐC TĐ HÔ HẤP - VITAMIN)
+Phần I: 1B, 2C, 3C, 4B, 5C, 6D, 7C, 8C, 9A, 10A.
+Phần II: 11D, 12C, 13B, 14B, 15C, 16A, 17C, 18C, 19B, 20C.
+Phần III: 21C, 22B, 23D, 24C, 25C, 26A, 27B, 28C, 29D, 30B.
+Phần IV: 31B, 32C, 33B, 34C, 35B, 36B, 37B, 38B, 39C, 40B.
+
+
+
+Nguồn tài liệu: [BUỔI 9]  bài. Thuốc TĐ Miễn dịch.pdf
+
+Tổng số câu: 40 câu.
+
+Hình thức: Trắc nghiệm 4 lựa chọn A, B, C, D.
+
+
+
+======================================================================
+
+TỔNG HỢP KIẾN THỨC TRỌNG TÂM BÀI GIẢNG
+
+======================================================================
+
+1. Thông tin học phần:
+
+- Học phần: Dược lý học (Đối tượng: Bác sĩ Y học cổ truyền năm 3 - Khoa Y Dược cổ truyền, ĐH Y khoa Phạm Ngọc Thạch).
+
+- Chủ đề chính: Thuốc tác động trên hệ miễn dịch, gồm 2 phần lớn:
+
+  + Phần 1: Thuốc giảm đau – hạ sốt – kháng viêm (Đại cương, Nhóm NSAID, Thuốc giảm đau hạ sốt Paracetamol, Thuốc giảm đau thuần túy Floctafenin).
+
+  + Phần 2: Thuốc kháng histamin H1 (Đại cương phản ứng dị ứng và histamin, Phân loại và đặc điểm các thế hệ thuốc kháng histamin H1).
+
+- Lưu ý chuyên môn: Tài liệu trình bày kiến thức dược lý Y học hiện đại (cơ chế, dược động học, chỉ định, chống chỉ định, ADR, liều dùng, tương tác thuốc), không đề cập đến lý luận Y học cổ truyền.
+
+
+
+2. Tóm tắt kiến thức trọng tâm:
+
+- Phần 1: Thuốc giảm đau – hạ sốt – kháng viêm (Trang 4 - 26)
+
+  + Đại cương & Vai trò PG: Phospholipase A2 giải phóng acid arachidonic từ phospholipid màng; COX chuyển hóa thành PG (PGE2, PGI2, PGD2, PGF2a) và TxA2; LOX chuyển hóa thành leucotrien (LTC4, LTD4 gây co thắt phế quản). PGE2 làm giảm ngưỡng kích thích thụ thể đau, thay đổi điểm điều nhiệt (set point) ở vùng dưới đồi gây sốt, cùng PGI2 gây giãn mạch, tăng tính thấm thành mạch trong viêm.
+
+  + Nhóm NSAID: Ức chế COX-1 (gây loét dạ dày, xuất huyết, giảm dòng máu thận) và COX-2 (giảm đau, hạ sốt, kháng viêm; ức chế chọn lọc COX-2 giảm tác dụng phụ tiêu hóa nhưng tăng nguy cơ huyết khối tim mạch). Phân nhóm theo tỷ lệ IC50 COX1/COX2: không chọn lọc (Aspirin, Ibuprofen, Naproxen, Indomethacin, Piroxicam, Meloxicam, Diclofenac) và chọn lọc COX-2 (Celecoxib, Etoricoxib). Tương tác quan trọng với ACEI (giảm hiệu quả hạ áp, tăng K+ máu), Corticoid/SSRI (tăng ADR tiêu hóa), Warfarin (tăng chảy máu), Lithium/Methotrexat/Sulfonylurea.
+
+  + Paracetamol (Acetaminophen): Ức chế COX trung ương > ngoại biên, giảm đau hạ sốt, không kháng viêm. Chuyển hóa ở gan (2-3% qua CYP450 thành NAPQI độc gan khi quá liều -> giải độc bằng Acetylcystein). Liều người lớn tối đa 4g/ngày, trẻ em 10-15 mg/kg/lần.
+
+  + Thuốc giảm đau thuần túy (Floctafenin): Chỉ giảm đau, không hạ sốt/kháng viêm, không kích ứng dạ dày, không suy hô hấp, không gây quen thuốc; nguy cơ dị ứng/sốc tim mạch.
+
+
+
+- Phần 2: Thuốc kháng histamin H1 (Trang 27 - 40)
+
+  + Đại cương: 4 typ quá mẫn (Typ I qua IgE, dưỡng bào, basophil phóng thích histamin gây sốc phản vệ, phù mạch, mày đay, co thắt phế quản). Histamin tổng hợp từ histidin nhờ histidin decarboxylase. 4 thụ thể: H1 (dị ứng, kích thích TKTW, co thắt cơ trơn, tăng tính thấm nội mô), H2 (tiết HCl dạ dày), H3 (feedback điều hòa phóng thích histamin), H4 (phản ứng phản vệ).
+
+  + Phân loại thuốc kháng histamin H1 (cơ chế đối kháng cạnh tranh thuận nghịch / đối kháng ngược tại thụ thể H1):
+
+    * Thế hệ 1 (Clorpheniramin, Promethazin, Diphenhydramin, Doxylamin): Thân dầu qua hàng rào máu não -> ức chế TKTW, buồn ngủ, kháng cholinergic, t1/2 ngắn. Dùng trong dị ứng, say tàu xe, mất ngủ.
+
+    * Thế hệ 2 (Loratadin, Cetirizin, Bilastin) và Thế hệ 3 (Desloratadin, Levocetirizin, Fexofenadin): Bị bơm P-glycoprotein đẩy ra khỏi TKTW -> không gây buồn ngủ, không kháng cholinergic, tác dụng kéo dài 12-24h. Lưu ý terfenadin, astemizol tương tác thuốc ức chế CYP450 gây kéo dài khoảng QT.
+
+
+
+======================================================================
+
+ĐỀ KIỂM TRA TRẮC NGHIỆM (40 CÂU)
+
+======================================================================
+
+
+
+PHẦN I. NHẬN BIẾT (10 CÂU)
+
+
+
+Câu 1. Trong chuỗi chuyển hóa của acid arachidonic được trình bày trong bài giảng, enzym lipoxygenase (LOX) xúc tác tạo thành nhóm chất trung gian hóa học nào sau đây?
+
+A. Thromboxan $A_{2}$ ($TxA_{2}$).
+
+B. Prostacyclin ($PGI_{2}$).
+
+C. Leucotrien ($LTC_{4}, LTD_{4}$).
+
+D. Prostaglandin $E_{2}$ ($PGE_{2}$).
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 4, 9.
+
+
+
+Câu 2. Trong cơ chế gây sốt, các chất gây sốt nội sinh (IL-1$\beta$, IL-6, TNF-$\alpha$, Interferon) tác động lên trung tâm điều nhiệt tại vùng dưới đồi trước thông qua việc tăng tổng hợp chất trung gian nào sau đây?
+
+A. Prostaglandin $E_{2}$ ($PGE_{2}$).
+
+B. Thromboxan $A_{2}$ ($TxA_{2}$).
+
+C. Leucotrien $B_{4}$ ($LTB_{4}$).
+
+D. Histamin.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 6.
+
+
+
+Câu 3. Hoạt chất nào sau đây thuộc nhóm thuốc NSAID ức chế chọn lọc trên enzym COX-2?
+
+A. Ibuprofen.
+
+B. Piroxicam.
+
+C. Celecoxib.
+
+D. Indomethacin.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 9, 22.
+
+
+
+Câu 4. Theo phân loại hóa học của các thuốc NSAID trong bài giảng, Piroxicam và Meloxicam thuộc nhóm dẫn chất nào sau đây?
+
+A. Dẫn chất acid salicylic.
+
+B. Dẫn chất acid propionic.
+
+C. Dẫn chất acid enolic (Oxicam).
+
+D. Dẫn chất acid acetic.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 21.
+
+
+
+Câu 5. Chất chuyển hóa trung gian nào của Paracetamol (chiếm 2 – 3% qua cytochrom P450 ở gan) gây hoại tử tế bào gan khi sử dụng quá liều?
+
+A. Acid glucuronic.
+
+B. N-acetyl-p-benzoquinoneimin (NAPQI).
+
+C. Acid salicylic.
+
+D. p-aminophenol.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 23, 24.
+
+
+
+Câu 6. Đặc điểm dược lý đặc trưng của thuốc giảm đau thuần túy Floctafenin là gì?
+
+A. Có tác dụng giảm đau, hạ sốt và kháng viêm mạnh tương đương indomethacin.
+
+B. Chỉ có tác dụng giảm đau mà không có tác dụng hạ sốt và kháng viêm.
+
+C. Vừa giảm đau mạnh vừa chống kết tập tiểu cầu kéo dài suốt đời sống tiểu cầu.
+
+D. Chỉ có tác dụng hạ sốt trung ương mà không có tác dụng giảm đau ngoại biên.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 25.
+
+
+
+Câu 7. Trong 4 typ phản ứng dị ứng được phân loại trong bài giảng, phản ứng dị ứng typ I (sốc phản vệ, phù mạch, nổi mày đay, co thắt phế quản) xảy ra thông qua sự gắn kết giữa kháng nguyên với loại kháng thể nào trên bề mặt tế bào mast và basophil?
+
+A. Kháng thể IgG.
+
+B. Kháng thể IgM.
+
+C. Kháng thể IgE.
+
+D. Kháng thể IgA.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 28.
+
+
+
+Câu 8. Trong cơ thể, histamin được tổng hợp trực tiếp từ acid amin L-histidin nhờ sự xúc tác của enzym nào sau đây?
+
+A. Histidin decarboxylase.
+
+B. Phospholipase $A_{2}$.
+
+C. Cyclooxygenase.
+
+D. Monoamine oxidase B (MAO-B).
+
+Nguồn: Thuốc kháng histamin H1 – Trang 29.
+
+
+
+Câu 9. Thụ thể histamin nào sau đây đóng vai trò điều hòa tổng hợp và phóng thích histamin theo cơ chế điều hòa ngược (feedback)?
+
+A. Thụ thể $H_{1}$.
+
+B. Thụ thể $H_{2}$.
+
+C. Thụ thể $H_{3}$.
+
+D. Thụ thể $H_{4}$.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 30.
+
+
+
+Câu 10. Hoạt chất nào sau đây thuộc nhóm thuốc kháng histamin $H_{1}$ thế hệ 3?
+
+A. Clorpheniramin.
+
+B. Promethazin.
+
+C. Loratadin.
+
+D. Fexofenadin.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 32, 39.
+
+
+
+PHẦN II. THÔNG HIỂU (10 CÂU)
+
+
+
+Câu 11. Vì sao việc sử dụng các thuốc NSAID ức chế không chọn lọc kéo dài lại thường gây viêm loét dạ dày – tá tràng và kéo dài thời gian chảy máu?
+
+A. Do ức chế enzym COX-1 làm giảm tổng hợp prostaglandin bảo vệ niêm mạc dạ dày và giảm tổng hợp thromboxan $A_{2}$ ($TxA_{2}$) cần cho sự kết tập tiểu cầu.
+
+B. Do ức chế enzym lipoxygenase làm tăng tích tụ acid arachidonic gây ăn mòn trực tiếp biểu mô dạ dày và phá hủy tiểu cầu.
+
+C. Do kích thích enzym COX-2 tại niêm mạc dạ dày làm tăng tiết acid hydrocloric và ức chế tổng hợp các yếu tố đông máu ở gan.
+
+D. Do ức chế chọn lọc thụ thể $H_{2}$ ở tế bào thành làm giảm tiết chất nhầy và gây giãn mạch niêm mạc tiêu hóa.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 8, 13.
+
+
+
+Câu 12. Ý nghĩa của tỷ lệ $IC_{50}$ (COX-1 / COX-2) trong việc đánh giá tính chọn lọc của thuốc NSAID là gì?
+
+A. Tỷ lệ $IC_{50}$ (COX-1 / COX-2) càng lớn hơn 1 thể hiện tính chọn lọc ức chế trên enzym COX-2 càng cao.
+
+B. Tỷ lệ $IC_{50}$ (COX-1 / COX-2) càng nhỏ hơn 1 thể hiện thuốc ức chế chọn lọc tuyệt đối trên enzym COX-2.
+
+C. Tỷ lệ $IC_{50}$ (COX-1 / COX-2) bằng 0 chứng tỏ thuốc không tác động lên cả hai enzym COX-1 và COX-2.
+
+D. Tỷ lệ $IC_{50}$ (COX-1 / COX-2) càng lớn hơn 1 chứng tỏ thuốc gây loét dạ dày mạnh hơn thuốc có tỷ lệ bằng 0,5.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 9, 10.
+
+
+
+Câu 13. Vì sao các thuốc NSAID ức chế chọn lọc COX-2 (như Celecoxib, Etoricoxib) lại làm tăng nguy cơ biến cố huyết khối tim mạch?
+
+A. Vì thuốc kích thích tiểu cầu tổng hợp quá mức thromboxan $A_{2}$ ($TxA_{2}$) gây co mạch và tăng đông máu.
+
+B. Vì thuốc ức chế tổng hợp prostacyclin ($PGI_{2}$ - chất giãn mạch, ức chế kết tập tiểu cầu) phụ thuộc COX-2 ở nội mô mạch máu trong khi không ức chế $TxA_{2}$ phụ thuộc COX-1 ở tiểu cầu.
+
+C. Vì thuốc làm tăng đào thải natri và nước qua ống thận dẫn đến cô đặc máu và tăng độ nhớt huyết tương.
+
+D. Vì thuốc ức chế trực tiếp enzym chuyển angiotensin làm co thắt động mạch vành và tăng huyết áp kịch phát.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 8, 9, 22.
+
+
+
+Câu 14. Điểm khác biệt cơ bản về tác dụng chống kết tập tiểu cầu của Aspirin so với các thuốc NSAID khác là gì?
+
+A. Aspirin ức chế không thuận nghịch COX của tiểu cầu nên tác dụng chống kết tập tiểu cầu kéo dài suốt đời sống tiểu cầu (8 – 10 ngày).
+
+B. Aspirin chỉ ức chế COX-2 của tiểu cầu trong vòng 2 – 3 giờ nên phải dùng liều cao 4 g/ngày mới có tác dụng chống huyết khối.
+
+C. Salicylat (chất chuyển hóa của aspirin) mới là dạng có hoạt tính chống kết tập tiểu cầu mạnh nhất trong tuần hoàn.
+
+D. Aspirin kích thích tổng hợp $PGI_{2}$ tại tiểu cầu giúp ngăn ngừa kết tập tiểu cầu mà không ảnh hưởng đến thời gian chảy máu.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 12, 16.
+
+
+
+Câu 15. Vì sao Paracetamol không có tác dụng kháng viêm đáng kể trên lâm sàng dù cơ chế tác dụng của thuốc cũng liên quan đến ức chế enzym COX?
+
+A. Do Paracetamol ưu tiên ức chế COX ở hệ thần kinh trung ương hơn ở ngoại biên, nên không ức chế hiệu quả tổng hợp prostaglandin tại ổ viêm ngoại vi.
+
+B. Do Paracetamol bị phân hủy hoàn toàn bởi các enzym tiêu protein có trong dịch rỉ viêm ngay khi vào mô tổn thương.
+
+C. Do Paracetamol chỉ ức chế enzym lipoxygenase tại vùng dưới đồi mà không tác động lên enzym cyclooxygenase.
+
+D. Do Paracetamol gắn chặt 99% với albumin huyết tương nên không thể khuếch tán vào dịch bao hoạt dịch khớp viêm.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 23.
+
+
+
+Câu 16. Cơ chế giải độc của Acetylcystein trong trường hợp ngộ độc cấp Paracetamol là gì?
+
+A. Acetylcystein ức chế hấp thu Paracetamol tại ống tiêu hóa và tăng đào thải thuốc nguyên dạng qua phân.
+
+B. Acetylcystein cung cấp tiền chất giúp phục hồi dự trữ glutathion ở gan để trung hòa chất chuyển hóa độc NAPQI.
+
+C. Acetylcystein cạnh tranh trực tiếp với Paracetamol tại thụ thể đau ở sừng sau tủy sống.
+
+D. Acetylcystein kích thích enzym cytochrom P450 ở gan tăng chuyển hóa Paracetamol thành dạng sulfat không độc.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 23, 24.
+
+
+
+Câu 17. Cơ chế phân tử chính xác của thuốc kháng histamin $H_{1}$ tại thụ thể $H_{1}$ trên màng tế bào đích là gì?
+
+A. Đối kháng cạnh tranh thuận nghịch (chất đối kháng ngược), tranh chấp vị trí gắn với histamin tại thụ thể $H_{1}$ và duy trì thụ thể ở cấu hình không hoạt động.
+
+B. Gắn không thuận nghịch vào thụ thể $H_{1}$ và kích hoạt protein $G\alpha_{q}$ làm tăng hoạt tính enzym phospholipase C.
+
+C. Ức chế enzym histidin decarboxylase trong tế bào dưỡng bào làm ngăn cản quá trình tổng hợp histamin nội sinh.
+
+D. Liên kết trực tiếp với kháng thể IgE tự do trong huyết tương ngăn không cho dị nguyên gắn lên tế bào mast.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 33.
+
+
+
+Câu 18. Điểm khác biệt về dược động học giải thích vì sao thuốc kháng histamin $H_{1}$ thế hệ 2 và thế hệ 3 hầu như không gây buồn ngủ so với thế hệ 1?
+
+A. Thuốc thế hệ 2 và 3 không hấp thu qua đường tiêu hóa nên chỉ tác động tại chỗ trên niêm mạc mũi và da.
+
+B. Thuốc thế hệ 1 thân dầu dễ đi qua hàng rào máu não, còn thuốc thế hệ 2 và 3 bị bơm tống thuốc P-glycoprotein đẩy ngược ra ngoài khỏi hệ thần kinh trung ương.
+
+C. Thuốc thế hệ 2 và 3 bị chuyển hóa mất hoạt tính ngay khi đi qua dịch não tủy nhờ enzym monoamine oxidase B.
+
+D. Thuốc thế hệ 2 và 3 chỉ gắn chọn lọc lên thụ thể $H_{4}$ ở tủy xương mà không có ái lực với thụ thể $H_{1}$ ở vỏ não.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 32, 34.
+
+
+
+Câu 19. Vì sao các thuốc kháng histamin $H_{1}$ thế hệ 1 (như Clorpheniramin, Diphenhydramin) lại có chống chỉ định tương đối ở người bệnh bị bí tiểu (phì đại tuyến tiền liệt) và tăng nhãn áp?
+
+A. Do thuốc thế hệ 1 có tác dụng kháng cholinergic (kháng muscarinic) làm giãn cơ trơn bàng quang, co thắt cơ vòng cổ bàng quang và giãn đồng tử.
+
+B. Do thuốc thế hệ 1 kích thích mạnh hệ giao cảm làm tăng tiết dịch nhầy đường niệu và tăng sản xuất thủy dịch.
+
+C. Do thuốc thế hệ 1 gây giữ muối và nước tại ống lượn xa tương tự nhóm thuốc kháng viêm NSAID.
+
+D. Do thuốc thế hệ 1 kích hoạt thụ thể $H_{2}$ làm co thắt cơ trơn niệu quản và tăng áp lực nội sọ.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 32, 35, 36.
+
+
+
+Câu 20. Nhận định nào sau đây là SAI khi so sánh các nhóm thuốc được đề cập trong bài giảng?
+
+A. Dẫn chất acid enolic (Oxicam) như Piroxicam, Meloxicam có thời gian bán thải ($T_{1/2}$) dài nên có thể sử dụng 1 lần duy nhất trong ngày.
+
+B. Diclofenac mặc dù được xếp vào nhóm NSAID kinh điển nhưng có tính chọn lọc trên COX-2 tương tự Celecoxib.
+
+C. Tất cả các thuốc kháng histamin $H_{1}$ thế hệ 2 hiện nay đều tương tác mạnh với chất ức chế CYP450 gây xoắn đỉnh và kéo dài khoảng QT.
+
+D. Floctafenin có ưu điểm không gây kích ứng dạ dày, không làm suy hô hấp và không gây quen thuốc.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 18, 21, 25; Thuốc kháng histamin H1 – Trang 36.
+
+
+
+PHẦN III. VẬN DỤNG (10 CÂU)
+
+
+
+Câu 21. Tình huống học tập: Một người bệnh nam 62 tuổi bị thoái hóa khớp gối kèm tiền sử loét dạ dày – tá tràng đã ổn định (thuộc nhóm nguy cơ tiêu hóa cao – GI risk), không có tiền sử bệnh lý tim mạch. Theo sơ đồ kết luận lựa chọn thuốc trong bài giảng, phương án điều trị giảm đau kháng viêm nào sau đây phù hợp nhất?
+
+A. Lựa chọn Celecoxib/Etoricoxib hoặc sử dụng NSAID cổ điển phối hợp với thuốc ức chế bơm proton (PPI).
+
+B. Sử dụng Aspirin liều kháng viêm $4 - 8\text{ g/ngày}$ kết hợp với Corticosteroid đường uống để tăng hiệu quả giảm đau.
+
+C. Sử dụng Indomethacin $50\text{ mg} \times 3\text{ lần/ngày}$ đơn độc trong thời gian dài vì thuốc ít gây tác dụng phụ trên tiêu hóa nhất.
+
+D. Sử dụng Piroxicam $40\text{ mg/ngày}$ kết hợp với Meloxicam $15\text{ mg/ngày}$ để rút ngắn thời gian điều trị.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 26.
+
+
+
+Câu 22. Tình huống học tập: Một người bệnh nữ 68 tuổi có tiền sử nhồi máu cơ tim cũ và đã đặt stent động mạch vành (nguy cơ tim mạch cao – CV risk), hiện bị viêm khớp dạng thấp cần dùng thuốc kháng viêm NSAID. Dựa vào khuyến cáo trong slide kết luận của bài giảng, hoạt chất nào sau đây được ưu tiên lựa chọn và cần tránh nhóm thuốc nào?
+
+A. Lựa chọn Naproxen; tránh dùng nhóm Coxibs (Celecoxib, Etoricoxib) và Diclofenac.
+
+B. Lựa chọn Etoricoxib $120\text{ mg/ngày}$; tránh dùng Naproxen và Paracetamol.
+
+C. Lựa chọn Diclofenac $150\text{ mg/ngày}$; tránh dùng Aspirin liều thấp.
+
+D. Lựa chọn Celecoxib $400\text{ mg/ngày}$; tránh dùng mọi thuốc ức chế bơm proton.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 26.
+
+
+
+Câu 23. Tình huống học tập: Một người bệnh nam 45 tuổi được chẩn đoán cơn gout cấp tại khớp bàn ngón chân cái, không có tiền sử bệnh lý tiêu hóa, gan, thận hay tim mạch. Bác sĩ chỉ định Etoricoxib để kiểm soát triệu chứng cấp tính. Theo bài giảng, liều dùng và thời gian sử dụng tối đa của Etoricoxib cho chỉ định này là bao nhiêu?
+
+A. $30\text{ mg/lần/ngày}$, duy trì liên tục trong 30 ngày.
+
+B. $90\text{ mg/lần/ngày}$, tối đa 3 ngày.
+
+C. $120\text{ mg/lần/ngày}$, chỉ dùng khi có triệu chứng cấp tính, tối đa 8 ngày.
+
+D. $60\text{ mg/lần/ngày}$, tối đa 14 ngày.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 22.
+
+
+
+Câu 24. Tình huống học tập: Một bệnh nhi 4 tuổi (cân nặng 16 kg) bị sốt cao $39,2^\circ\text{C}$ do viêm họng cấp, mẹ trẻ muốn cho trẻ uống Paracetamol để hạ sốt. Theo liều lượng khuyến cáo cho trẻ em trong bài giảng ($10 - 15\text{ mg/kg/lần}$), khoảng liều hợp lý cho mỗi lần uống của trẻ này là bao nhiêu?
+
+A. $80 - 120\text{ mg/lần}$.
+
+B. $160 - 240\text{ mg/lần}$.
+
+C. $325 - 650\text{ mg/lần}$.
+
+D. $400 - 500\text{ mg/lần}$.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 24.
+
+
+
+Câu 25. Tình huống học tập: Một người bệnh nữ 26 tuổi đang sử dụng dụng cụ tránh thai đặt trong tử cung (vòng tránh thai) và thường xuyên dùng Naproxen liều cao để điều trị đau bụng kinh và viêm khớp. Theo kiến thức về tương tác thuốc của Naproxen trong bài giảng, lưu ý nào sau đây cần được tư vấn cho người bệnh?
+
+A. Naproxen có thể làm giảm tác dụng tránh thai của dụng cụ tránh thai trong tử cung.
+
+B. Naproxen làm tăng nguy cơ thủng tử cung do kích thích tăng tổng hợp prostaglandin $F_{2\alpha}$.
+
+C. Naproxen làm mất hoàn toàn tác dụng của mọi loại kháng sinh đường uống dùng kèm.
+
+D. Naproxen gây tăng tiết sữa bất thường và rối loạn phóng noãn không hồi phục.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 20.
+
+
+
+Câu 26. Tình huống học tập: Một trẻ sơ sinh sinh non 30 tuần tuổi được chẩn đoán còn ống động mạch (PDA) gây suy tim sung huyết, bác sĩ chỉ định thuốc đóng ống động mạch bằng đường tiêm tĩnh mạch. Hai thuốc thuộc nhóm NSAID nào sau đây được đề cập trong bài giảng với chỉ định này?
+
+A. Indomethacin và Ibuprofen.
+
+B. Celecoxib và Etoricoxib.
+
+C. Piroxicam và Meloxicam.
+
+D. Diflunisal và Paracetamol.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 12, 17, 19.
+
+
+
+Câu 27. Tình huống học tập: Một người bệnh nam 34 tuổi làm nghề lái xe đường dài bị viêm mũi dị ứng theo mùa (hắt hơi, chảy nước mũi, ngứa mắt) cần dùng thuốc kiểm soát triệu chứng vào ban ngày. Dựa vào đặc điểm các thế hệ thuốc kháng histamin $H_{1}$ trong bài giảng, thuốc nào sau đây là lựa chọn phù hợp nhất?
+
+A. Loratadin $10\text{ mg} \times 1\text{ lần/ngày}$ hoặc Fexofenadin $60\text{ mg} \times 2\text{ lần/ngày}$.
+
+B. Clorpheniramin $4\text{ mg} \times 4\text{ lần/ngày}$ hoặc Promethazin $25\text{ mg}$.
+
+C. Diphenhydramin $50\text{ mg} \times 3\text{ lần/ngày}$.
+
+D. Doxylamin $25\text{ mg} \times 4\text{ lần/ngày}$.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 32, 38, 39, 40.
+
+
+
+Câu 28. Tình huống học tập: Một phụ nữ mang thai ở tuần thứ 8 bị nôn nghén nhiều vào buổi sáng, bác sĩ kê đơn chế phẩm phối hợp Doxylamin succinat $10\text{ mg}$ + Pyridoxin HCl $10\text{ mg}$. Thành phần Doxylamin trong chế phẩm này thuộc phân nhóm nào và phát huy tác dụng chống nôn nhờ cơ chế nào?
+
+A. Thuốc kháng histamin $H_{1}$ thế hệ 1, đi qua hàng rào máu não và ức chế trung tâm nôn/hệ tiền đình cùng tác động kháng cholinergic.
+
+B. Thuốc kháng histamin $H_{1}$ thế hệ 3, chỉ tác động chọn lọc tại thụ thể $H_{1}$ ở niêm mạc dạ dày mà không vào hệ thần kinh trung ương.
+
+C. Thuốc đối kháng thụ thể $H_{2}$ tại tế bào thành dạ dày làm giảm tiết acid hydrocloric gây kích ứng niêm mạc.
+
+D. Thuốc ức chế enzym histidin decarboxylase làm giảm nồng độ histamin trong dịch ối.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 32, 35, 37.
+
+
+
+Câu 29. Tình huống học tập: Một bệnh nhi 8 tuổi bị nổi mày đay cấp tính do dị ứng thời tiết, không kèm khó thở hay tụt huyết áp. Theo bảng liều dùng của các thuốc kháng histamin $H_{1}$ trong bài giảng, cách dùng thuốc nào sau đây là đúng?
+
+A. Loratadin viên nén/sirô liều $10\text{ mg} \times 1\text{ lần/ngày}$ (áp dụng cho trẻ $\ge 6$ tuổi).
+
+B. Desloratadin viên nén liều $10\text{ mg} \times 2\text{ lần/ngày}$ (áp dụng cho trẻ $\ge 6$ tuổi).
+
+C. Bilastin viên nén liều $20\text{ mg} \times 2\text{ lần/ngày}$ (áp dụng cho trẻ dưới 12 tuổi).
+
+D. Clorpheniramin liều $4\text{ mg} \times 4\text{ lần/ngày}$ (áp dụng liều người lớn cho trẻ 8 tuổi).
+
+Nguồn: Thuốc kháng histamin H1 – Trang 37, 38, 39.
+
+
+
+Câu 30. Tình huống học tập: Một người bệnh nữ 30 tuổi bị đau sau phẫu thuật nhổ răng khôn, có tiền sử viêm loét dạ dày nặng đang điều trị nên không thể dùng NSAID. Bác sĩ kê đơn Floctafenin (viên 200 mg) để giảm đau. Theo hướng dẫn trong bài giảng, liều dùng thông thường và liều tối đa không được vượt quá đối với đau cấp tính của Floctafenin là bao nhiêu?
+
+A. Liều thông thường $800\text{ mg/ngày}$ chia $3 - 4\text{ lần}$; không dùng quá $1.200\text{ mg/ngày}$.
+
+B. Liều thông thường $200\text{ mg/ngày}$ chia $1\text{ lần}$; không dùng quá $400\text{ mg/ngày}$.
+
+C. Liều thông thường $1.600\text{ mg/ngày}$ chia $4\text{ lần}$; không dùng quá $2.400\text{ mg/ngày}$.
+
+D. Liều thông thường $400\text{ mg/ngày}$ chia $2\text{ lần}$; không dùng quá $600\text{ mg/ngày}$.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 25.
+
+
+
+PHẦN IV. VẬN DỤNG CAO (10 CÂU)
+
+
+
+Câu 31. Tình huống học tập: Một người bệnh nam 72 tuổi bị tăng huyết áp, đái tháo đường type 2 và bệnh tim thiếu máu cục bộ, đang điều trị ổn định bằng thuốc ức chế men chuyển (Enalapril). Gần đây người bệnh bị đau khớp gối và tự ý mua Ibuprofen $400\text{ mg} \times 3\text{ lần/ngày}$ để uống. Phối hợp thuốc này gây ra chuỗi hậu quả dược lý bất lợi nào sau đây?
+
+A. Ibuprofen ức chế tổng hợp prostaglandin giãn mạch và bài tiết $Na^{+}$ ở thận làm giảm hiệu quả hạ áp của Enalapril, đồng thời làm tăng nồng độ $K^{+}$ máu dẫn đến nguy cơ loạn nhịp tim.
+
+B. Ibuprofen cảm ứng enzym chuyển angiotensin làm tăng chuyển hóa Enalapril thành chất độc gây hoại tử ống thận cấp và hạ kali máu nặng.
+
+C. Enalapril ức chế enzym COX-1 làm tăng sinh khả dụng của Ibuprofen lên gấp 5 lần dẫn đến xuất huyết não ồ ạt.
+
+D. Ibuprofen cạnh tranh gắn với Enalapril trên thụ thể $AT_{1}$ gây tụt huyết áp tư thế nghiêm trọng và hạ đường huyết kịch phát.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 14.
+
+
+
+Câu 32. Tình huống học tập: Một người bệnh nữ 65 tuổi đang điều trị dự phòng huyết khối bằng Warfarin (thuốc chống đông kháng vitamin K) và điều trị trầm cảm bằng thuốc nhóm SSRI. Người bệnh bị đau vai gáy và được kê thêm Diclofenac đường uống. Phân tích các cơ chế tương tác thuốc xảy ra khi phối hợp này:
+
+A. Diclofenac vừa ức chế kết tập tiểu cầu, vừa ảnh hưởng chuyển hóa và cạnh tranh vị trí gắn protein huyết tương làm tăng nồng độ Warfarin tự do (tăng nguy cơ chảy máu), đồng thời hiệp đồng với SSRI làm tăng mạnh tác dụng phụ trên đường tiêu hóa.
+
+B. Diclofenac làm tăng tổng hợp các yếu tố đông máu ở gan đối kháng với Warfarin, đồng thời ức chế tái hấp thu serotonin gây hội chứng serotonin cấp tính.
+
+C. Warfarin và SSRI làm giảm hấp thu Diclofenac qua đường uống xuống dưới 5% khiến thuốc mất hoàn toàn tác dụng giảm đau kháng viêm.
+
+D. Phối hợp ba thuốc này gây ức chế tủy xương cấp tính do tạo phức hợp không tan lắng đọng tại tế bào gốc tạo máu.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 14.
+
+
+
+Câu 33. Tình huống học tập: Một người bệnh nam 70 tuổi có tiền sử nhồi máu cơ tim (nguy cơ tim mạch cao) VÀ từng nhập viện vì xuất huyết tiêu hóa do loét tá tràng (nguy cơ tiêu hóa cao). Hiện người bệnh đau khớp gối nhiều, không đáp ứng với vật lý trị liệu. Dựa trên lưu đồ xử trí của bài giảng cho trường hợp "Nguy cơ CV và GI đều cao", nhận định nào sau đây là chính xác nhất?
+
+A. Tránh dùng mọi loại NSAID nếu có thể (thay bằng Paracetamol, Opioids ngắn hạn hoặc biện pháp không dùng thuốc); nếu bắt buộc phải dùng thì lựa chọn Naproxen phối hợp với PPI liều cao.
+
+B. Ưu tiên sử dụng Etoricoxib $90\text{ mg/ngày}$ đơn độc vì thuốc ức chế chọn lọc COX-2 nên an toàn tuyệt đối cho cả tim mạch lẫn dạ dày.
+
+C. Sử dụng Piroxicam $20\text{ mg/ngày}$ phối hợp với Aspirin $325\text{ mg/ngày}$ để vừa kháng viêm khớp vừa bảo vệ tim mạch.
+
+D. Sử dụng Diclofenac tiêm bắp $75\text{ mg} \times 2\text{ lần/ngày}$ để tránh thuốc tiếp xúc trực tiếp với niêm mạc dạ dày.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 26.
+
+
+
+Câu 34. Tình huống học tập: Một người bệnh nam 46 tuổi nghiện rượu mạn tính và đang điều trị lao phổi bằng phác đồ có Isoniazid. Người bệnh bị sốt và đau đầu nên tự mua Paracetamol $500\text{ mg}$ uống mỗi 4 giờ (tổng liều $3,5\text{ g/ngày}$ trong 4 ngày liên tiếp). Mặc dù liều dùng vẫn dưới ngưỡng $4\text{ g/ngày}$, vì sao người bệnh này vẫn có nguy cơ cao bị hoại tử tế bào gan?
+
+A. Uống rượu nhiều dài ngày và dùng Isoniazid làm tăng hoạt tính chuyển hóa qua CYP450 tạo nhiều chất độc NAPQI, đồng thời làm cạn kiệt dự trữ glutathion của gan nên độc tính gan xảy ra ngay ở liều điều trị.
+
+B. Rượu và Isoniazid ức chế quá trình liên hợp sulfat tại thận làm Paracetamol tích tụ trong máu gây Met-Hb và suy gan cấp.
+
+C. Isoniazid chuyển hóa Paracetamol thành p-aminophenol gây tắc mật trong gan và xơ gan ứ mật tiên phát.
+
+D. Rượu làm tăng hấp thu Paracetamol tại dạ dày lên gấp 10 lần khiến nồng độ đỉnh $C_{max}$ vượt ngưỡng gây độc thần kinh trung ương.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 23, 24.
+
+
+
+Câu 35. Tình huống học tập: Một người bệnh bị rối loạn lưỡng cực đang điều trị duy trì bằng Lithium và một người bệnh viêm khớp dạng thấp đang điều trị bằng Methotrexat liều thấp hàng tuần. Điểm chung về cơ chế tương tác khi sử dụng đồng thời các thuốc NSAID ở hai người bệnh này là gì?
+
+A. NSAID làm tăng độc tính của cả hai thuốc (giảm bài tiết Lithium qua thận gây tích lũy thuốc; cạnh tranh vị trí gắn trên protein huyết tương với Methotrexat làm tăng nồng độ thuốc tự do).
+
+B. NSAID cảm ứng enzym gan làm tăng thải trừ cả Lithium và Methotrexat qua mật dẫn đến mất tác dụng điều trị bệnh nền.
+
+C. Lithium và Methotrexat ức chế không thuận nghịch enzym COX-2 làm tăng nguy cơ nhồi máu cơ tim khi dùng kèm NSAID.
+
+D. NSAID tạo phức hợp không tan với Lithium và Methotrexat trong lòng ruột non làm ngăn cản hấp thu cả ba thuốc.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 14.
+
+
+
+Câu 36. Tình huống học tập: Một người bệnh đang điều trị nhiễm nấm bằng Ketoconazol đường uống (chất ức chế mạnh CYP450), đồng thời uống một thuốc kháng histamin $H_{1}$ thế hệ 2 cũ là Terfenadin để trị nổi mày đay. Sau 3 ngày, người bệnh xuất hiện cơn ngất và trên điện tâm đồ ghi nhận khoảng QT kéo dài kèm xoắn đỉnh. Cơ chế nào giải thích biến cố này theo bài giảng?
+
+A. Ketoconazol ức chế enzym CYP450 làm ngăn cản chuyển hóa Terfenadin tại gan, dẫn đến tích tụ nồng độ Terfenadin nguyên dạng gây độc tính trên tim và kéo dài khoảng QT.
+
+B. Terfenadin ức chế bơm P-glycoprotein làm Ketoconazol thấm ồ ạt vào cơ tim gây block nhĩ thất hoàn toàn.
+
+C. Ketoconazol kích thích giải phóng histamin từ dưỡng bào tim tác động lên thụ thể $H_{2}$ gây nhịp nhanh thất.
+
+D. Terfenadin làm tăng hấp thu Ketoconazol qua đường tiêu hóa lên gấp 20 lần gây ngộ độc gan cấp tính.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 34, 36.
+
+
+
+Câu 37. Tình huống học tập: Phân tích lập luận kê đơn sau đây: "Người bệnh nam 55 tuổi có tiền sử hen phế quản, gần đây được chẩn đoán tăng huyết áp và đang uống Enalapril. Người bệnh bị đau răng nên bác sĩ kê Aspirin $500\text{ mg} \times 3\text{ lần/ngày}$ để giảm đau". Phát hiện hai nguy cơ bất lợi nghiêm trọng nhất trong phương án điều trị này dựa trên kiến thức bài giảng:
+
+A. Aspirin ức chế COX làm chuyển dịch chuyển hóa acid arachidonic sang con đường lipoxygenase tăng tạo leucotrien gây co thắt phế quản nghiêm trọng (cơn hen giả); đồng thời làm giảm hiệu quả hạ áp của Enalapril và tăng kali máu.
+
+B. Aspirin kích thích thụ thể $H_{1}$ ở phế quản gây phù nề niêm mạc đường thở; đồng thời ức chế hấp thu Enalapril tại dạ dày.
+
+C. Aspirin gây hạ kali máu cấp tính dẫn đến liệt cơ hô hấp; đồng thời kích thích trung tâm vận mạch gây cơn tăng huyết áp ác tính.
+
+D. Aspirin tác động lên thụ thể $EP_{3}$ làm giãn cơ trơn phế quản quá mức; đồng thời gây tụt huyết áp không hồi phục khi phối hợp Enalapril.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 9, 13, 14.
+
+
+
+Câu 38. Tình huống học tập: Một người bệnh nữ 40 tuổi có triệu chứng viêm da tiếp xúc dị ứng tại bàn tay sau khi tiếp xúc với hóa chất tẩy rửa (mảng hồng ban, mụn nước, ngứa nhiều xuất hiện sau khi tiếp xúc 3 ngày). Dựa trên bảng phân loại phản ứng dị ứng trong bài giảng, phản ứng này thuộc typ mấy, qua trung gian tế bào nào và vai trò của thuốc kháng histamin $H_{1}$ trong trường hợp này như thế nào?
+
+A. Quá mẫn typ IV (khởi phát vài ngày – tuần), qua trung gian tế bào Lympho T; thuốc kháng histamin $H_{1}$ chỉ giúp giảm triệu chứng ngứa hỗ trợ chứ không giải quyết được cơ chế bệnh sinh chính qua tế bào T.
+
+B. Quá mẫn typ I (khởi phát 1 – 6 giờ), qua trung gian kháng thể IgE và tế bào mast; thuốc kháng histamin $H_{1}$ điều trị triệt để nguyên nhân.
+
+C. Quá mẫn typ II (khởi phát 5 – 15 ngày), qua trung gian kháng thể IgG và bổ thể gây ly giải tế bào hồng cầu.
+
+D. Quá mẫn typ III (khởi phát 7 – 21 ngày), qua trung gian phức hợp miễn dịch lưu hành gây bệnh huyết thanh.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 28, 35.
+
+
+
+Câu 39. Tình huống học tập: Một người bệnh nam 25 tuổi nhập viện vì sốt cao, phát ban dạng sần lan tỏa, tổn thương loét niêm mạc miệng – mắt (nghi ngờ hội chứng Stevens-Johnson) sau khi dùng một thuốc cảm cúm không rõ loại. Trong các thuốc giảm đau – hạ sốt – kháng viêm được học trong bài giảng, hoạt chất nào có ghi nhận ADR gây ban đỏ/mày đay nặng kèm sốt do thuốc và thương tổn niêm mạc, đồng thời cần lưu ý phân biệt với các thuốc NSAID khác?
+
+A. Paracetamol.
+
+B. Floctafenin.
+
+C. Diflunisal.
+
+D. Acid salicylic dùng ngoài.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 24.
+
+
+
+Câu 40. Tình huống học tập: Một người bệnh nữ 35 tuổi đang dùng thuốc ngủ nhóm benzodiazepin vào buổi tối để điều trị mất ngủ. Ban ngày người bệnh bị dị ứng nổi mày đay và tự ý uống thêm Clorpheniramin $4\text{ mg} \times 3\text{ lần/ngày}$ rồi điều khiển xe máy đi làm. Phân tích hai nguy cơ an toàn thuốc lớn nhất trong tình huống này:
+
+A. Clorpheniramin (thế hệ 1) qua hàng rào máu não gây buồn ngủ và hiệp đồng làm tăng tác động ức chế thần kinh trung ương của thuốc ngủ, gây nguy hiểm nghiêm trọng khi điều khiển phương tiện giao thông.
+
+B. Clorpheniramin cảm ứng enzym CYP3A4 làm tăng nồng độ thuốc ngủ trong máu lên gấp 10 lần gây suy hô hấp cấp và tử vong tức thì.
+
+C. Clorpheniramin đối kháng cạnh tranh với thuốc ngủ tại thụ thể GABA gây co giật toàn thân và kích động thần kinh trung ương dữ dội.
+
+D. Clorpheniramin gây kéo dài khoảng QT nghiêm trọng khi phối hợp với thuốc ngủ dẫn đến ngừng tim đột ngột khi đang lái xe.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 32, 36, 40.
+
+
+
+======================================================================
+
+ĐÁP ÁN VÀ GIẢI THÍCH CHI TIẾT
+
+======================================================================
+
+
+
+Câu 1: C
+
+Giải thích: Theo sơ đồ chuyển hóa acid arachidonic (Trang 4 và Trang 9), enzym cyclooxygenase (COX) xúc tác tạo prostaglandin và thromboxan $A_{2}$, còn enzym lipoxygenase (LOX) xúc tác tạo các leucotrien ($LTA_{4}, LTC_{4}, LTD_{4}$) gây tăng cường quá trình viêm, tăng tính thấm thành mạch và co thắt cơ trơn phế quản.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 4, 9.
+
+
+
+Câu 2: A
+
+Giải thích: Trong cơ chế hiện tượng sốt (Trang 6), các chất gây sốt nội sinh (IL-1$\beta$, IL-6, TNF-$\alpha$, Interferon) kích thích tăng tổng hợp Prostaglandin $E_{2}$ ($PGE_{2}$) thông qua enzym COX-2 tại vùng dưới đồi trước, làm thay đổi điểm điều nhiệt (set point) gây tăng sinh nhiệt và sốt.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 6.
+
+
+
+Câu 3: C
+
+Giải thích: Theo phân nhóm thuốc NSAID (Trang 9 và Trang 22), Celecoxib và Etoricoxib thuộc nhóm thuốc ức chế chọn lọc COX-2. Ibuprofen, Piroxicam và Indomethacin thuộc nhóm ức chế không chọn lọc.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 9, 22.
+
+
+
+Câu 4: C
+
+Giải thích: Theo tiêu đề và nội dung Trang 21, Piroxicam và Meloxicam thuộc nhóm dẫn chất acid enolic (Oxicam), có ưu điểm là thời gian bán thải ($T_{1/2}$) dài nên có thể sử dụng 1 lần duy nhất trong ngày.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 21.
+
+
+
+Câu 5: B
+
+Giải thích: Phần lớn Paracetamol chuyển hóa ở gan dưới dạng liên hợp glucuronic hoặc sulfat không độc; một phần nhỏ (2 – 3%) được N-hydroxyl hóa bởi cytochrom P450 thành N-acetyl-p-benzoquinoneimin (NAPQI) là chất độc với gan gây hoại tử tế bào gan khi dùng liều cao.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 23, 24.
+
+
+
+Câu 6: B
+
+Giải thích: Theo Trang 25, Floctafenin là thuốc giảm đau thuần túy: chỉ có tác dụng giảm đau mà không gây hạ sốt, không kháng viêm; ưu điểm là tác động nhanh mạnh, không kích ứng dạ dày, không làm suy hô hấp và không gây quen thuốc.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 25.
+
+
+
+Câu 7: C
+
+Giải thích: Theo bảng phân loại phản ứng dị ứng (Trang 28), dị ứng typ I có đáp ứng miễn dịch qua kháng thể IgE, tế bào mast và basophil; phức hợp kháng nguyên – IgE gắn lên tế bào mast/basophil gây phóng thích histamin, leucotrien dẫn đến sốc phản vệ, phù mạch, nổi mày đay, co thắt phế quản.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 28.
+
+
+
+Câu 8: A
+
+Giải thích: Theo sơ đồ sinh tổng hợp histamin (Trang 29), phân tử Histidine bị khử nhóm carboxyl ($CO_{2}$) nhờ enzym Histidine decarboxylase để tạo thành Histamine.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 29.
+
+
+
+Câu 9: C
+
+Giải thích: Theo sơ đồ phân bố và chức năng các thụ thể histamin (Trang 30), thụ thể $H_{3}$ có vai trò điều hòa tổng hợp và phóng thích histamin qua cơ chế điều hòa ngược (feedback). Thụ thể $H_{1}$ liên quan phản ứng dị ứng và kích thích TKTW, $H_{2}$ liên quan tiết HCl ở dạ dày, $H_{4}$ liên quan phản ứng phản vệ.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 30.
+
+
+
+Câu 10: D
+
+Giải thích: Theo bảng phân loại các thế hệ thuốc kháng histamin $H_{1}$ (Trang 32 và Trang 39), thế hệ 3 gồm Desloratadin, Levocetirizin và Fexofenadin. Clorpheniramin và Promethazin thuộc thế hệ 1; Loratadin thuộc thế hệ 2.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 32, 39.
+
+
+
+Câu 11: A
+
+Giải thích: Enzym COX-1 là enzym cấu trúc có mặt ở hầu hết tế bào bình thường, tổng hợp PG bảo vệ niêm mạc dạ dày và tạo $TxA_{2}$ ở tiểu cầu giúp kết tập tiểu cầu. Do đó, khi ức chế COX-1 sẽ gây loét dạ dày, xuất huyết và tăng thời gian chảy máu (Trang 8).
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 8, 13.
+
+
+
+Câu 12: A
+
+Giải thích: Theo Trang 9, tỷ lệ $IC_{50}$ (COX-1 / COX-2) gần bằng 1 thể hiện tính ức chế không chọn lọc; tỷ lệ $> 1$ thể hiện tính chọn lọc trên COX-2 tăng dần (tỷ lệ càng lớn, tính chọn lọc trên COX-2 càng cao).
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 9, 10.
+
+
+
+Câu 13: B
+
+Giải thích: Theo Trang 8 và 9, COX-2 xúc tác tạo prostacyclin ($PGI_{2}$) có tác dụng giãn mạch và ức chế kết tập tiểu cầu, còn COX-1 ở tiểu cầu tạo $TxA_{2}$ kích thích kết tập tiểu cầu. Khi ức chế chọn lọc COX-2 sẽ làm giảm $PGI_{2}$ chống huyết khối mà không ức chế $TxA_{2}$ gây đông máu, dẫn đến mất cân bằng và tăng nguy cơ huyết khối tim mạch.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 8, 9, 22.
+
+
+
+Câu 14: A
+
+Giải thích: Aspirin ức chế không chọn lọc và không thuận nghịch enzym COX, ngăn tổng hợp $TxA_{2}$, giảm hoạt hóa và chống kết tập tiểu cầu suốt đời sống của tiểu cầu (8 – 10 ngày). Chỉ có aspirin mới có tác dụng này, còn dạng biến đổi salicylat thì không (Trang 16).
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 12, 16.
+
+
+
+Câu 15: A
+
+Giải thích: Theo Trang 23, cơ chế của Paracetamol là ức chế enzym COX trung ương mạnh hơn ngoại biên, tác động lên vùng dưới đồi gây hạ nhiệt và giảm đau, nên không có tác dụng kháng viêm đáng kể tại các mô viêm ngoại biên.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 23.
+
+
+
+Câu 16: B
+
+Giải thích: Khi quá liều Paracetamol, lượng NAPQI sinh ra quá nhiều làm cạn kiệt glutathion ở gan dẫn đến hoại tử tế bào gan. Acetylcystein (đường uống hoặc tiêm tĩnh mạch) là thuốc giải độc đặc hiệu giúp bổ sung nguồn cung cấp glutathion để giải độc NAPQI (Trang 24).
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 23, 24.
+
+
+
+Câu 17: A
+
+Giải thích: Theo sơ đồ cơ chế tác động (Trang 33), thuốc kháng histamin $H_{1}$ là chất đối kháng cạnh tranh thuận nghịch (đồng thời là chất đối kháng ngược), tranh chấp vị trí gắn với histamin tại thụ thể $H_{1}$ và ổn định cấu hình thụ thể ở trạng thái không hoạt động, không kích hoạt truyền tín hiệu nội bào.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 33.
+
+
+
+Câu 18: B
+
+Giải thích: Về dược động học (Trang 34), các thuốc kháng histamin $H_{1}$ thế hệ 1 có tính thân dầu nên đi qua hàng rào máu não nhanh chóng gây ức chế TKTW và buồn ngủ; ngược lại các thuốc thế hệ 2 và thế hệ 3 bị bơm tống thuốc P-glycoprotein đẩy ngược ra ngoài khỏi hàng rào máu não nên không gây buồn ngủ.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 32, 34.
+
+
+
+Câu 19: A
+
+Giải thích: Các thuốc kháng histamin $H_{1}$ thế hệ 1 ngoài ức chế thụ thể $H_{1}$ còn có tác động kháng cholinergic (Trang 32, 35), gây bí tiểu và tăng nhãn áp nên chống chỉ định tương đối trên các đối tượng này (Trang 36).
+
+Nguồn: Thuốc kháng histamin H1 – Trang 32, 35, 36.
+
+
+
+Câu 20: C
+
+Giải thích: Theo mục Tương tác thuốc (Trang 36), ngoại trừ trường hợp terfenadin và astemizol (các thuốc thế hệ 2 cũ) tương tác với các thuốc ức chế CYP450 gây kéo dài khoảng QT, hầu hết các thuốc thế hệ 2 hiện nay KHÔNG gây tương tác thuốc dạng này. Các nhận định A, B, D đều đúng theo tài liệu.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 18, 21, 25; Thuốc kháng histamin H1 – Trang 36.
+
+
+
+Câu 21: A
+
+Giải thích: Theo sơ đồ kết luận lựa chọn NSAID (Trang 26), đối với người bệnh có nguy cơ tiêu hóa cao (GI risk như tiền sử loét, $> 65$ tuổi, dùng corticoid/chống đông), lựa chọn phù hợp là Celecoxib/Etoricoxib HOẶC dùng NSAID cổ điển phối hợp với PPI.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 26.
+
+
+
+Câu 22: A
+
+Giải thích: Theo sơ đồ kết luận lựa chọn NSAID (Trang 26), đối với người bệnh có nguy cơ tim mạch cao (CV risk như tiền sử nhồi máu cơ tim, xơ vữa, đặt stent), lựa chọn ưu tiên là Naproxen và phải tránh dùng nhóm Coxibs (Celecoxib, Etoricoxib) cũng như Diclofenac.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 26.
+
+
+
+Câu 23: C
+
+Giải thích: Theo phần chỉ định và liều dùng của Etoricoxib (Trang 22), trong điều trị cơn gout cấp và đau bụng kinh nguyên phát, liều dùng là $120\text{ mg/lần/ngày}$, chỉ dùng khi có triệu chứng cấp tính và tối đa 8 ngày.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 22.
+
+
+
+Câu 24: B
+
+Giải thích: Liều Paracetamol ở trẻ em được nêu trong bài giảng (Trang 24) là $10 - 15\text{ mg/kg/lần}$ (tối đa 5 lần/ngày). Với trẻ cân nặng 16 kg: $10 \times 16 = 160\text{ mg}$ và $15 \times 16 = 240\text{ mg}$, do đó khoảng liều phù hợp là $160 - 240\text{ mg/lần}$.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 24.
+
+
+
+Câu 25: A
+
+Giải thích: Theo mục tương tác thuốc của Naproxen (Trang 20), Naproxen làm giảm tác dụng tránh thai của dụng cụ tránh thai đặt trong tử cung.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 20.
+
+
+
+Câu 26: A
+
+Giải thích: Theo phần chỉ định của nhóm NSAID (Trang 12, 17, 19), Indomethacin (tiêm tĩnh mạch $0,1 - 0,25\text{ mg/kg}$) và Ibuprofen (IV) được chỉ định để điều trị đóng ống động mạch (còn ống động mạch) ở trẻ sơ sinh, sinh non.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 12, 17, 19.
+
+
+
+Câu 27: A
+
+Giải thích: Người làm nghề lái xe cần sự tỉnh táo tuyệt đối, do đó phải tránh dùng thuốc kháng histamin $H_{1}$ thế hệ 1 gây buồn ngủ (Clorpheniramin, Promethazin, Diphenhydramin, Doxylamin) và ưu tiên lựa chọn thuốc thế hệ 2 hoặc thế hệ 3 (như Loratadin $10\text{ mg} \times 1\text{ lần/ngày}$ hoặc Fexofenadin $60\text{ mg} \times 2\text{ lần/ngày}$) không qua hàng rào máu não, không gây buồn ngủ (Trang 32, 36, 38, 39, 40).
+
+Nguồn: Thuốc kháng histamin H1 – Trang 32, 38, 39, 40.
+
+
+
+Câu 28: A
+
+Giải thích: Theo bảng phân loại và chỉ định (Trang 32, 35, 37), Doxylamin thuộc nhóm kháng histamin $H_{1}$ thế hệ 1, đi qua được hàng rào máu não, ức chế thần kinh trung ương và có tác động kháng cholinergic nên có chỉ định chống nôn (bao gồm nôn khi có thai, thường phối hợp với pyridoxin).
+
+Nguồn: Thuốc kháng histamin H1 – Trang 32, 35, 37.
+
+
+
+Câu 29: A
+
+Giải thích: Theo bảng liều dùng thuốc kháng histamin $H_{1}$ thế hệ 2 (Trang 38), Loratadin cho trẻ $\ge 6$ tuổi có liều là $10\text{ mg} \times 1\text{ lần/ngày}$. Desloratadin và Bilastin chỉ định cho trẻ $\ge 12$ tuổi với liều $5\text{ mg}$ và $10\text{ mg}$ (Trang 38, 39); Clorpheniramin trẻ em chỉ dùng $1/4 - 1/2$ liều người lớn (Trang 37).
+
+Nguồn: Thuốc kháng histamin H1 – Trang 37, 38, 39.
+
+
+
+Câu 30: A
+
+Giải thích: Theo Trang 25, liều thông thường của Floctafenin đối với đau cấp tính là $800\text{ mg/ngày}$, chia $3 - 4\text{ lần}$ ($400 - 600\text{ mg/ngày}$ chia $2 - 3\text{ lần}$ đối với đau mạn tính) và không dùng quá $1.200\text{ mg/ngày}$.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 25.
+
+
+
+Câu 31: A
+
+Giải thích: Theo mục Tương tác thuốc với thuốc ức chế men chuyển (ACEI) (Trang 14), NSAID ngăn quá trình tổng hợp prostaglandin có vai trò giãn mạch và bài tiết $Na^{+}$ nên làm giảm hiệu quả hạ huyết áp của ACEI; đồng thời dùng đồng thời gây tăng $K^{+}$ máu dẫn đến loạn nhịp tim, đặc biệt ở người cao tuổi, tăng huyết áp, đái tháo đường và bệnh tim thiếu máu cục bộ.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 14.
+
+
+
+Câu 32: A
+
+Giải thích: Theo mục Tương tác thuốc (Trang 14), NSAID vừa ức chế hoạt hóa tiểu cầu, vừa ảnh hưởng đến chuyển hóa và cạnh tranh vị trí gắn trên protein huyết tương với Warfarin làm tăng nồng độ Warfarin tự do dẫn đến tăng nguy cơ chảy máu; đồng thời khi kết hợp NSAID với SSRI (hoặc Corticosteroid) sẽ làm tăng ADR trên đường tiêu hóa.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 14.
+
+
+
+Câu 33: A
+
+Giải thích: Theo lưu đồ ở trang kết luận (Trang 26), trong trường hợp người bệnh có cả nguy cơ tim mạch (CV) và nguy cơ tiêu hóa (GI) đều cao, nguyên tắc là tránh dùng mọi loại NSAID nếu có thể (thay thế bằng Paracetamol, Opioids ngắn hạn hoặc biện pháp không dùng thuốc); nếu bắt buộc phải dùng thì chọn Naproxen phối hợp với PPI liều cao.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 26.
+
+
+
+Câu 34: A
+
+Giải thích: Theo mục Tương tác thuốc và ADR của Paracetamol (Trang 23, 24), uống rượu quá nhiều dài ngày hoặc dùng đồng thời Isoniazid, các thuốc kháng lao làm tăng nguy cơ gây độc cho gan do tăng tạo chất chuyển hóa độc NAPQI qua cytochrom P450 và làm suy giảm khả năng giải độc của gan.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 23, 24.
+
+
+
+Câu 35: A
+
+Giải thích: Theo mục Tương tác thuốc của nhóm NSAID (Trang 14), NSAID làm giảm bài tiết Lithium qua thận dẫn đến độc tính do tăng tích lũy thuốc; đồng thời NSAID cạnh tranh vị trí gắn trên protein huyết tương với Methotrexat (cũng như Sulfonylurea, Warfarin) làm tăng nồng độ dạng tự do gây độc tính nếu không điều chỉnh liều.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 14.
+
+
+
+Câu 36: A
+
+Giải thích: Theo phần Dược động học và Tương tác thuốc (Trang 34, 36), thuốc kháng histamin $H_{1}$ chuyển hóa phần lớn qua hệ enzym CYP450 ở gan; riêng hai thuốc thế hệ 2 cũ là terfenadin và astemizol khi dùng chung với các thuốc ức chế CYP450 (như ketoconazol, erythromycin) sẽ bị tích tụ nồng độ gây kéo dài khoảng QT và loạn nhịp xoắn đỉnh.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 34, 36.
+
+
+
+Câu 37: A
+
+Giải thích: Theo Trang 9, 13 và 14: Thứ nhất, ở người có tiền sử hen phế quản, Aspirin ức chế COX làm chuyển hướng chuyển hóa acid arachidonic sang con đường lipoxygenase tạo nhiều leucotrien ($LTC_{4}, LTD_{4}$) gây co thắt phế quản nghiêm trọng (cơn hen giả). Thứ hai, Aspirin (NSAID) làm giảm tác dụng hạ áp của Enalapril (ACEI) và gây tăng kali máu.
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 9, 13, 14.
+
+
+
+Câu 38: A
+
+Giải thích: Theo bảng phân loại phản ứng dị ứng (Trang 28), viêm da tiếp xúc/eczema khởi phát muộn sau vài ngày – tuần thuộc phản ứng quá mẫn typ IV qua trung gian tế bào Lympho T (không phải typ I qua IgE và histamin). Do đó thuốc kháng histamin $H_{1}$ chỉ có vai trò hỗ trợ giảm triệu chứng ngứa (Trang 35) chứ không ức chế được đáp ứng miễn dịch qua trung gian tế bào T.
+
+Nguồn: Thuốc kháng histamin H1 – Trang 28, 35.
+
+
+
+Câu 39: A
+
+Giải thích: Trong phần ADR của Paracetamol (Trang 24) có nêu rõ: Paracetamol có thể gây ban đỏ/mày đay, đôi khi nặng hơn và có thể kèm theo sốt do thuốc và thương tổn niêm mạc (các phản ứng da nghiêm trọng như hội chứng Stevens-Johnson).
+
+Nguồn: Thuốc giảm đau – hạ sốt – kháng viêm – Trang 24.
+
+
+
+Câu 40: A
+
+Giải thích: Clorpheniramin là thuốc kháng histamin $H_{1}$ thế hệ 1 đi qua được hàng rào máu não gây buồn ngủ, đồng thời làm tăng tác động ức chế thần kinh trung ương của các thuốc ngủ, thuốc mê, thuốc chống trầm cảm (Trang 32, 36). Do đó bài giảng nhấn mạnh thận trọng/tránh lái xe hoặc vận hành máy móc khi dùng kháng $H_{1}$ thế hệ 1 (Trang 36, 40).
+
+Nguồn: Thuốc kháng histamin H1 – Trang 32, 36, 40.
+
+
+
+======================================================================
+
+BẢNG ĐÁP ÁN TỔNG HỢP (40 CÂU)
+
+======================================================================
+
+Câu 01: C
+
+Câu 02: A
+
+Câu 03: C
+
+Câu 04: C
+
+Câu 05: B
+
+Câu 06: B
+
+Câu 07: C
+
+Câu 08: A
+
+Câu 09: C
+
+Câu 10: D
+
+Câu 11: A
+
+Câu 12: A
+
+Câu 13: B
+
+Câu 14: A
+
+Câu 15: A
+
+Câu 16: B
+
+Câu 17: A
+
+Câu 18: B
+
+Câu 19: A
+
+Câu 20: C
+
+Câu 21: A
+
+Câu 22: A
+
+Câu 23: C
+
+Câu 24: B
+
+Câu 25: A
+
+Câu 26: A
+
+Câu 27: A
+
+Câu 28: A
+
+Câu 29: A
+
+Câu 30: A
+
+Câu 31: A
+
+Câu 32: A
+
+Câu 33: A
+
+Câu 34: A
+
+Câu 35: A
+
+Câu 36: A
+
+Câu 37: A
+
+Câu 38: A
+
+Câu 39: A
+
+Câu 40: A
+
+
+
+
+
+Nguồn tài liệu: [BUỔI 5] bài. Thuốc điều trị nhiễm khuẩn.pdf
+Tổng số câu: 50 câu.
+Hình thức: Trắc nghiệm 4 lựa chọn A, B, C, D.
+
+PHẦN I. NHẬN BIẾT (15 CÂU)
+
+Câu 1. Khái niệm "độc tính chọn lọc" của kháng sinh dùng để phân biệt kháng sinh với nhóm chất nào sau đây?
+A. Thuốc kháng viêm (NSAIDs)
+B. Chất sát khuẩn (antiseptic)
+C. Thuốc hạ sốt giảm đau
+D. Vitamin và khoáng chất
+Nguồn: Đại cương kháng sinh
+
+Câu 2. Kháng sinh nào sau đây có nguồn gốc từ vi nấm Micromonospora (thường có đuôi -micin)?
+A. Streptomycin
+B. Erythromycin
+C. Gentamicin
+D. Vancomycin
+Nguồn: Đại cương kháng sinh
+
+Câu 3. Tác động hậu kháng sinh (PAE - Post Antibiotic Effect) được hiểu là:
+A. Vi khuẩn bị tiêu diệt hoàn toàn ngay khi vừa tiếp xúc với nồng độ thuốc tối thiểu
+B. Sự ức chế tiếp tục sự phát triển của vi khuẩn ngay cả sau khi nồng độ kháng sinh đã giảm xuống dưới mức MIC
+C. Vi khuẩn phát triển nhanh hơn sau khi ngưng dùng thuốc đột ngột
+D. Tác dụng phụ xuất hiện muộn sau khi kết thúc liệu trình điều trị
+Nguồn: Đại cương kháng sinh
+
+Câu 4. Nguyên tắc phối hợp kháng sinh nào sau đây là ĐÚNG?
+A. Phối hợp 2 kháng sinh cùng một nhóm để tăng nồng độ thuốc tại ổ viêm
+B. Phối hợp 1 kháng sinh kìm khuẩn với 1 kháng sinh diệt khuẩn ở giai đoạn phát triển của vi khuẩn
+C. Phối hợp 2 kháng sinh có cùng cơ chế tác dụng và gây độc trên cùng một cơ quan
+D. Phối hợp 2 kháng sinh cùng kiểu tác dụng (cùng kìm khuẩn hoặc cùng diệt khuẩn)
+Nguồn: Nguyên tắc sử dụng và phối hợp kháng sinh
+
+Câu 5. Cặp phối hợp kháng sinh nào sau đây mang lại tác dụng hiệp lực (tăng cường hiệu quả)?
+A. Penicillin G + Tetracyclin
+B. Aminoglycosid + Chloramphenicol
+C. $\beta$-lactam + Aminoglycosid
+D. Quinolon + Chloramphenicol
+Nguồn: Nguyên tắc phối hợp kháng sinh
+
+Câu 6. Cơ chế tác dụng của nhóm Sulfamid là gì?
+A. Ức chế enzym dihydrofolate reductase
+B. Ức chế cạnh tranh với PABA tại enzym dihydropteroate synthetase
+C. Ức chế tiểu đơn vị $30\text{S}$ của ribosom vi khuẩn
+D. Phá hủy màng tế bào giàu phosphatidyl ethanolamin
+Nguồn: Kháng sinh nhóm Sulfamid
+
+Câu 7. Trong chế phẩm phối hợp Bactrim (Co-trimoxazol), tỷ lệ phối hợp giữa Sulfamethoxazol và Trimethoprim là bao nhiêu?
+A. $1 : 1$
+B. $2 : 1$
+C. $5 : 1$
+D. $10 : 1$
+Nguồn: Kháng sinh nhóm Sulfamid & Trimethoprim
+
+Câu 8. Nhóm kháng sinh Sulfamid tác động "chậm" (như sulfamethoxypyridazin) thường gây nhiều tai biến hơn các loại khác là do:
+A. Hấp thu rất kém qua đường tiêu hóa nên gây loét ruột nặng
+B. Bị chuyển hóa hoàn toàn thành dạng acetyl hóa gây độc tế bào gan
+C. Gắn kết mạnh với protein huyết tương ($>85\%$), đào thải rất chậm và tái hấp thu qua ống thận ở dạng tự do
+D. Không thể thải trừ qua thận mà tích lũy hoàn toàn ở hệ thần kinh trung ương
+Nguồn: Kháng sinh nhóm Sulfamid
+
+Câu 9. Cơ chế tác dụng chính của nhóm kháng sinh $\beta$-lactam là:
+A. Gắn vào tiểu đơn vị $50\text{S}$, ngăn cản chuyển vị tRNA
+B. Ức chế enzym DNA gyrase làm bung chuỗi xoắn DNA
+C. Gắn vào PBP (penicillin-binding protein), ức chế enzym transpeptidase ngăn tổng hợp peptidoglycan và hoạt hóa men tự tiêu
+D. Ức chế cạnh tranh quá trình tổng hợp acid folic của vi khuẩn
+Nguồn: Kháng sinh nhóm Beta-lactam
+
+Câu 10. Kháng sinh nào sau đây thuộc phân nhóm Penicillin kháng tụ cầu (bền với penicillinase)?
+A. Amoxicillin
+B. Piperacillin
+C. Oxacillin
+D. Penicillin V
+Nguồn: Kháng sinh nhóm Penicillin
+
+Câu 11. Khi màng não bị viêm, nồng độ Penicillin G trong dịch não tủy đạt khoảng bao nhiêu so với nồng độ trong huyết tương?
+A. Bằng $1/2$ huyết tương
+B. Bằng $1/10$ huyết tương
+C. Tương đương nồng độ trong huyết tương
+D. Gấp $5$ lần nồng độ trong huyết tương
+Nguồn: Kháng sinh nhóm Penicillin
+
+Câu 12. Thuốc nào sau đây có thể phối hợp với Penicillin để ức chế bài xuất ở ống thận, giúp kéo dài thời gian tác dụng của Penicillin?
+A. Probenecid
+B. Paracetamol
+C. Acid clavulanic
+D. Cilastatin
+Nguồn: Kháng sinh nhóm Penicillin
+
+Câu 13. Kháng sinh Cephalosporin thế hệ 2 nào sau đây có hoạt tính tốt trên vi khuẩn kỵ khí Bacteroides fragilis, thường dùng trong viêm màng bụng?
+A. Cefazolin
+B. Cefuroxim
+C. Cefoxitin
+D. Cefepim
+Nguồn: Kháng sinh nhóm Cephalosporin
+
+Câu 14. Trong các Cephalosporin thế hệ 3 dưới đây, thuốc nào có hoạt tính mạnh trên trực khuẩn mủ xanh (Pseudomonas aeruginosa)?
+A. Ceftriaxon
+B. Cefotaxim
+C. Cefixim
+D. Ceftazidim
+Nguồn: Kháng sinh nhóm Cephalosporin
+
+Câu 15. Tại sao Imipenem luôn phải phối hợp với Cilastatin khi sử dụng trên lâm sàng?
+A. Để mở rộng phổ kháng khuẩn sang tụ cầu vàng kháng methicillin (MRSA)
+B. Để ngăn cản Imipenem bị phân hủy bởi enzym dihydropeptidase-1 (DHP-1) tại ống thận
+C. Để giảm nguy cơ gây co giật ở bệnh nhân suy thận
+D. Để tăng khả năng hấp thu của thuốc qua đường uống
+Nguồn: Kháng sinh nhóm Carbapenem
+
+PHẦN II. THÔNG HIỂU (15 CÂU)
+
+Câu 16. Đặc điểm nổi bật của Aztreonam (nhóm Monobactam) là gì?
+A. Phổ rất rộng trên cả vi khuẩn Gram dương, Gram âm và vi khuẩn kỵ khí
+B. Chỉ tác dụng trên vi khuẩn Gram âm hiếu khí và có thể dùng cho bệnh nhân dị ứng với Penicillin
+C. Chỉ tác dụng trên vi khuẩn Gram dương và cầu khuẩn kỵ khí
+D. Bị đề kháng chéo hoàn toàn với các thuốc nhóm Cephalosporin
+Nguồn: Kháng sinh nhóm Monobactam
+
+Câu 17. Chất nào sau đây là chất ức chế $\beta$-lactamase (suicide inhibitor), thường được phối hợp với Piperacillin?
+A. Sulbactam
+B. Acid clavulanic
+C. Tazobactam
+D. Cilastatin
+Nguồn: Các chất ức chế Beta-lactamase
+
+Câu 18. Tại sao nhóm kháng sinh Aminoglycosid hoàn toàn không có tác dụng trên vi khuẩn kỵ khí?
+A. Do vi khuẩn kỵ khí không có tiểu đơn vị ribosom $30\text{S}$
+B. Do vi khuẩn kỵ khí tiết ra enzym $\beta$-lactamase phá hủy thuốc ngay lập tức
+C. Do quá trình vận chuyển thuốc qua màng tế bào vi khuẩn phụ thuộc vào oxy
+D. Do thuốc bị bất hoạt trong môi trường có nhiều khí $\text{CO}_2$
+Nguồn: Kháng sinh nhóm Aminoglycosid
+
+Câu 19. Độc tính đặc trưng và nghiêm trọng nhất của nhóm Aminoglycosid là:
+A. Độc trên tai (giảm thính lực, điếc, rối loạn tiền đình) và độc trên thận
+B. Hội chứng "xám" ở trẻ sơ sinh và suy tủy không hồi phục
+C. Viêm đứt gân Achilles và kéo dài khoảng QT
+D. Vàng răng vĩnh viễn và ức chế phát triển xương ở trẻ nhỏ
+Nguồn: Kháng sinh nhóm Aminoglycosid
+
+Câu 20. Chỉ định ưu tiên hàng đầu hiện nay của Vancomycin đường uống là gì?
+A. Viêm màng não do Staphylococcus aureus kháng methicillin (MRSA)
+B. Viêm ruột màng giả do Clostridium difficile không đáp ứng hoặc đề kháng metronidazol
+C. Nhiễm khuẩn huyết nặng do trực khuẩn mủ xanh
+D. Dự phòng viêm nội tâm mạc nhiễm khuẩn trước phẫu thuật
+Nguồn: Kháng sinh nhóm Glycopeptid (Vancomycin)
+
+Câu 21. Nhóm Macrolid và Lincosamid có hiện tượng đề kháng chéo với nhau là do:
+A. Cùng có cấu trúc vòng lacton 14 nguyên tử
+B. Cùng gắn vào tiểu đơn vị $50\text{S}$ của ribosom, ngăn cản chuyển vị tRNA
+C. Cùng bị phân hủy bởi enzym acetyltransferase của vi khuẩn
+D. Cùng thải trừ chủ yếu qua ống thận dưới dạng nguyên vẹn
+Nguồn: Kháng sinh nhóm Macrolid & Lincosamid
+
+Câu 22. Tương tác thuốc nào sau đây của nhóm Macrolid (trừ spiramycin) có thể dẫn đến biến chứng hoại tử đầu chi?
+A. Dùng chung với Warfarin
+B. Dùng chung với Terfenadin
+C. Dùng chung với Ergotamin
+D. Dùng chung với Digoxin
+Nguồn: Kháng sinh nhóm Macrolid (Tương tác thuốc)
+
+Câu 23. Hội chứng "xám" (Gray baby syndrome) ở trẻ sơ sinh khi dùng Chloramphenicol xảy ra do nguyên nhân nào?
+A. Thận của trẻ chưa phát triển hoàn chỉnh để thải trừ thuốc
+B. Hệ enzym glucuronyl transferase ở gan trẻ chưa hoàn thiện để chuyển hóa thuốc
+C. Thuốc gắn chặt vào calci ở xương và sụn của trẻ sơ sinh
+D. Thuốc gây tan máu cấp do trẻ thiếu men G6PD bẩm sinh
+Nguồn: Kháng sinh nhóm Phenicol (Chloramphenicol)
+
+Câu 24. Kháng sinh nào sau đây thuộc nhóm Tetracyclin thế hệ II, thải trừ chủ yếu qua mật/phân nên không bị tích lũy ở người suy thận?
+A. Tetracyclin
+B. Clotetracyclin
+C. Oxytetracyclin
+D. Doxycyclin
+Nguồn: Kháng sinh nhóm Tetracyclin
+
+Câu 25. Tác dụng không mong muốn đặc trưng về cơ xương khớp của nhóm Fluoroquinolon (như Ciprofloxacin) là:
+A. Gây dị dạng sụn tiếp hợp và viêm, đứt gân (nhất là gân Achilles)
+B. Gây loãng xương và gãy xương bệnh lý ở người cao tuổi
+C. Gây nhiễm màu men răng vĩnh viễn ở trẻ dưới 8 tuổi
+D. Gây hoại tử cơ vân cấp tính khi tiêm bắp
+Nguồn: Kháng sinh nhóm Quinolon
+
+Câu 26. Trong các thuốc điều trị lao hàng 1, thuốc nào sau đây có tác dụng duy nhất và hiệu quả nhất trên dạng trực khuẩn lao nằm trong đại thực bào (môi trường acid, sinh sản chậm)?
+A. Streptomycin (S)
+B. Ethambutol (E)
+C. Pyrazinamid (Z)
+D. Isoniazid (H)
+Nguồn: Thuốc điều trị lao
+
+Câu 27. Tác dụng không mong muốn đặc trưng của Ethambutol cần phải theo dõi sát trong quá trình điều trị lao là:
+A. Viêm dây thần kinh ngoại biên do thiếu vitamin $\text{B}_6$
+B. Viêm dây thần kinh thị giác (rối loạn nhận biết màu xanh lá cây và màu đỏ)
+C. Điếc không hồi phục và suy thận cấp
+D. Hội chứng giả cúm và nước tiểu có màu đỏ cam
+Nguồn: Thuốc điều trị lao (Ethambutol)
+
+Câu 28. Khi sử dụng Isoniazid (INH) liều cao hoặc kéo dài, người bệnh thường được bổ sung thêm vitamin nào để phòng ngừa độc tính trên thần kinh (co giật, viêm dây thần kinh)?
+A. Vitamin $\text{B}_1$
+B. Vitamin $\text{B}_6$
+C. Vitamin $\text{B}_{12}$
+D. Vitamin $\text{C}$
+Nguồn: Thuốc điều trị lao (Isoniazid)
+
+Câu 29. Thuốc nào sau đây vừa được dùng trong phác đồ điều trị bệnh Lao, vừa là thuốc chủ lực trong phác đồ điều trị bệnh Phong?
+A. Dapson
+B. Clofazimin
+C. Rifampicin
+D. Pyrazinamid
+Nguồn: Thuốc điều trị lao và phong
+
+Câu 30. Tác dụng không mong muốn đặc trưng thường gặp ở bệnh nhân điều trị bệnh phong bằng Clofazimin là:
+A. Da đổi màu đỏ hoặc thẫm màu (nâu đen)
+B. Suy tủy giảm bạch cầu hạt
+C. Rối loạn thị giác không phân biệt màu sắc
+D. Viêm đứt gân gót chân
+Nguồn: Thuốc điều trị bệnh phong
+
+PHẦN III. VẬN DỤNG (10 CÂU)
+
+Câu 31. Thuốc điều trị sốt rét nào sau đây có tác dụng diệt thể ngủ tại tế bào gan (điều trị tiệt căn, chống tái phát xa đối với P. vivax, P. ovale) và diệt giao bào chống lây lan?
+A. Chloroquin
+B. Artemisinin
+C. Primaquin
+D. Quinin
+Nguồn: Thuốc điều trị sốt rét
+
+Câu 32. Primaquin chống chỉ định tuyệt đối cho đối tượng bệnh nhân nào sau đây do nguy cơ gây tan máu cấp tính nghiêm trọng?
+A. Bệnh nhân suy giảm chức năng gan nhẹ
+B. Người thiếu hụt enzym G6PD, phụ nữ có thai và trẻ em dưới 6 tháng tuổi
+C. Bệnh nhân có tiền sử loét dạ dày - tá tràng
+D. Người cao tuổi mắc bệnh tăng huyết áp
+Nguồn: Thuốc điều trị sốt rét (Primaquin)
+
+Câu 33. Theo khuyến cáo của WHO và Bộ Y tế Việt Nam, tại sao không sử dụng Artemisinin và dẫn chất ở dạng đơn trị liệu mà phải dùng liệu pháp phối hợp (ACTs)?
+A. Vì Artemisinin đơn độc không có tác dụng trên thể phân liệt trong hồng cầu
+B. Vì Artemisinin đơn độc có thời gian làm sạch ký sinh trùng trong máu rất chậm
+C. Để bảo vệ hiệu quả điều trị của Artemisinin và ngăn chặn sự phát triển, lây lan của chủng ký sinh trùng kháng thuốc
+D. Vì Artemisinin gây độc tính rất nặng trên tim mạch nếu không có thuốc giải độc đi kèm
+Nguồn: Thuốc điều trị sốt rét (Artemisinin & ACTs)
+
+Câu 34. Cơ chế tác dụng chung của nhóm thuốc điều trị giun Benzimidazol (Mebendazol, Albendazol, Triclabendazol) là:
+A. Mở kênh $\text{Cl}^-$ dẫn truyền thần kinh gây liệt cơ giun
+B. Gắn đặc hiệu với $\beta$-tubulin, ức chế trùng hợp tạo thành các vi ống (microtubules) và làm cạn kiệt năng lượng của ký sinh trùng
+C. Tăng tính thấm của màng tế bào ký sinh trùng với ion $\text{Ca}^{2+}$ gây co cứng cơ
+D. Ức chế enzym acetylcholinesterase làm giun bị liệt cứng
+Nguồn: Thuốc điều trị giun sán (Benzimidazol)
+
+Câu 35. Hoạt chất nào thuộc nhóm Benzimidazol được chỉ định đặc hiệu để điều trị sán lá gan?
+A. Mebendazol
+B. Albendazol
+C. Triclabendazol
+D. Pyrantel
+Nguồn: Thuốc điều trị giun sán (Triclabendazol)
+
+Câu 36. Thuốc điều trị giun sán nào sau đây có cơ chế mở kênh $\text{Cl}^-$ gây liệt cơ và có thể gây phản ứng Mazzotti (sốt, ngứa, phát ban, đau khớp do ấu trùng chết) khi điều trị giun chỉ?
+A. Niclosamid
+B. Praziquantel
+C. Ivermectin
+D. Mebendazol
+Nguồn: Thuốc điều trị giun sán (Ivermectin)
+
+Câu 37. Cơ chế tác dụng của nhóm 5-nitroimidazol (Metronidazol, Tinidazol) trong điều trị Entamoeba histolytica, Trichomonas vaginalis và vi khuẩn kỵ khí là:
+A. Ức chế tổng hợp ergosterol của màng tế bào
+B. Nhóm nitro bị khử bởi ferredoxin thành các gốc tự do làm phá vỡ cấu trúc xoắn của DNA
+C. Ức chế enzym reverse transcriptase của ký sinh trùng
+D. Gắn vào tiểu đơn vị $30\text{S}$ ức chế tổng hợp protein
+Nguồn: Thuốc điều trị đơn bào (5-nitroimidazol)
+
+Câu 38. Tác dụng không mong muốn và lưu ý quan trọng nhất cần dặn dò bệnh nhân khi kê đơn Metronidazol đường uống là gì?
+A. Uống thuốc cùng với sữa để tăng khả năng hấp thu
+B. Tuyệt đối không uống rượu bia trong thời gian dùng thuốc do gây hiệu ứng giống Disulfiram
+C. Thuốc gây tăng huyết áp kịch phát nếu ăn thực phẩm giàu tyramin
+D. Thuốc làm nước tiểu có màu xanh dương nhạt
+Nguồn: Thuốc điều trị đơn bào (Metronidazol)
+
+Câu 39. Cơ chế tác dụng kháng nấm của Amphotericin B là:
+A. Ức chế enzym $14$-$\alpha$-demethylase ngăn tổng hợp ergosterol
+B. Gắn vào sterol (ergosterol) của màng tế bào nấm, tạo lỗ thủng làm tăng tính thấm của màng
+C. Ức chế enzym thymidylat synthetase làm nấm không tổng hợp được DNA
+D. Phá vỡ cấu trúc vi ống ngăn cản sự phân chia tế bào nấm
+Nguồn: Thuốc kháng nấm (Amphotericin B)
+
+Câu 40. So với nhóm Imidazol (Ketoconazol), các thuốc kháng nấm nhóm Triazol (Itraconazol, Fluconazol) có ưu thế vượt trội hơn nhờ đặc điểm nào?
+A. Chuyển hóa nhanh hơn qua gan và thải trừ hoàn toàn qua phân
+B. Chuyển hóa chậm hơn và ít ảnh hưởng đến quá trình tổng hợp sterol ở người (ít tác dụng phụ nội tiết hơn)
+C. Hoàn toàn không gây quái thai nên dùng an toàn cho phụ nữ có thai 3 tháng đầu
+D. Chỉ dùng đường bôi tại chỗ nên không gây tương tác thuốc toàn thân
+Nguồn: Thuốc kháng nấm nhóm Azol
+
+PHẦN IV. VẬN DỤNG CAO (10 CÂU)
+
+Câu 41. Thuốc kháng nấm Ketoconazol đường toàn thân có thể gây tác dụng phụ to vú ở đàn ông, giảm libido là do cơ chế nào?
+A. Kích thích tiết prolactin tuyến yên
+B. Ức chế tổng hợp androgen (đối kháng androgen)
+C. Cảm ứng mạnh enzym cytochrom $\text{P}_{450}$ ở gan
+D. Gây suy giảm chức năng tuyến giáp
+Nguồn: Thuốc kháng nấm (Ketoconazol)
+
+Câu 42. Thuốc kháng nấm nào sau đây chỉ dùng tại chỗ (viên đặt âm đạo, dung dịch rơ miệng, viên uống tác dụng tại ống tiêu hóa) để điều trị nấm Candida do không hấp thu qua đường tiêu hóa và niêm mạc?
+A. Fluconazol
+B. Nystatin
+C. Itraconazol
+D. Griseofulvin
+Nguồn: Thuốc kháng nấm (Nystatin)
+
+Câu 43. Thuốc kháng nấm Miconazol (kể cả dạng gel rơ miệng hoặc bôi ngoài da) có thể làm tăng nồng độ và độc tính xuất huyết của thuốc chống đông Warfarin do:
+A. Cảm ứng enzym chuyển hóa thuốc ở gan
+B. Ức chế mạnh enzym CYP2C9 và CYP3A4
+C. Đẩy Warfarin ra khỏi vị trí gắn với albumin huyết tương
+D. Làm giảm hấp thu vitamin K tại ruột non
+Nguồn: Thuốc kháng nấm (Miconazol)
+
+Câu 44. Trong nhóm thuốc kháng virus Herpes simplex, thuốc nào sau đây được chỉ định khi virus đã đề kháng với Acyclovir?
+A. Valacyclovir
+B. Penciclovir
+C. Famciclovir
+D. Foscarnet
+Nguồn: Thuốc kháng virus Herpes
+
+Câu 45. Cơ chế tác dụng của thuốc điều trị cúm Oseltamivir phosphat (Tamiflu) là:
+A. Ức chế kênh ion $\text{M}_2$ ngăn cản virus cởi vỏ
+B. Ức chế enzym neuraminidase của virus cúm, ngăn sự giải phóng virus mới ra khỏi tế bào ký chủ
+C. Ức chế enzym DNA polymerase của virus cúm
+D. Ức chế enzym protease làm virus không trưởng thành được
+Nguồn: Thuốc kháng virus cúm (Oseltamivir)
+
+Câu 46. Thời điểm vàng để bắt đầu sử dụng Oseltamivir phosphat nhằm đạt hiệu quả điều trị cúm tối ưu là:
+A. Trong vòng 48 giờ (dưới 2 ngày) kể từ khi khởi phát triệu chứng
+B. Sau khi bệnh nhân đã sốt cao liên tục trên 5 ngày
+C. Chỉ dùng khi bệnh nhân đã có biến chứng viêm phổi nặng
+D. Dùng bất kỳ lúc nào trong suốt 14 ngày mắc bệnh
+Nguồn: Thuốc kháng virus cúm (Oseltamivir)
+
+Câu 47. Thuốc nào sau đây được chỉ định để điều trị viêm gan B mạn tính, đặc biệt hữu ích để thay thế khi virus HBV đã kháng Lamivudin?
+A. Amantadin
+B. Adefovir dipivoxil
+C. Zanamivir
+D. Zidovudin
+Nguồn: Thuốc điều trị viêm gan virus
+
+Câu 48. Thuốc kháng virus Lamivudin có đặc điểm dược lý nào sau đây?
+A. Chỉ có tác dụng trên virus Herpes simplex và Zona
+B. Là chất tương tự nucleosid ức chế enzym reverse transcriptase, dùng điều trị cả viêm gan B mạn tính và HIV
+C. Là thuốc ức chế enzym protease của virus HIV
+D. Chỉ dùng đường tiêm truyền tĩnh mạch mỗi tuần 1 lần
+Nguồn: Thuốc kháng virus (Lamivudin)
+
+Câu 49. Hoạt chất Nevirapin thuộc nhóm thuốc kháng HIV nào và có chỉ định đặc biệt gì?
+A. Thuốc ức chế protease; dùng điều trị lao phối hợp HIV
+B. Thuốc ức chế reverse transcriptase không có cấu trúc nucleosid (NNRTI); dùng ức chế lây truyền HIV từ mẹ sang con khi chuyển dạ và trẻ sơ sinh
+C. Thuốc ức chế men tích hợp (integrase); dùng dự phòng sau phơi nhiễm
+D. Thuốc ức chế hòa màng; chỉ dùng đường tiêm dưới da
+Nguồn: Thuốc kháng HIV (Nevirapin)
+
+Câu 50. Trong điều trị HIV, Indinavir thuộc nhóm thuốc nào?
+A. Chất tương tự nucleosid ức chế reverse transcriptase (NRTI)
+B. Chất không có cấu trúc nucleosid ức chế reverse transcriptase (NNRTI)
+C. Thuốc ức chế thuận nghịch enzym protease của virus
+D. Thuốc ức chế enzym neuraminidase
+Nguồn: Thuốc kháng HIV (Indinavir)
+
+ĐÁP ÁN VÀ GIẢI THÍCH CHI TIẾT
+
+Câu 01: B
+Giải thích: Kháng sinh có độc tính chọn lọc trên vi sinh vật mà ít độc với ký chủ (antibiotic >< antiseptic).
+Nguồn: Đại cương kháng sinh
+
+Câu 02: C
+Giải thích: Kháng sinh từ Micromonospora có đuôi -micin (Gentamicin); từ Streptomyces có đuôi -mycin.
+Nguồn: Đại cương kháng sinh
+
+Câu 03: B
+Giải thích: PAE là tác dụng tiếp tục ức chế vi khuẩn phát triển sau khi nồng độ thuốc giảm dưới MIC.
+Nguồn: Đại cương kháng sinh
+
+Câu 04: D
+Giải thích: Nguyên tắc phối hợp: dùng 2 kháng sinh cùng tác dụng (cùng kìm khuẩn hoặc cùng diệt khuẩn), khác nhóm.
+Nguồn: Nguyên tắc sử dụng và phối hợp kháng sinh
+
+Câu 05: C
+Giải thích: $\beta$-lactam phá vỡ vách tế bào tạo điều kiện cho Aminoglycosid xâm nhập vào ribosom $\rightarrow$ hiệp lực.
+Nguồn: Nguyên tắc phối hợp kháng sinh
+
+Câu 06: B
+Giải thích: Sulfamid cạnh tranh PABA ức chế dihydropteroate synthetase; Trimethoprim ức chế dihydrofolate reductase.
+Nguồn: Kháng sinh nhóm Sulfamid
+
+Câu 07: C
+Giải thích: Bactrim phối hợp Sulfamethoxazol : Trimethoprim theo tỷ lệ $5 : 1$ (ví dụ $400\text{ mg} : 80\text{ mg}$).
+Nguồn: Kháng sinh nhóm Sulfamid & Trimethoprim
+
+Câu 08: C
+Giải thích: Sulfamid chậm gắn protein $>85\%$, thải trừ chậm, tái hấp thu dạng tự do ở ống thận nên độc tính cao.
+Nguồn: Kháng sinh nhóm Sulfamid
+
+Câu 09: C
+Giải thích: $\beta$-lactam gắn PBP, ức chế transpeptidase tạo peptidoglycan và hoạt hóa men tự tiêu vách.
+Nguồn: Kháng sinh nhóm Beta-lactam
+
+Câu 10: C
+Giải thích: Nhóm kháng tụ cầu (penicillinase): Methicillin, Oxacillin, Cloxacillin, Dicloxacillin, Nafcillin.
+Nguồn: Kháng sinh nhóm Penicillin
+
+Câu 11: B
+Giải thích: Khi màng não viêm, nồng độ Penicillin trong dịch não tủy đạt khoảng $1/10$ nồng độ huyết tương.
+Nguồn: Kháng sinh nhóm Penicillin
+
+Câu 12: A
+Giải thích: Probenecid cạnh tranh bài xuất tại ống thận, làm chậm thải trừ Penicillin.
+Nguồn: Kháng sinh nhóm Penicillin
+
+Câu 13: C
+Giải thích: Cefoxitin và Cefotetan (Cephalosporin thế hệ 2) có hoạt tính trên vi khuẩn kỵ khí B. fragilis.
+Nguồn: Kháng sinh nhóm Cephalosporin
+
+Câu 14: D
+Giải thích: Ceftazidim và Cefoperazon (thế hệ 3) có hoạt tính mạnh trên P. aeruginosa.
+Nguồn: Kháng sinh nhóm Cephalosporin
+
+Câu 15: B
+Giải thích: Cilastatin ức chế enzym DHP-1 tại ống thận để bảo vệ Imipenem không bị phân hủy.
+Nguồn: Kháng sinh nhóm Carbapenem
+
+Câu 16: B
+Giải thích: Aztreonam chỉ diệt khuẩn Gram (-), không dị ứng chéo với Penicillin.
+Nguồn: Kháng sinh nhóm Monobactam
+
+Câu 17: C
+Giải thích: Các cặp chuẩn: Amoxicillin-clavulanat, Ampicillin-sulbactam, Piperacillin-tazobactam.
+Nguồn: Các chất ức chế Beta-lactamase
+
+Câu 18: C
+Giải thích: Sự vận chuyển Aminoglycosid qua màng tế bào vi khuẩn là quá trình phụ thuộc oxy.
+Nguồn: Kháng sinh nhóm Aminoglycosid
+
+Câu 19: A
+Giải thích: Độc tính kinh điển của Aminoglycosid là độc trên tai (ốc tai, tiền đình) và độc trên thận.
+Nguồn: Kháng sinh nhóm Aminoglycosid
+
+Câu 20: B
+Giải thích: Vancomycin không hấp thu qua ruột nên đường uống chỉ dùng trị viêm ruột màng giả do C. difficile.
+Nguồn: Kháng sinh nhóm Glycopeptid (Vancomycin)
+
+Câu 21: B
+Giải thích: Macrolid và Lincosamid cùng gắn vào tiểu đơn vị $50\text{S}$ của ribosom nên kháng chéo nhau.
+Nguồn: Kháng sinh nhóm Macrolid & Lincosamid
+
+Câu 22: C
+Giải thích: Macrolid ức chế chuyển hóa Ergotamin gây co mạch mạnh, dẫn đến hoại tử đầu chi.
+Nguồn: Kháng sinh nhóm Macrolid (Tương tác thuốc)
+
+Câu 23: B
+Giải thích: Trẻ sơ sinh thiếu enzym glucuronyl transferase để liên hợp Chloramphenicol nên thuốc tích lũy gây độc.
+Nguồn: Kháng sinh nhóm Phenicol (Chloramphenicol)
+
+Câu 24: D
+Giải thích: Doxycyclin thải trừ qua phân/mật, không qua nước tiểu nên an toàn cho người suy thận.
+Nguồn: Kháng sinh nhóm Tetracyclin
+
+Câu 25: A
+Giải thích: Fluoroquinolon gây tổn thương sụn khớp và nguy cơ viêm, đứt gân Achilles.
+Nguồn: Kháng sinh nhóm Quinolon
+
+Câu 26: C
+Giải thích: Pyrazinamid (Z) là thuốc duy nhất tác dụng mạnh trên trực khuẩn lao nằm trong đại thực bào.
+Nguồn: Thuốc điều trị lao
+
+Câu 27: B
+Giải thích: Ethambutol gây độc thần kinh thị giác, biểu hiện bằng việc không phân biệt được màu xanh - đỏ.
+Nguồn: Thuốc điều trị lao (Ethambutol)
+
+Câu 28: B
+Giải thích: Isoniazid gây thiếu hụt vitamin $\text{B}_6$ dẫn đến viêm dây thần kinh ngoại biên và co giật.
+Nguồn: Thuốc điều trị lao (Isoniazid)
+
+Câu 29: C
+Giải thích: Rifampicin có mặt trong cả phác đồ điều trị Lao và phác đồ đa hóa trị liệu bệnh Phong.
+Nguồn: Thuốc điều trị lao và phong
+
+Câu 30: A
+Giải thích: Clofazimin là thuốc nhuộm riminophenazin nên gây mẩn đỏ, làm da và dịch tiết thẫm màu.
+Nguồn: Thuốc điều trị bệnh phong
+
+Câu 31: C
+Giải thích: Primaquin diệt thể ngủ tại gan (tiệt căn P. vivax, P. ovale) và diệt giao bào chống lây lan.
+Nguồn: Thuốc điều trị sốt rét
+
+Câu 32: B
+Giải thích: Primaquin gây tan máu cấp ở người thiếu men G6PD; chống chỉ định cho PNCT và trẻ $<6$ tháng tuổi.
+Nguồn: Thuốc điều trị sốt rét (Primaquin)
+
+Câu 33: C
+Giải thích: Phối hợp ACTs giúp bảo vệ hiệu quả của Artemisinin và ngăn ngừa ký sinh trùng kháng thuốc.
+Nguồn: Thuốc điều trị sốt rét (Artemisinin & ACTs)
+
+Câu 34: B
+Giải thích: Nhóm Benzimidazol gắn $\beta$-tubulin, ức chế tạo vi ống và làm cạn kiệt nguồn năng lượng của giun.
+Nguồn: Thuốc điều trị giun sán (Benzimidazol)
+
+Câu 35: C
+Giải thích: Triclabendazol là dẫn chất benzimidazol đặc hiệu để điều trị bệnh sán lá gan.
+Nguồn: Thuốc điều trị giun sán (Triclabendazol)
+
+Câu 36: C
+Giải thích: Ivermectin mở kênh $\text{Cl}^-$ gây liệt cơ và có thể gây phản ứng Mazzotti khi ấu trùng giun chết hàng loạt.
+Nguồn: Thuốc điều trị giun sán (Ivermectin)
+
+Câu 37: B
+Giải thích: Nhóm nitro của 5-nitroimidazol bị khử thành gốc tự do phá hủy cấu trúc xoắn DNA của đơn bào/VK kỵ khí.
+Nguồn: Thuốc điều trị đơn bào (5-nitroimidazol)
+
+Câu 38: B
+Giải thích: Metronidazol gây phản ứng giống Disulfiram (đỏ bừng mặt, nôn mửa, hạ HA) khi uống chung với rượu.
+Nguồn: Thuốc điều trị đơn bào (Metronidazol)
+
+Câu 39: B
+Giải thích: Amphotericin B gắn vào ergosterol màng tế bào nấm làm tăng tính thấm màng, thoát các chất nội bào.
+Nguồn: Thuốc kháng nấm (Amphotericin B)
+
+Câu 40: B
+Giải thích: Triazol chuyển hóa chậm hơn và có ái lực chọn lọc cao hơn trên nấm, ít ức chế tổng hợp sterol người.
+Nguồn: Thuốc kháng nấm nhóm Azol
+
+Câu 41: B
+Giải thích: Ketoconazol ức chế tổng hợp steroid/androgen nên gây tác dụng phụ to vú ở nam giới, giảm libido.
+Nguồn: Thuốc kháng nấm (Ketoconazol)
+
+Câu 42: B
+Giải thích: Nystatin không hấp thu qua đường tiêu hóa/niêm mạc nên chỉ dùng điều trị Candida tại chỗ.
+Nguồn: Thuốc kháng nấm (Nystatin)
+
+Câu 43: B
+Giải thích: Miconazol ức chế mạnh CYP2C9 và CYP3A4 (kể cả khi dùng tại chỗ), làm tăng nồng độ Warfarin.
+Nguồn: Thuốc kháng nấm (Miconazol)
+
+Câu 44: D
+Giải thích: Foscarnet ức chế trực tiếp DNA polymerase không cần phosphoryl hóa nên dùng khi kháng Acyclovir.
+Nguồn: Thuốc kháng virus Herpes
+
+Câu 45: B
+Giải thích: Oseltamivir ức chế enzym neuraminidase, ngăn virus cúm A và B nảy chồi thoát khỏi tế bào chủ.
+Nguồn: Thuốc kháng virus cúm (Oseltamivir)
+
+Câu 46: A
+Giải thích: Oseltamivir đạt hiệu quả cao nhất khi dùng sớm trong vòng 48 giờ (dưới 2 ngày) từ khi phát bệnh.
+Nguồn: Thuốc kháng virus cúm (Oseltamivir)
+
+Câu 47: B
+Giải thích: Adefovir dipivoxil được chỉ định điều trị viêm gan B mạn tính, thay thế khi HBV kháng Lamivudin.
+Nguồn: Thuốc điều trị viêm gan virus
+
+Câu 48: B
+Giải thích: Lamivudin (NRTI) ức chế reverse transcriptase, có hoạt tính trên cả virus viêm gan B và HIV.
+Nguồn: Thuốc kháng virus (Lamivudin)
+
+Câu 49: B
+Giải thích: Nevirapin thuộc nhóm NNRTI, đặc hiệu trên HIV-1 và dùng dự phòng lây truyền HIV từ mẹ sang con.
+Nguồn: Thuốc kháng HIV (Nevirapin)
+
+Câu 50: C
+Giải thích: Indinavir (cùng Saquinavir, Ritonavir, Nelfinavir...) là thuốc ức chế thuận nghịch enzym protease.
+Nguồn: Thuốc kháng HIV (Indinavir)

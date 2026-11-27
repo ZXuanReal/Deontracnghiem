@@ -69,6 +69,7 @@ router.post('/generate', async (req, res) => {
   try {
     const {
       anonymous_session_id,
+      subject_id,
       exam_mode = 'chapter', // 'chapter' | 'comprehensive'
       chapter_id,
       chapter_ids,
@@ -110,7 +111,19 @@ router.post('/generate', async (req, res) => {
       chapter: { is_active: true },
     };
 
-    let examTitle = 'Đề kiểm tra tổng hợp';
+    let resolvedSubjectId: number | null = subject_id ? Number(subject_id) : null;
+    let subjectName = 'Dược lý';
+
+    if (resolvedSubjectId) {
+      const sub = await prisma.subject.findUnique({ where: { id: resolvedSubjectId } });
+      if (sub) {
+        subjectName = sub.name;
+      }
+    }
+
+    let examTitle = resolvedSubjectId
+      ? `Đề tổng hợp - ${subjectName}`
+      : 'Đề kiểm tra tổng hợp';
 
     if (exam_mode === 'chapter') {
       if (!chapter_id) {
@@ -118,14 +131,24 @@ router.post('/generate', async (req, res) => {
       }
       const chapter = await prisma.chapter.findFirst({
         where: { id: Number(chapter_id), is_active: true },
+        include: { subject: true },
       });
       if (!chapter) {
         return res.status(404).json({ error: 'Không tìm thấy chương bài học đã chọn.' });
       }
       whereClause.chapter_id = chapter.id;
       examTitle = chapter.name;
+      if (chapter.subject_id) {
+        resolvedSubjectId = chapter.subject_id;
+        if (chapter.subject?.name) {
+          subjectName = chapter.subject.name;
+        }
+      }
     } else {
       // Comprehensive mode
+      if (resolvedSubjectId) {
+        whereClause.chapter.subject_id = resolvedSubjectId;
+      }
       if (Array.isArray(chapter_ids) && chapter_ids.length > 0) {
         whereClause.chapter_id = { in: chapter_ids.map(Number) };
       }
@@ -278,7 +301,11 @@ router.post('/generate', async (req, res) => {
           return a.sort_order - b.sort_order;
         });
 
+    const timeLimitSeconds = 30 * 60; // 30 phút (1800 giây) cho mỗi đề thi
+
     const settingsSnapshot = JSON.stringify({
+      subject_id: resolvedSubjectId,
+      subject_name: subjectName,
       exam_mode,
       chapter_id: exam_mode === 'chapter' ? Number(chapter_id) : null,
       chapter_ids: exam_mode === 'comprehensive' ? chapter_ids : null,
@@ -286,6 +313,7 @@ router.post('/generate', async (req, res) => {
       selected_types: filter_enabled ? selected_types : [],
       requested_question_count: question_count,
       actual_question_count: orderedQuestions.length,
+      time_limit_seconds: timeLimitSeconds,
       shuffle,
       use_custom_quota,
       custom_quota,
@@ -295,6 +323,7 @@ router.post('/generate', async (req, res) => {
     const attempt = await prisma.examAttempt.create({
       data: {
         anonymous_session_id,
+        subject_id: resolvedSubjectId,
         exam_mode,
         chapter_id: exam_mode === 'chapter' ? Number(chapter_id) : null,
         title: examTitle,
@@ -315,6 +344,8 @@ router.post('/generate', async (req, res) => {
                 chapter_id: q.chapter.id,
                 chapter_name: q.chapter.name,
                 source_ref: q.source_ref || '',
+                subject_id: resolvedSubjectId,
+                subject_name: subjectName,
               }),
               options_snapshot: JSON.stringify(
                 q.options.map((o) => ({
@@ -368,6 +399,7 @@ router.post('/generate', async (req, res) => {
       status: 'created',
       attempt: {
         id: attempt.id,
+        subject_id: attempt.subject_id,
         exam_mode: attempt.exam_mode,
         chapter_id: attempt.chapter_id,
         title: attempt.title,
@@ -431,6 +463,7 @@ router.get('/:id', async (req, res) => {
       return res.json({
         attempt: {
           id: attempt.id,
+          subject_id: attempt.subject_id,
           status: attempt.status,
           exam_mode: attempt.exam_mode,
           chapter_id: attempt.chapter_id,
@@ -469,6 +502,7 @@ router.get('/:id', async (req, res) => {
     return res.json({
       attempt: {
         id: attempt.id,
+        subject_id: attempt.subject_id,
         status: attempt.status,
         exam_mode: attempt.exam_mode,
         chapter_id: attempt.chapter_id,
@@ -577,6 +611,7 @@ router.post('/:id/submit', async (req, res) => {
         already_submitted: true,
         attempt: {
           id: existingAttempt.id,
+          subject_id: existingAttempt.subject_id,
           status: existingAttempt.status,
           exam_mode: existingAttempt.exam_mode,
           chapter_id: existingAttempt.chapter_id,
@@ -739,6 +774,7 @@ router.post('/:id/submit', async (req, res) => {
     return res.json({
       attempt: {
         id: updatedAttempt.id,
+        subject_id: updatedAttempt.subject_id,
         status: updatedAttempt.status,
         exam_mode: updatedAttempt.exam_mode,
         chapter_id: updatedAttempt.chapter_id,

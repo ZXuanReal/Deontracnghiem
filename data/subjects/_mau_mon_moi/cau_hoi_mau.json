@@ -1,0 +1,16 @@
+[
+  {
+    "chapter_name": "Chương 1: Khái niệm cơ bản",
+    "chapter_description": "Chương mở đầu về các kiến thức cốt lõi",
+    "content": "Câu hỏi mẫu mức độ nhận biết định dạng JSON?",
+    "question_type": "recognition",
+    "explanation": "Giải thích chi tiết cho câu hỏi mẫu định dạng JSON.",
+    "source_ref": "Giáo trình mẫu - Trang 1",
+    "options": [
+      { "label": "A", "content": "Phương án đúng", "is_correct": true },
+      { "label": "B", "content": "Phương án sai 1", "is_correct": false },
+      { "label": "C", "content": "Phương án sai 2", "is_correct": false },
+      { "label": "D", "content": "Phương án sai 3", "is_correct": false }
+    ]
+  }
+]

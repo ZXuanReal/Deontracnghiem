@@ -4,15 +4,26 @@ export default {
   theme: {
     extend: {
       colors: {
+        happy: {
+          bg: '#FFFDF4',
+          pastel: '#FDE08B',
+          soft: '#FEF3C7',
+          accent: '#F59E0B',
+          dark: '#D97706',
+          text: '#4A3519',
+          muted: '#7C623B',
+          border: '#F7E3A3',
+        },
+        // Giữ alias tương thích màu vàng ấm Happy
         kitty: {
-          bg: '#FFF5F8',
-          pastel: '#F8BBD0',
-          soft: '#FCE4EC',
-          accent: '#EC6A9A',
-          dark: '#D84B7F',
-          text: '#43313A',
-          muted: '#7E6570',
-          border: '#F5D0DF',
+          bg: '#FFFDF4',
+          pastel: '#FDE08B',
+          soft: '#FEF3C7',
+          accent: '#F59E0B',
+          dark: '#D97706',
+          text: '#4A3519',
+          muted: '#7C623B',
+          border: '#F7E3A3',
         },
       },
       fontFamily: {
@@ -20,9 +31,12 @@ export default {
         display: ['"Quicksand"', '"Be Vietnam Pro"', 'sans-serif'],
       },
       boxShadow: {
-        kitty: '0 8px 30px -4px rgba(236, 106, 154, 0.12)',
-        'kitty-lg': '0 14px 40px -6px rgba(236, 106, 154, 0.18)',
-        'kitty-sm': '0 4px 14px -2px rgba(236, 106, 154, 0.1)',
+        happy: '0 8px 30px -4px rgba(245, 158, 11, 0.14)',
+        'happy-lg': '0 14px 40px -6px rgba(245, 158, 11, 0.20)',
+        'happy-sm': '0 4px 14px -2px rgba(245, 158, 11, 0.12)',
+        kitty: '0 8px 30px -4px rgba(245, 158, 11, 0.14)',
+        'kitty-lg': '0 14px 40px -6px rgba(245, 158, 11, 0.20)',
+        'kitty-sm': '0 4px 14px -2px rgba(245, 158, 11, 0.12)',
       },
     },
   },

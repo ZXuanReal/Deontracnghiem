@@ -4,9 +4,10 @@ import { prisma } from '../prisma';
 const router = Router();
 
 // GET /api/history - Lấy danh sách lịch sử làm bài (đã hoàn thành)
+// Hỗ trợ lọc theo subject_id
 router.get('/', async (req, res) => {
   try {
-    const { session_id, sort = 'desc', mode } = req.query;
+    const { session_id, sort = 'desc', mode, subject_id } = req.query;
 
     const whereClause: any = {
       status: 'completed',
@@ -20,30 +21,45 @@ router.get('/', async (req, res) => {
       whereClause.exam_mode = mode;
     }
 
+    if (subject_id) {
+      whereClause.subject_id = Number(subject_id);
+    }
+
     const attempts = await prisma.examAttempt.findMany({
       where: whereClause,
+      include: {
+        subject: {
+          select: { id: true, name: true, code: true, icon: true },
+        },
+      },
       orderBy: {
         completed_at: sort === 'asc' ? 'asc' : 'desc',
       },
     });
 
-    const formatted = attempts.map((a) => ({
-      id: a.id,
-      anonymous_session_id: a.anonymous_session_id,
-      exam_mode: a.exam_mode,
-      chapter_id: a.chapter_id,
-      title: a.title,
-      total_questions: a.total_questions,
-      correct_count: a.correct_count,
-      incorrect_count: a.incorrect_count,
-      unanswered_count: a.unanswered_count,
-      score: a.score,
-      accuracy_percent: a.accuracy_percent,
-      started_at: a.started_at,
-      completed_at: a.completed_at,
-      duration_seconds: a.duration_seconds,
-      settings: JSON.parse(a.settings_snapshot || '{}'),
-    }));
+    const formatted = attempts.map((a) => {
+      const parsedSettings = JSON.parse(a.settings_snapshot || '{}');
+      return {
+        id: a.id,
+        anonymous_session_id: a.anonymous_session_id,
+        subject_id: a.subject_id,
+        subject_name: a.subject?.name || parsedSettings.subject_name || 'Dược lý',
+        subject_icon: a.subject?.icon || '💊',
+        exam_mode: a.exam_mode,
+        chapter_id: a.chapter_id,
+        title: a.title,
+        total_questions: a.total_questions,
+        correct_count: a.correct_count,
+        incorrect_count: a.incorrect_count,
+        unanswered_count: a.unanswered_count,
+        score: a.score,
+        accuracy_percent: a.accuracy_percent,
+        started_at: a.started_at,
+        completed_at: a.completed_at,
+        duration_seconds: a.duration_seconds,
+        settings: parsedSettings,
+      };
+    });
 
     res.json({ history: formatted });
   } catch (error) {
@@ -59,6 +75,9 @@ router.get('/:id', async (req, res) => {
     const attempt = await prisma.examAttempt.findUnique({
       where: { id },
       include: {
+        subject: {
+          select: { id: true, name: true, code: true, icon: true },
+        },
         attempt_answers: {
           orderBy: { sort_order: 'asc' },
         },
@@ -90,9 +109,14 @@ router.get('/:id', async (req, res) => {
       };
     });
 
+    const parsedSettings = JSON.parse(attempt.settings_snapshot || '{}');
+
     res.json({
       attempt: {
         id: attempt.id,
+        subject_id: attempt.subject_id,
+        subject_name: attempt.subject?.name || parsedSettings.subject_name || 'Dược lý',
+        subject_icon: attempt.subject?.icon || '💊',
         status: attempt.status,
         exam_mode: attempt.exam_mode,
         chapter_id: attempt.chapter_id,
@@ -106,7 +130,7 @@ router.get('/:id', async (req, res) => {
         started_at: attempt.started_at,
         completed_at: attempt.completed_at,
         duration_seconds: attempt.duration_seconds,
-        settings: JSON.parse(attempt.settings_snapshot || '{}'),
+        settings: parsedSettings,
         questions: detailedQuestions,
       },
     });

@@ -22,7 +22,8 @@ import {
   clearPersistedExamState,
 } from '../utils/formatters';
 import { saveExamProgress, submitExamAttempt } from '../services/api';
-import { KittyBowSvg } from './KittyDecorations';
+import { HappyBadgeIcon } from './KittyDecorations';
+import { happySound } from '../utils/happySound';
 
 interface ActiveExamViewProps {
   attempt: ExamAttempt;
@@ -84,17 +85,25 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
     initialPersisted?.elapsedSeconds ?? attempt.duration_seconds ?? 0
   );
 
+  // Thời gian quy định cho mỗi đề thi (40 hoặc 50 câu): mặc định 30 phút = 1800 giây
+  const timeLimitSeconds = attempt.settings?.time_limit_seconds || 30 * 60;
+  const remainingSeconds = Math.max(0, timeLimitSeconds - elapsedSeconds);
+  const isLowTime = remainingSeconds <= 5 * 60 && remainingSeconds > 60;
+  const isCriticalTime = remainingSeconds <= 60;
+
   const [showSubmitModal, setShowSubmitModal] = useState<boolean>(false);
   const [isSubmitting, setIsSubmitting] = useState<boolean>(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const [autoSubmittedByTimeout, setAutoSubmittedByTimeout] = useState<boolean>(false);
 
-  // Live timer
+  // Live timer (tăng elapsedSeconds mỗi giây => remainingSeconds đếm ngược từ 30:00 về 00:00)
   useEffect(() => {
+    if (isSubmitting) return;
     const interval = setInterval(() => {
       setElapsedSeconds((prev) => prev + 1);
     }, 1000);
     return () => clearInterval(interval);
-  }, []);
+  }, [isSubmitting]);
 
   // Persist to localStorage on every state update
   useEffect(() => {
@@ -123,6 +132,7 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
   const handleSelectOption = useCallback(
     (optionId: number, label: 'A' | 'B' | 'C' | 'D') => {
       if (!currentQuestion || isSubmitting) return;
+      happySound.playSoftTapChirp();
       const ansId = currentQuestion.attempt_answer_id;
 
       setAnswersMap((prev) => {
@@ -192,7 +202,7 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
     handleSelectOption,
   ]);
 
-  const handleConfirmSubmit = async () => {
+  const handleConfirmSubmit = useCallback(async () => {
     if (isSubmitting) return;
     setSubmitError(null);
     setIsSubmitting(true);
@@ -208,10 +218,11 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
         };
       });
 
+      const finalDuration = Math.min(elapsedSeconds, timeLimitSeconds);
       const completed = await submitExamAttempt(
         attempt.id,
         formattedAnswers,
-        elapsedSeconds
+        finalDuration
       );
       clearPersistedExamState();
       setShowSubmitModal(false);
@@ -223,7 +234,16 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
     } finally {
       setIsSubmitting(false);
     }
-  };
+  }, [isSubmitting, questions, answersMap, elapsedSeconds, timeLimitSeconds, attempt.id, onExamSubmitted]);
+
+  // Tự động nộp bài khi hết thời gian làm bài 30 phút (remainingSeconds === 0)
+  useEffect(() => {
+    if (remainingSeconds <= 0 && !isSubmitting && !autoSubmittedByTimeout) {
+      setAutoSubmittedByTimeout(true);
+      happySound.playHappyChirp();
+      handleConfirmSubmit();
+    }
+  }, [remainingSeconds, isSubmitting, autoSubmittedByTimeout, handleConfirmSubmit]);
 
   if (!currentQuestion) return null;
 
@@ -231,8 +251,8 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
   const isCurrentFlagged = flaggedIds.includes(currentQuestion.attempt_answer_id);
   const levelConfig = QUESTION_LEVEL_CONFIG[currentQuestion.question_type] || {
     label: currentQuestion.question_type,
-    badgeClass: 'bg-pink-100 text-pink-800 border-pink-200',
-    iconEmoji: '🌸',
+    badgeClass: 'bg-yellow-100 text-yellow-900 border-yellow-300',
+    iconEmoji: '🐣',
   };
 
   return (
@@ -244,9 +264,9 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
             <button
               type="button"
               onClick={onExitToHome}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-white hover:bg-[#FFF0F6] border border-[#F8BBD0] text-xs font-bold text-[#43313A] shadow-sm transition-all"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-white hover:bg-[#FFF8DC] border border-[#FDE08B] text-xs font-bold text-[#4A3519] shadow-sm transition-all"
             >
-              <Home className="w-3.5 h-3.5 text-[#EC6A9A]" />
+              <Home className="w-3.5 h-3.5 text-[#F59E0B]" />
               <span>Về Trang chủ</span>
             </button>
           )}
@@ -254,77 +274,100 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
             <button
               type="button"
               onClick={onExitToSetup}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-white hover:bg-[#FFF0F6] border border-[#F8BBD0] text-xs font-bold text-[#43313A] shadow-sm transition-all"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-white hover:bg-[#FFF8DC] border border-[#FDE08B] text-xs font-bold text-[#4A3519] shadow-sm transition-all"
             >
-              <ArrowLeft className="w-3.5 h-3.5 text-[#EC6A9A]" />
+              <ArrowLeft className="w-3.5 h-3.5 text-[#F59E0B]" />
               <span>Chọn đề khác (Tạm lưu bài này)</span>
             </button>
           )}
         </div>
-        <span className="text-xs text-[#7E6570]">
+        <span className="text-xs text-[#7C623B]">
           💡 Đáp án bạn chọn được lưu tự động, có thể quay lại làm tiếp bất cứ lúc nào!
         </span>
       </div>
 
       {/* Top Luxury Exam Header Bar */}
-      <div className="bg-white rounded-3xl border-2 border-[#F8BBD0] p-4 sm:p-5 shadow-kitty space-y-4">
+      <div className="bg-white rounded-3xl border-2 border-[#FDE08B] p-4 sm:p-5 shadow-happy space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-start sm:items-center gap-3">
-            <div className="w-11 h-11 rounded-2xl bg-[#FFF0F6] border border-[#F8BBD0] flex items-center justify-center shrink-0">
-              <KittyBowSvg className="w-7 h-7" />
+            <div className="w-11 h-11 rounded-2xl bg-[#FFF8DC] border border-[#FDE08B] flex items-center justify-center shrink-0">
+              <HappyBadgeIcon className="w-7 h-7" />
             </div>
             <div>
               <div className="flex items-center gap-2 flex-wrap">
-                <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[#FFF0F6] text-[#EC6A9A] border border-[#F8BBD0]">
+                <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[#FFF8DC] text-[#F59E0B] border border-[#FDE08B]">
                   {attempt.exam_mode === 'chapter'
-                    ? '🎀 Luyện tập theo chương'
+                    ? '🐣 Luyện tập theo chương'
                     : '✨ Đề kiểm tra tổng hợp'}
                 </span>
-                <span className="text-xs text-[#7E6570] hidden sm:inline">
-                  🐱 Cố lên nhé! Đọc kỹ từng câu hỏi nha 🌸
+                <span className="text-xs text-[#7C623B] hidden sm:inline">
+                  🐣 Cố lên nhé! Happy cổ vũ bạn đọc kỹ từng câu hỏi nha 🌻
                 </span>
               </div>
-              <h1 className="font-display font-bold text-base sm:text-xl text-[#43313A] mt-0.5">
+              <h1 className="font-display font-bold text-base sm:text-xl text-[#4A3519] mt-0.5">
                 {attempt.title}
               </h1>
             </div>
           </div>
 
-          {/* Right metrics: Timer + Progress Count + Quick Submit */}
+          {/* Right metrics: Countdown Timer (30:00) + Progress Count + Quick Submit */}
           <div className="flex items-center justify-between sm:justify-end gap-3">
-            <div className="flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-[#FFF5F8] border border-[#F8BBD0]">
-              <Clock className="w-4 h-4 text-[#EC6A9A]" />
-              <span className="font-mono font-bold text-sm sm:text-base text-[#43313A]">
-                {formatTimerClock(elapsedSeconds)}
-              </span>
+            <div
+              title="Thời gian làm bài tối đa: 30 phút (Tự động nộp bài khi hết giờ)"
+              className={`flex items-center gap-2 px-3.5 py-2 rounded-2xl border transition-all ${
+                isCriticalTime
+                  ? 'bg-rose-50 border-rose-400 text-rose-700 animate-pulse'
+                  : isLowTime
+                  ? 'bg-amber-50 border-amber-400 text-amber-800'
+                  : 'bg-[#FFFDF4] border-[#FDE08B] text-[#4A3519]'
+              }`}
+            >
+              <Clock
+                className={`w-4 h-4 ${
+                  isCriticalTime
+                    ? 'text-rose-600'
+                    : isLowTime
+                    ? 'text-amber-600'
+                    : 'text-[#F59E0B]'
+                }`}
+              />
+              <div className="flex items-baseline gap-1.5">
+                <span className="text-[11px] font-bold uppercase tracking-wider opacity-80 hidden md:inline">
+                  Còn lại:
+                </span>
+                <span className="font-mono font-extrabold text-sm sm:text-base">
+                  {formatTimerClock(remainingSeconds)}
+                </span>
+                <span className="text-[10px] font-semibold opacity-70">/ 30:00</span>
+              </div>
             </div>
 
-            <div className="px-3.5 py-2 rounded-2xl bg-[#FFF5F8] border border-[#F8BBD0] text-xs sm:text-sm font-bold text-[#43313A]">
-              Câu <span className="text-[#EC6A9A]">{currentIndex + 1}</span> / {totalQuestions}
+            <div className="px-3.5 py-2 rounded-2xl bg-[#FFFDF4] border border-[#FDE08B] text-xs sm:text-sm font-bold text-[#4A3519]">
+              Câu <span className="text-[#F59E0B]">{currentIndex + 1}</span> / {totalQuestions}
             </div>
 
             <button
               type="button"
               onClick={() => setShowSubmitModal(true)}
-              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-2xl bg-[#EC6A9A] hover:bg-[#D84B7F] text-white font-bold text-xs sm:text-sm shadow-sm transition-all"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-2xl bg-[#F59E0B] hover:bg-[#D97706] text-white font-bold text-xs sm:text-sm shadow-sm transition-all"
             >
               <Send className="w-4 h-4" />
-              <span>Nộp bài 🎀</span>
+              <span>Nộp bài 🐣</span>
             </button>
           </div>
         </div>
 
         {/* Progress Bar */}
         <div className="space-y-1.5">
-          <div className="flex items-center justify-between text-xs text-[#7E6570]">
+          <div className="flex items-center justify-between text-xs text-[#7C623B]">
             <span className="font-medium">
-              Tiến độ hoàn thành: <strong className="text-[#43313A]">{answeredCount}</strong>/{totalQuestions} câu đã chọn đáp án
+              Tiến độ hoàn thành: <strong className="text-[#4A3519]">{answeredCount}</strong>/{totalQuestions} câu đã chọn đáp án
             </span>
-            <span className="font-bold text-[#EC6A9A]">{progressPercent}% 🌸</span>
+            <span className="font-bold text-[#F59E0B]">{progressPercent}% 🌻</span>
           </div>
-          <div className="w-full h-2.5 bg-[#FFF0F6] rounded-full overflow-hidden border border-[#F8BBD0]/60">
+          <div className="w-full h-2.5 bg-[#FFF8DC] rounded-full overflow-hidden border border-[#FDE08B]/60">
             <div
-              className="h-full bg-gradient-to-r from-[#F48FB1] to-[#EC6A9A] rounded-full transition-all duration-300"
+              className="h-full bg-gradient-to-r from-[#FBBF24] to-[#F59E0B] rounded-full transition-all duration-300"
               style={{ width: `${progressPercent}%` }}
             />
           </div>
@@ -334,11 +377,11 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
       {/* Main Workspace: Left = Active Question Card (8 cols), Right = Question Navigation Grid (4 cols) */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         {/* Question & Options Area */}
-        <div className="lg:col-span-8 bg-white rounded-3xl border-2 border-[#F5D0DF] p-5 sm:p-8 shadow-kitty space-y-6">
+        <div className="lg:col-span-8 bg-white rounded-3xl border-2 border-[#F7E3A3] p-5 sm:p-8 shadow-happy space-y-6">
           {/* Question Header Meta */}
-          <div className="flex items-center justify-between gap-2 flex-wrap border-b border-[#FFF0F6] pb-4">
+          <div className="flex items-center justify-between gap-2 flex-wrap border-b border-[#FFF8DC] pb-4">
             <div className="flex items-center gap-2 flex-wrap">
-              <span className="inline-flex items-center justify-center px-3 py-1 rounded-xl bg-[#EC6A9A] text-white font-display font-bold text-sm shadow-sm">
+              <span className="inline-flex items-center justify-center px-3 py-1 rounded-xl bg-[#F59E0B] text-white font-display font-bold text-sm shadow-sm">
                 Câu {currentIndex + 1}
               </span>
               <span
@@ -348,7 +391,7 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
                 <span>{levelConfig.label}</span>
               </span>
               {attempt.exam_mode === 'comprehensive' && (
-                <span className="text-xs px-2.5 py-1 rounded-xl bg-[#FFF5F8] text-[#7E6570] border border-[#F5D0DF] truncate max-w-[240px]">
+                <span className="text-xs px-2.5 py-1 rounded-xl bg-[#FFFDF4] text-[#7C623B] border border-[#F7E3A3] truncate max-w-[240px]">
                   {currentQuestion.chapter_name}
                 </span>
               )}
@@ -360,7 +403,7 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all ${
                 isCurrentFlagged
                   ? 'bg-amber-100 text-amber-800 border-amber-300 shadow-sm'
-                  : 'bg-[#FFF5F8] text-[#7E6570] border-[#F5D0DF] hover:border-[#F8BBD0] hover:text-[#43313A]'
+                  : 'bg-[#FFFDF4] text-[#7C623B] border-[#F7E3A3] hover:border-[#FDE08B] hover:text-[#4A3519]'
               }`}
             >
               <Flag
@@ -368,13 +411,13 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
                   isCurrentFlagged ? 'fill-amber-500 text-amber-600' : ''
                 }`}
               />
-              <span>{isCurrentFlagged ? 'Đã đánh dấu xem lại 🎀' : 'Đánh dấu xem lại'}</span>
+              <span>{isCurrentFlagged ? 'Đã đánh dấu xem lại ⭐' : 'Đánh dấu xem lại'}</span>
             </button>
           </div>
 
           {/* Question Text */}
           <div className="py-1">
-            <p className="text-base sm:text-lg font-semibold text-[#43313A] leading-relaxed">
+            <p className="text-base sm:text-lg font-semibold text-[#4A3519] leading-relaxed">
               {formatScientificText(currentQuestion.content)}
             </p>
           </div>
@@ -392,29 +435,29 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
                   onClick={() => handleSelectOption(opt.id, opt.label)}
                   className={`w-full text-left p-4 sm:p-4.5 rounded-2xl border-2 transition-all flex items-start gap-3.5 group ${
                     isSelected
-                      ? 'bg-[#FFF0F6] border-[#EC6A9A] shadow-sm ring-2 ring-[#F8BBD0]/50'
-                      : 'bg-white border-[#F5D0DF] hover:border-[#F8BBD0] hover:bg-[#FFF5F8]/60'
+                      ? 'bg-[#FFF8DC] border-[#F59E0B] shadow-sm ring-2 ring-[#FDE08B]/50'
+                      : 'bg-white border-[#F7E3A3] hover:border-[#FDE08B] hover:bg-[#FFFDF4]/60'
                   }`}
                 >
                   <span
                     className={`w-9 h-9 rounded-xl font-display font-bold text-sm flex items-center justify-center shrink-0 transition-colors ${
                       isSelected
-                        ? 'bg-[#EC6A9A] text-white shadow-sm'
-                        : 'bg-[#FFF5F8] text-[#43313A] border border-[#F8BBD0] group-hover:bg-[#F8BBD0]/40'
+                        ? 'bg-[#F59E0B] text-white shadow-sm'
+                        : 'bg-[#FFFDF4] text-[#4A3519] border border-[#FDE08B] group-hover:bg-[#FDE08B]/40'
                     }`}
                   >
                     {opt.label}
                   </span>
                   <span
                     className={`flex-1 text-sm sm:text-base leading-relaxed pt-1 ${
-                      isSelected ? 'font-semibold text-[#43313A]' : 'text-[#43313A]'
+                      isSelected ? 'font-semibold text-[#4A3519]' : 'text-[#4A3519]'
                     }`}
                   >
                     {formatScientificText(opt.content)}
                   </span>
                   {isSelected && (
-                    <span className="shrink-0 text-[#EC6A9A] pt-1 flex items-center gap-1 text-xs font-bold">
-                      <span>🎀</span>
+                    <span className="shrink-0 text-[#F59E0B] pt-1 flex items-center gap-1 text-xs font-bold">
+                      <span>🐣</span>
                       <CheckCircle2 className="w-5 h-5" />
                     </span>
                   )}
@@ -424,19 +467,19 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
           </div>
 
           {/* Bottom Prev / Next Navigation Bar */}
-          <div className="pt-4 border-t border-[#FFF0F6] flex items-center justify-between gap-3">
+          <div className="pt-4 border-t border-[#FFF8DC] flex items-center justify-between gap-3">
             <button
               type="button"
               disabled={currentIndex === 0}
               onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl border-2 border-[#F8BBD0] bg-white hover:bg-[#FFF5F8] text-[#43313A] font-semibold text-xs sm:text-sm transition-all disabled:opacity-40 disabled:pointer-events-none"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl border-2 border-[#FDE08B] bg-white hover:bg-[#FFFDF4] text-[#4A3519] font-semibold text-xs sm:text-sm transition-all disabled:opacity-40 disabled:pointer-events-none"
             >
               <ChevronLeft className="w-4 h-4" />
               <span>Câu trước</span>
             </button>
 
-            <span className="text-xs text-[#7E6570] hidden sm:inline-flex items-center gap-1">
-              <Sparkles className="w-3.5 h-3.5 text-[#EC6A9A]" />
+            <span className="text-xs text-[#7C623B] hidden sm:inline-flex items-center gap-1">
+              <Sparkles className="w-3.5 h-3.5 text-[#F59E0B]" />
               <span>Mẹo: Dùng phím mũi tên Trái/Phải hoặc phím A, B, C, D</span>
             </span>
 
@@ -446,7 +489,7 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
                 onClick={() =>
                   setCurrentIndex((i) => Math.min(totalQuestions - 1, i + 1))
                 }
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-[#EC6A9A] hover:bg-[#D84B7F] text-white font-semibold text-xs sm:text-sm shadow-sm transition-all"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-[#F59E0B] hover:bg-[#D97706] text-white font-semibold text-xs sm:text-sm shadow-sm transition-all"
               >
                 <span>Câu tiếp theo</span>
                 <ChevronRight className="w-4 h-4" />
@@ -455,40 +498,40 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
               <button
                 type="button"
                 onClick={() => setShowSubmitModal(true)}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-[#EC6A9A] to-[#D84B7F] text-white font-bold text-xs sm:text-sm shadow-sm transition-all"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-[#F59E0B] to-[#D97706] text-white font-bold text-xs sm:text-sm shadow-sm transition-all"
               >
                 <Send className="w-4 h-4" />
-                <span>Hoàn thành & Nộp bài 🎀</span>
+                <span>Hoàn thành & Nộp bài 🐣</span>
               </button>
             )}
           </div>
         </div>
 
         {/* Right Sidebar: Quick Question Navigator */}
-        <div className="lg:col-span-4 bg-white rounded-3xl border-2 border-[#F5D0DF] p-5 shadow-kitty space-y-5 lg:sticky lg:top-24">
-          <div className="flex items-center justify-between border-b border-[#FFF0F6] pb-3">
+        <div className="lg:col-span-4 bg-white rounded-3xl border-2 border-[#F7E3A3] p-5 shadow-happy space-y-5 lg:sticky lg:top-24">
+          <div className="flex items-center justify-between border-b border-[#FFF8DC] pb-3">
             <div className="flex items-center gap-2">
-              <LayoutGrid className="w-4 h-4 text-[#EC6A9A]" />
-              <h2 className="font-display font-bold text-sm sm:text-base text-[#43313A]">
+              <LayoutGrid className="w-4 h-4 text-[#F59E0B]" />
+              <h2 className="font-display font-bold text-sm sm:text-base text-[#4A3519]">
                 Bảng điều hướng câu hỏi
               </h2>
             </div>
             <span className="text-base" aria-hidden="true">
-              🐱🌸
+              🐣🌻
             </span>
           </div>
 
           {/* Legend */}
-          <div className="grid grid-cols-3 gap-2 text-[11px] text-[#7E6570]">
-            <div className="flex items-center gap-1.5 bg-[#FFF5F8] p-2 rounded-xl border border-[#F5D0DF]">
-              <span className="w-3 h-3 rounded-md bg-[#EC6A9A] inline-block shrink-0" />
+          <div className="grid grid-cols-3 gap-2 text-[11px] text-[#7C623B]">
+            <div className="flex items-center gap-1.5 bg-[#FFFDF4] p-2 rounded-xl border border-[#F7E3A3]">
+              <span className="w-3 h-3 rounded-md bg-[#F59E0B] inline-block shrink-0" />
               <span>Đã chọn ({answeredCount})</span>
             </div>
-            <div className="flex items-center gap-1.5 bg-[#FFF5F8] p-2 rounded-xl border border-[#F5D0DF]">
-              <span className="w-3 h-3 rounded-md bg-white border border-[#F8BBD0] inline-block shrink-0" />
+            <div className="flex items-center gap-1.5 bg-[#FFFDF4] p-2 rounded-xl border border-[#F7E3A3]">
+              <span className="w-3 h-3 rounded-md bg-white border border-[#FDE08B] inline-block shrink-0" />
               <span>Chưa làm ({unansweredCount})</span>
             </div>
-            <div className="flex items-center gap-1.5 bg-[#FFF5F8] p-2 rounded-xl border border-[#F5D0DF]">
+            <div className="flex items-center gap-1.5 bg-[#FFFDF4] p-2 rounded-xl border border-[#F7E3A3]">
               <span className="w-3 h-3 rounded-md bg-amber-300 inline-block shrink-0" />
               <span>Đánh dấu ({flaggedIds.length})</span>
             </div>
@@ -509,10 +552,10 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
                   onClick={() => setCurrentIndex(idx)}
                   className={`relative h-10 rounded-xl font-display font-bold text-xs transition-all flex flex-col items-center justify-center border ${
                     isCurrent
-                      ? 'ring-2 ring-[#EC6A9A] ring-offset-1 border-[#EC6A9A] bg-[#FFF0F6] text-[#EC6A9A]'
+                      ? 'ring-2 ring-[#F59E0B] ring-offset-1 border-[#F59E0B] bg-[#FFF8DC] text-[#F59E0B]'
                       : isAnswered
-                      ? 'bg-[#EC6A9A] text-white border-[#EC6A9A]'
-                      : 'bg-[#FFF5F8] text-[#43313A] border-[#F8BBD0]/70 hover:border-[#EC6A9A]'
+                      ? 'bg-[#F59E0B] text-white border-[#F59E0B]'
+                      : 'bg-[#FFFDF4] text-[#4A3519] border-[#FDE08B]/70 hover:border-[#F59E0B]'
                   }`}
                 >
                   <span>{idx + 1}</span>
@@ -526,7 +569,7 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
                       className="absolute -top-1.5 -right-1.5 text-[10px]"
                       title="Đã đánh dấu xem lại"
                     >
-                      🎀
+                      🐣
                     </span>
                   )}
                 </button>
@@ -537,10 +580,10 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
           <button
             type="button"
             onClick={() => setShowSubmitModal(true)}
-            className="w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-[#EC6A9A] to-[#D84B7F] hover:from-[#D84B7F] hover:to-[#C23B6E] text-white font-display font-bold text-sm shadow-kitty-sm transition-all flex items-center justify-center gap-2"
+            className="w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-[#F59E0B] to-[#D97706] hover:from-[#D97706] hover:to-[#B45309] text-white font-display font-bold text-sm shadow-happy-sm transition-all flex items-center justify-center gap-2"
           >
             <Send className="w-4 h-4" />
-            <span>Nộp bài & Xem điểm 🎀</span>
+            <span>Nộp bài & Xem điểm 🐣</span>
           </button>
         </div>
       </div>
@@ -548,13 +591,13 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
       {/* Submit Confirmation Modal */}
       {showSubmitModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 backdrop-blur-sm p-4">
-          <div className="bg-white rounded-3xl border-2 border-[#F8BBD0] max-w-md w-full p-6 shadow-kitty-lg space-y-4">
+          <div className="bg-white rounded-3xl border-2 border-[#FDE08B] max-w-md w-full p-6 shadow-happy-lg space-y-4">
             <div className="flex items-center gap-3">
               <div
                 className={`w-12 h-12 rounded-2xl flex items-center justify-center shrink-0 ${
                   unansweredCount > 0
                     ? 'bg-amber-100 text-amber-600'
-                    : 'bg-pink-100 text-[#EC6A9A]'
+                    : 'bg-amber-100 text-[#D97706]'
                 }`}
               >
                 {unansweredCount > 0 ? (
@@ -564,11 +607,12 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
                 )}
               </div>
               <div>
-                <h3 className="font-display font-bold text-lg text-[#43313A]">
-                  Xác nhận nộp bài kiểm tra 🎀
+                <h3 className="font-display font-bold text-lg text-[#4A3519]">
+                  Xác nhận nộp bài kiểm tra 🐣
                 </h3>
-                <p className="text-xs text-[#7E6570]">
-                  Thời gian làm bài: {formatTimerClock(elapsedSeconds)}
+                <p className="text-xs text-[#7C623B]">
+                  Đã làm: {formatTimerClock(elapsedSeconds)} • Thời gian còn lại:{' '}
+                  <strong className="text-[#D97706]">{formatTimerClock(remainingSeconds)}</strong> / 30:00
                 </p>
               </div>
             </div>
@@ -583,15 +627,15 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
                 </p>
               </div>
             ) : (
-              <div className="p-4 rounded-2xl bg-[#FFF5F8] border border-[#F8BBD0] text-xs sm:text-sm text-[#43313A]">
-                🌸 Tuyệt vời! Bạn đã hoàn thành trả lời tất cả{' '}
+              <div className="p-4 rounded-2xl bg-[#FFFDF4] border border-[#FDE08B] text-xs sm:text-sm text-[#4A3519]">
+                🐣 Tuyệt vời! Bạn đã hoàn thành trả lời tất cả{' '}
                 <strong>{totalQuestions}/{totalQuestions} câu hỏi</strong>. Nhấn xác nhận để chấm điểm nhé!
               </div>
             )}
 
             {flaggedIds.length > 0 && (
-              <p className="text-xs text-[#7E6570]">
-                🎀 Lưu ý: Bạn đang có <strong>{flaggedIds.length} câu</strong> được đánh dấu xem lại.
+              <p className="text-xs text-[#7C623B]">
+                🐣 Lưu ý: Bạn đang có <strong>{flaggedIds.length} câu</strong> được đánh dấu xem lại.
               </p>
             )}
 
@@ -606,7 +650,7 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
                 type="button"
                 disabled={isSubmitting}
                 onClick={() => setShowSubmitModal(false)}
-                className="flex-1 py-2.5 px-4 rounded-xl border border-[#F8BBD0] text-xs sm:text-sm font-bold text-[#43313A] hover:bg-[#FFF5F8]"
+                className="flex-1 py-2.5 px-4 rounded-xl border border-[#FDE08B] text-xs sm:text-sm font-bold text-[#4A3519] hover:bg-[#FFFDF4]"
               >
                 Quay lại làm tiếp
               </button>
@@ -614,9 +658,9 @@ export const ActiveExamView: React.FC<ActiveExamViewProps> = ({
                 type="button"
                 disabled={isSubmitting}
                 onClick={handleConfirmSubmit}
-                className="flex-1 py-2.5 px-4 rounded-xl bg-[#EC6A9A] hover:bg-[#D84B7F] text-white text-xs sm:text-sm font-bold shadow-sm disabled:opacity-60"
+                className="flex-1 py-2.5 px-4 rounded-xl bg-[#F59E0B] hover:bg-[#D97706] text-white text-xs sm:text-sm font-bold shadow-sm disabled:opacity-60"
               >
-                {isSubmitting ? 'Đang chấm điểm...' : 'Xác nhận nộp bài 🎀'}
+                {isSubmitting ? 'Đang chấm điểm...' : 'Xác nhận nộp bài 🐣'}
               </button>
             </div>
           </div>

@@ -4,12 +4,31 @@ import { prisma } from '../prisma';
 const router = Router();
 
 // GET /api/chapters - Lấy danh sách chương đang hoạt động kèm thống kê số câu theo từng mức độ
-router.get('/', async (_req, res) => {
+// Hỗ trợ lọc theo subject_id hoặc subject_code
+router.get('/', async (req, res) => {
   try {
+    const { subject_id, subject_code } = req.query;
+
+    const whereClause: any = { is_active: true };
+
+    if (subject_id) {
+      whereClause.subject_id = Number(subject_id);
+    } else if (subject_code) {
+      const subject = await prisma.subject.findUnique({
+        where: { code: String(subject_code) },
+      });
+      if (subject) {
+        whereClause.subject_id = subject.id;
+      }
+    }
+
     const chapters = await prisma.chapter.findMany({
-      where: { is_active: true },
+      where: whereClause,
       orderBy: { sort_order: 'asc' },
       include: {
+        subject: {
+          select: { id: true, name: true, code: true, icon: true },
+        },
         questions: {
           where: { is_active: true },
           select: { id: true, question_type: true },
@@ -30,6 +49,9 @@ router.get('/', async (_req, res) => {
 
       return {
         id: ch.id,
+        subject_id: ch.subject_id,
+        subject_name: ch.subject?.name || 'Dược lý',
+        subject_code: ch.subject?.code || 'duoc-ly',
         name: ch.name,
         description: ch.description,
         sort_order: ch.sort_order,
