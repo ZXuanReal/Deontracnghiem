@@ -594,6 +594,135 @@ class HappySoundEngine {
     if (typeof document !== 'undefined' && document.hidden) return;
     this.playBubbyCall(0.42);
   }
+
+  /**
+   * Tổng hợp 1 âm tiết nguyên âm trượt formant cho giọng bé Elly ("Eo" hoặc "liiii")
+   */
+  private scheduleEllyVowel(
+    ctx: AudioContext,
+    startTime: number,
+    options: {
+      f0Start: number;
+      f0Peak: number;
+      f0End: number;
+      formants: Array<{ freqStart: number; freqEnd: number; q: number; gain: number }>;
+      duration: number;
+      gainScale: number;
+      vibrato?: boolean;
+    }
+  ): void {
+    const masterGainVal = VOLUME_MAP[this.volumeLevel] * options.gainScale;
+    if (masterGainVal <= 0.001) return;
+
+    const dur = options.duration;
+    const oscSaw = ctx.createOscillator();
+    oscSaw.type = 'sawtooth';
+    oscSaw.frequency.setValueAtTime(options.f0Start, startTime);
+    oscSaw.frequency.exponentialRampToValueAtTime(options.f0Peak, startTime + dur * 0.36);
+    oscSaw.frequency.exponentialRampToValueAtTime(options.f0End, startTime + dur);
+
+    const oscTri = ctx.createOscillator();
+    oscTri.type = 'triangle';
+    oscTri.frequency.setValueAtTime(options.f0Start, startTime);
+    oscTri.frequency.exponentialRampToValueAtTime(options.f0Peak, startTime + dur * 0.36);
+    oscTri.frequency.exponentialRampToValueAtTime(options.f0End, startTime + dur);
+
+    if (options.vibrato) {
+      const lfo = ctx.createOscillator();
+      lfo.type = 'sine';
+      lfo.frequency.setValueAtTime(5.8, startTime);
+      const lfoGain = ctx.createGain();
+      lfoGain.gain.setValueAtTime(15, startTime);
+      lfo.connect(lfoGain);
+      lfoGain.connect(oscSaw.frequency);
+      lfoGain.connect(oscTri.frequency);
+      lfo.start(startTime);
+      lfo.stop(startTime + dur + 0.02);
+    }
+
+    const sourceMix = ctx.createGain();
+    sourceMix.gain.setValueAtTime(0.48, startTime);
+    const triMix = ctx.createGain();
+    triMix.gain.setValueAtTime(0.78, startTime);
+    oscSaw.connect(sourceMix);
+    oscTri.connect(triMix);
+    triMix.connect(sourceMix);
+
+    const vowelEnv = ctx.createGain();
+    vowelEnv.gain.setValueAtTime(0.0001, startTime);
+    vowelEnv.gain.linearRampToValueAtTime(masterGainVal * 1.15, startTime + Math.min(0.022, dur * 0.14));
+    vowelEnv.gain.linearRampToValueAtTime(masterGainVal * 0.92, startTime + dur * 0.65);
+    vowelEnv.gain.exponentialRampToValueAtTime(0.0001, startTime + dur);
+
+    for (const fm of options.formants) {
+      const bp = ctx.createBiquadFilter();
+      bp.type = 'bandpass';
+      bp.frequency.setValueAtTime(fm.freqStart, startTime);
+      if (fm.freqEnd !== fm.freqStart) {
+        bp.frequency.exponentialRampToValueAtTime(fm.freqEnd, startTime + dur * 0.85);
+      }
+      bp.Q.setValueAtTime(fm.q, startTime);
+
+      const fg = ctx.createGain();
+      fg.gain.setValueAtTime(fm.gain, startTime);
+
+      sourceMix.connect(bp);
+      bp.connect(fg);
+      fg.connect(vowelEnv);
+    }
+
+    vowelEnv.connect(ctx.destination);
+    oscSaw.start(startTime);
+    oscTri.start(startTime);
+    oscSaw.stop(startTime + dur + 0.02);
+    oscTri.stop(startTime + dur + 0.02);
+  }
+
+  /** Tiếng kêu "Eo liiii!" dễ thương của bé voi hồng Elly 🐘 */
+  playEllyCall(gainScale = 1): void {
+    if (!this.enabled) return;
+    const ctx = this.ensureContext();
+    if (!ctx) return;
+
+    const now = ctx.currentTime + 0.008;
+    const jitter = 0.97 + Math.random() * 0.06;
+
+    // Âm tiết 1: "Eo" (nguyên âm đôi /e/ → /o/ mềm mại, dễ thương)
+    this.scheduleEllyVowel(ctx, now, {
+      f0Start: 480 * jitter,
+      f0Peak: 560 * jitter,
+      f0End: 490 * jitter,
+      formants: [
+        { freqStart: 520, freqEnd: 450, q: 4.5, gain: 1.2 },
+        { freqStart: 1950, freqEnd: 900, q: 5.5, gain: 0.95 },
+        { freqStart: 2650, freqEnd: 2400, q: 7.0, gain: 0.3 },
+      ],
+      duration: 0.16,
+      gainScale,
+    });
+
+    // Âm tiết 2: "liiii!" (chuyển nhẹ /l/ → /i/ ngân dài trong trẻo có rung nhẹ)
+    this.scheduleEllyVowel(ctx, now + 0.185, {
+      f0Start: 590 * jitter,
+      f0Peak: 820 * jitter,
+      f0End: 740 * jitter,
+      formants: [
+        { freqStart: 320, freqEnd: 360, q: 4.5, gain: 0.95 },
+        { freqStart: 1350, freqEnd: 2680, q: 6.2, gain: 1.2 },
+        { freqStart: 3150, freqEnd: 3450, q: 7.5, gain: 0.55 },
+      ],
+      duration: 0.42,
+      gainScale: gainScale * 1.06,
+      vibrato: true,
+    });
+  }
+
+  /** Tiếng "Eo liiii" nhẹ thoang thoảng khi Elly tự nhún nhảy */
+  playAmbientElly(): void {
+    if (!this.enabled || !this.ambientEnabled || !this.isUnlocked()) return;
+    if (typeof document !== 'undefined' && document.hidden) return;
+    this.playEllyCall(0.42);
+  }
 }
 
 export const happySound = new HappySoundEngine();

@@ -5,6 +5,7 @@ import { HappyDirectionMode, HappyMascot } from './HappyMascot';
 import { HappyChicksFlock } from './HappyChicksFlock';
 import { ChuchiMascot } from './ChuchiMascot';
 import { BubbyMascot } from './BubbyMascot';
+import { EllyMascot } from './EllyMascot';
 import { happySound, HappySoundVolume } from '../../utils/happySound';
 
 /* ================== Cấu hình kích thước & tốc độ chuẩn cho Happy ================== */
@@ -74,6 +75,16 @@ export const HappyMascotController: React.FC = () => {
     }
   });
 
+  // Bật/tắt bé Elly (voi hồng đi bộ, kêu "Eo liiii" & chúc mẹ Ngân xinh đẹp)
+  const [ellyEnabled, setEllyEnabled] = useState<boolean>(() => {
+    try {
+      const saved = localStorage.getItem('elly_mascot_enabled');
+      return saved !== null ? saved === 'true' : true;
+    } catch {
+      return true;
+    }
+  });
+
   // Kích thước bé Happy: Nhỏ (84px) | Chuẩn (112px) | To rõ (140px)
   const [sizeScale, setSizeScale] = useState<KittyScale>(() => {
     try {
@@ -118,6 +129,7 @@ export const HappyMascotController: React.FC = () => {
   const [flockCheerCount, setFlockCheerCount] = useState<number>(0);
   const [chuchiCheerCount, setChuchiCheerCount] = useState<number>(0);
   const [bubbyCheerCount, setBubbyCheerCount] = useState<number>(0);
+  const [ellyCheerCount, setEllyCheerCount] = useState<number>(0);
   const [size, setSize] = useState(() => getMascotSize(sizeScale));
 
   useEffect(() => {
@@ -169,6 +181,16 @@ export const HappyMascotController: React.FC = () => {
     });
   };
 
+  const handleToggleEllyEnabled = () => {
+    setEllyEnabled((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem('elly_mascot_enabled', String(next));
+      } catch {}
+      return next;
+    });
+  };
+
   const handleWalkModeChange = (mode: KittyWalkMode) => {
     setWalkMode(mode);
     try {
@@ -209,6 +231,10 @@ export const HappyMascotController: React.FC = () => {
 
   const triggerBubbyCheer = useCallback(() => {
     setBubbyCheerCount((c) => c + 1);
+  }, []);
+
+  const triggerEllyCheer = useCallback(() => {
+    setEllyCheerCount((c) => c + 1);
   }, []);
 
   const handleToggleSound = () => {
@@ -261,6 +287,14 @@ export const HappyMascotController: React.FC = () => {
         parentSize={size}
         speedLevel={speedLevel}
         cheerTrigger={bubbyCheerCount}
+      />
+
+      {/* Bé Elly (voi hồng đi bộ, kêu "Eo liiii" & chúc mẹ Ngân xinh đẹp) */}
+      <EllyMascot
+        enabled={ellyEnabled}
+        parentSize={size}
+        speedLevel={speedLevel}
+        cheerTrigger={ellyCheerCount}
       />
 
       {/* Nhân vật chủ đạo Happy (2D Chibi 1024x1024, Pivot Bottom Center, Sorting Layer: Characters) */}
@@ -356,6 +390,21 @@ export const HappyMascotController: React.FC = () => {
                   <span>{bubbyEnabled ? 'Đang bật' : 'Đã tắt'}</span>
                 </button>
               </div>
+              <div className="flex items-center justify-between">
+                <span className="text-xs font-semibold text-[#4A3519]">🐘 Bé Elly:</span>
+                <button
+                  type="button"
+                  onClick={handleToggleEllyEnabled}
+                  className={`px-3 py-1 rounded-xl text-xs font-bold transition-all flex items-center gap-1 ${
+                    ellyEnabled
+                      ? 'bg-[#F472B6] text-white shadow-sm'
+                      : 'bg-[#FFFBEB] text-[#7C623B] border border-[#FDE68A]'
+                  }`}
+                >
+                  {ellyEnabled ? <Eye className="w-3 h-3" /> : <EyeOff className="w-3 h-3" />}
+                  <span>{ellyEnabled ? 'Đang bật' : 'Đã tắt'}</span>
+                </button>
+              </div>
             </div>
 
             {/* Vị trí đi dạo */}
@@ -419,7 +468,7 @@ export const HappyMascotController: React.FC = () => {
             )}
 
             {/* Chỉnh kích thước cả đàn */}
-            {(happyEnabled || flockEnabled || chuchiEnabled) && (
+            {(happyEnabled || flockEnabled || chuchiEnabled || bubbyEnabled || ellyEnabled) && (
               <div className="space-y-1.5">
                 <span className="text-xs font-semibold text-[#4A3519]">Cỡ nhân vật:</span>
                 <div className="grid grid-cols-3 gap-1">
@@ -448,7 +497,7 @@ export const HappyMascotController: React.FC = () => {
             )}
 
             {/* Chỉnh tốc độ */}
-            {(happyEnabled || flockEnabled || chuchiEnabled) && (
+            {(happyEnabled || flockEnabled || chuchiEnabled || bubbyEnabled || ellyEnabled) && (
               <div className="space-y-1.5">
                 <span className="text-xs font-semibold text-[#4A3519]">Tốc độ bước:</span>
                 <div className="grid grid-cols-3 gap-1">
@@ -539,7 +588,7 @@ export const HappyMascotController: React.FC = () => {
             </div>
 
             {/* Nút định vị & chào */}
-            {(happyEnabled || flockEnabled || chuchiEnabled || bubbyEnabled) && (
+            {(happyEnabled || flockEnabled || chuchiEnabled || bubbyEnabled || ellyEnabled) && (
               <div className="pt-1 flex flex-wrap items-center gap-1.5">
                 {happyEnabled && walkMode === 'route' && (
                   <button
@@ -587,6 +636,15 @@ export const HappyMascotController: React.FC = () => {
                     🩷 Bubby
                   </button>
                 )}
+                {ellyEnabled && (
+                  <button
+                    type="button"
+                    onClick={triggerEllyCheer}
+                    className="flex-1 py-1.5 px-2 rounded-xl bg-[#FFF0F6] hover:bg-[#FCE7F3] border border-[#F472B6] text-[#9D174D] text-[11px] font-bold shadow-xs transition-all"
+                  >
+                    🐘 Elly
+                  </button>
+                )}
               </div>
             )}
           </div>
@@ -610,15 +668,15 @@ export const HappyMascotController: React.FC = () => {
           <button
             type="button"
             onClick={() => setControlOpen((prev) => !prev)}
-            title="Tùy chỉnh Bé Happy, Đàn Con & Chuchi"
+            title="Tùy chỉnh Bé Happy, Đàn Con, Chuchi, Bubby & Elly"
             className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/95 hover:bg-[#FFFBEB] border-2 border-[#FDE08B] shadow-happy text-xs font-bold text-[#4A3519] transition-all hover:scale-105"
           >
             <HappyBadgeIcon className="w-4 h-4" />
-            <span className="hidden sm:inline">Happy &amp; Bubby</span>
-            <span className="text-sm leading-none">🐣🐧🩷</span>
+            <span className="hidden sm:inline">Happy &amp; Elly</span>
+            <span className="text-sm leading-none">🐣🐧🩷🐘</span>
             <span
               className={`w-2 h-2 rounded-full ${
-                happyEnabled || flockEnabled || chuchiEnabled || bubbyEnabled
+                happyEnabled || flockEnabled || chuchiEnabled || bubbyEnabled || ellyEnabled
                   ? 'bg-emerald-500 animate-pulse'
                   : 'bg-gray-300'
               }`}
