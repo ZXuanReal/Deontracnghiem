@@ -3,7 +3,10 @@
 Website luyện thi trắc nghiệm trực tuyến phong cách **Hello Kitty Pink** dễ thương, sang trọng, gọn gàng và tối ưu khả năng đọc hiểu câu hỏi.
 
 Website hỗ trợ thi trắc nghiệm ẩn danh: người học không cần đăng ký hay đăng nhập. Ngân hàng câu hỏi và lịch sử bài thi được lưu trong PostgreSQL; lịch sử gắn với mã phiên riêng của trình duyệt.
-Đã đóng gói project chuẩn bị deploy
+
+### Đã đóng gói project chuẩn bị deploy
+BE trên vercel 
+FE trên Neon
 ---
 
 ## ✨ Tính năng chính
